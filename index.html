@@ -7,9 +7,10 @@
   <meta name="description" content="Listen, pick a picture, and earn stars while learning everyday English words.">
   <title>Word Sprouts · English Picture Game</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./style.css">
-  <script src="./audio.js" defer></script>
-  <script src="./game.js" defer></script>
+  <link rel="stylesheet" href="./style.css?v=2">
+  <script src="./audio.js?v=2" defer></script>
+  <script src="./curriculum.js?v=2" defer></script>
+  <script src="./game.js?v=2" defer></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -64,6 +65,11 @@
   </header>
 
   <main class="layout">
+    <nav class="round-toolbar" aria-label="Practice rounds">
+      <div class="round-topic" id="round-topic"></div>
+      <div class="round-grid" id="round-grid" role="group" aria-label="Choose a round"></div>
+    </nav>
+
     <section class="hero" id="hero" aria-labelledby="question">
       <div class="hero-copy">
         <div class="hero-kicker">
@@ -106,6 +112,10 @@
         <svg class="icon star-icon" aria-hidden="true"><use href="#i-star"></use></svg>
         <svg class="icon star-icon" aria-hidden="true"><use href="#i-star"></use></svg>
       </div>
+      <button type="button" class="replay-round" id="replay-round" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#i-repeat"></use></svg>
+        Play this round again
+      </button>
     </section>
 
     <section class="topic-section" aria-labelledby="topics-heading">

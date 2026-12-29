@@ -2,15 +2,12 @@
   'use strict';
 
   const audioDirectory = new URL('audio/', document.currentScript.src);
-  const vocabulary = new Set([
-    'apple', 'banana', 'orange', 'strawberry', 'grapes', 'pear',
-    'cat', 'dog', 'duck', 'rabbit', 'elephant', 'lion',
-    'ball', 'kite', 'teddy bear', 'robot', 'train', 'car',
-    'red', 'blue', 'yellow', 'green', 'purple', 'pink',
-  ]);
   const fixedClips = new Map([
+    ['you found all six pictures great job', 'complete'],
     ['you found all the pictures great job', 'complete'],
     ['you earned six stars', 'six-stars'],
+    ["that's right you earned a star", 'correct'],
+    ["let's try again", 'try-again'],
     ['try again', 'try-again'],
     ['sound on', 'sound-on'],
     ["let's play again", 'play-again'],
@@ -27,18 +24,23 @@
 
     if (fixedClips.has(key)) return fixedClips.get(key);
 
-    const question = /^(try again )?can you find the (?:color )?(.+)$/.exec(key);
-    if (question && vocabulary.has(question[2])) {
+    const question = /^(?:((?:let's )?try again) )?can you find the ([a-z]+(?:[ -][a-z]+)*)$/.exec(key);
+    if (question) {
       const type = question[1] ? 'retry' : 'find';
       return `${type}-${question[2].replaceAll(' ', '-')}`;
     }
 
-    const answer = /^yes (?:that's|those are) the (?:color )?(.+) you earned a star$/.exec(key);
-    if (answer && vocabulary.has(answer[1])) {
-      return `yes-${answer[1].replaceAll(' ', '-')}`;
+    if (/^yes (?:that's|those are) the [a-z]+(?:[ -][a-z]+)* you earned a star$/.test(key)) {
+      return 'correct';
     }
 
     return null;
+  }
+
+  function clipSource(clip) {
+    const source = new URL(`${clip}.mp3`, audioDirectory);
+    source.searchParams.set('v', '2');
+    return source.href;
   }
 
   function stop() {
@@ -76,10 +78,10 @@
     const ticket = request;
     const clip = findClip(prompt);
     if (clip) {
-      player = new Audio(new URL(`${clip}.mp3`, audioDirectory).href);
+      player = new Audio(clipSource(clip));
       player.play().catch(() => speak(prompt, ticket));
     } else if (['correct', 'retry', 'complete'].includes(cue)) {
-      player = new Audio(new URL(`effect-${cue}.mp3`, audioDirectory).href);
+      player = new Audio(clipSource(`effect-${cue}`));
       player.addEventListener('ended', () => speak(prompt, ticket), { once: true });
       player.play().catch(() => speak(prompt, ticket));
     } else {
