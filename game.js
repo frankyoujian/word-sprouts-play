@@ -1,8 +1,15 @@
 'use strict';
 
-const pictureChoices = [
-  [1, 0, 2], [3, 0, 1], [2, 5, 4],
-  [1, 3, 5], [0, 5, 4], [5, 3, 2]
+const similarWords = [
+  ['bus', 'school bus'], ['car', 'police car', 'taxi', 'van'],
+  ['truck', 'fire truck', 'dump truck', 'ambulance'], ['train', 'subway', 'tram'],
+  ['boat', 'ship', 'sailboat', 'canoe', 'rowboat', 'ferry'],
+  ['hat', 'cap'], ['shoes', 'sneakers', 'sandals', 'slippers', 'boots'],
+  ['coat', 'jacket', 'raincoat'], ['pants', 'jeans', 'shorts', 'overalls'],
+  ['shirt', 'sweater', 'hoodie', 'vest'], ['gloves', 'mittens'],
+  ['blue', 'teal', 'purple'], ['white', 'gray', 'silver', 'beige'],
+  ['brown', 'gold', 'beige'], ['fish', 'shark', 'dolphin'],
+  ['rock', 'pebble'], ['lake', 'pond', 'ocean'], ['park', 'playground']
 ];
 
 const elements = Object.fromEntries([
@@ -13,13 +20,14 @@ const elements = Object.fromEntries([
   'retry-dialog', 'retry-action', 'retry-prompt', 'status'
 ].map(id => [id, document.getElementById(id)]));
 
-const progressKey = 'word-sprouts-progress-v1';
-const pluralWords = new Set(['grapes', 'blocks', 'pants', 'shoes', 'socks', 'gloves', 'boots', 'shorts']);
-const completionMessage = 'You found all six pictures! Great job!';
+const progressKey = 'word-sprouts-progress-v2';
+const pluralWords = new Set(['grapes', 'blocks', 'pants', 'shoes', 'socks', 'gloves', 'boots', 'shorts', 'marbles', 'crayons', 'stickers', 'bubbles', 'noodles', 'crackers', 'jeans', 'pajamas', 'sandals', 'mittens', 'sneakers', 'slippers', 'overalls']);
+const completionMessage = 'You found all ten pictures! Great job!';
 const topicButtons = new Map();
 const quiz = restoreProgress();
 let topic = topics.find(option => option.id === quiz.topic);
 let lastChoice = null;
+let advanceTicket = 0;
 
 function isIndex(value, length) {
   return Number.isInteger(value) && value >= 0 && value < length;
@@ -27,29 +35,32 @@ function isIndex(value, length) {
 
 function restoreProgress() {
   let saved;
+  let previous;
   let legacyStars = 0;
   try {
     legacyStars = Number(localStorage.getItem('word-sprouts-stars'));
     saved = JSON.parse(localStorage.getItem(progressKey));
+    previous = JSON.parse(localStorage.getItem('word-sprouts-progress-v1'));
   } catch {
     // The game can open with a fresh session if stored data is unavailable.
   }
 
-  const stars = saved?.stars ?? legacyStars;
+  const stars = saved?.stars ?? previous?.stars ?? legacyStars;
+  const savedTopic = saved?.topic ?? previous?.topic;
   return {
     stars: Number.isSafeInteger(stars) && stars >= 0 ? stars : 0,
-    topic: topics.some(option => option.id === saved?.topic) ? saved.topic : topics[0].id,
+    topic: topics.some(option => option.id === savedTopic) ? savedTopic : topics[0].id,
     progress: Object.fromEntries(topics.map(({ id, rounds }) => {
       const record = saved?.progress?.[id];
       const selected = isIndex(record?.selected, rounds.length) ? record.selected : 0;
       const roundsState = rounds.map((words, index) => {
         const stored = record?.rounds?.[index];
-        const question = isIndex(stored?.question, words.length) ? stored.question : 0;
-        const lastQuestion = question === words.length - 1;
-        let phase = 'question';
-        if (stored?.phase === 'correct' || (stored?.phase === 'complete' && lastQuestion)) {
-          phase = lastQuestion ? 'complete' : 'correct';
-        }
+        const storedQuestion = isIndex(stored?.question, words.length) ? stored.question : 0;
+        const lastQuestion = storedQuestion === words.length - 1;
+        const phase = lastQuestion && (stored?.phase === 'complete' || stored?.phase === 'correct')
+          ? 'complete' : 'question';
+        const question = stored?.phase === 'correct' && !lastQuestion
+          ? storedQuestion + 1 : storedQuestion;
         return {
           question,
           phase,
@@ -80,28 +91,20 @@ function icon(name, className = 'icon') {
   return svg;
 }
 
-function picture(word, detail) {
+function picture(word, slug) {
   const image = document.createElement('img');
   image.className = 'item-art';
   image.alt = '';
   image.draggable = false;
   image.addEventListener('error', () => {
     const fallback = document.createElement('span');
-    fallback.className = 'emoji-fallback';
-    fallback.textContent = detail;
+    fallback.className = 'photo-fallback';
+    fallback.textContent = word;
     fallback.setAttribute('aria-hidden', 'true');
     image.replaceWith(fallback);
   }, { once: true });
-  image.src = './assets/' + word.replaceAll(' ', '-') + '.webp';
+  image.src = './photos/' + slug + '.webp';
   return image;
-}
-
-function swatch(color) {
-  const sample = document.createElement('span');
-  sample.className = 'swatch';
-  sample.style.setProperty('--swatch', color);
-  sample.setAttribute('aria-hidden', 'true');
-  return sample;
 }
 
 function topicProgress() {
@@ -134,13 +137,12 @@ function canAdvanceRound() {
 }
 
 function speak(prompt, cue) {
-  window.WordAudio?.play(prompt, cue);
+  return window.WordAudio?.play(prompt, cue);
 }
 
 function speakCurrentPicture() {
   const { phase } = state();
   if (phase === 'question') speak(questionText());
-  if (phase === 'correct') speak(correctResponse(), 'correct');
   if (phase === 'complete') speak(completionMessage, 'complete');
 }
 
@@ -152,7 +154,9 @@ function renderStarBank() {
 }
 
 function celebrateStar() {
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    return new Promise(resolve => setTimeout(resolve, 400));
+  }
 
   const bankStar = elements['star-bank'].querySelector('.star-icon');
   const bankBox = bankStar.getBoundingClientRect();
@@ -186,7 +190,7 @@ function celebrateStar() {
     { offset: 1, transform: motion(landingScale, 0, x, y), opacity: 0 }
   ], { duration: 1050, fill: 'both' });
 
-  animation.finished.then(() => {
+  return animation.finished.then(() => {
     bankStar.animate([
       { transform: 'scale(1)' },
       { transform: 'scale(1.35) rotate(-10deg)' },
@@ -216,12 +220,10 @@ function renderHero() {
     secondLine = (pluralWords.has(target()) ? 'Those are ' : 'That’s ') + targetPhrase() + '!';
     kicker = '+1 star';
     kickerIcon = 'star';
-    action = 'Next picture';
-    actionIcon = 'arrow';
   }
   if (phase === 'complete') {
     firstLine = 'You did it!';
-    secondLine = 'Six stars!';
+    secondLine = 'Ten stars!';
     kicker = 'Round ' + (topicProgress().selected + 1) + ' complete';
     kickerIcon = 'star';
     action = canAdvanceRound() ? 'Next round' : 'Play again';
@@ -234,6 +236,7 @@ function renderHero() {
   elements.question.replaceChildren(firstLine + ' ', document.createElement('br'), accent);
   elements.kicker.textContent = kicker;
   elements['kicker-icon'].setAttribute('href', '#i-' + kickerIcon);
+  elements['hero-action'].disabled = phase === 'correct';
   elements['action-label'].textContent = action;
   elements['action-icon'].setAttribute('href', '#i-' + actionIcon);
 }
@@ -274,16 +277,23 @@ function renderPictures() {
     return;
   }
 
-  const indices = pictureChoices[question];
   const words = wordsInRound();
-  const buttons = indices.map((_, position) => {
-    const index = indices[(position + order) % indices.length];
-    const [word, detail] = words[index];
+  const word = words[question][0];
+  const nearby = Array.from({ length: words.length - 1 }, (_, index) =>
+    (question + index + 1) % words.length);
+  const distinct = nearby.filter(index =>
+    !similarWords.some(group => group.includes(word) && group.includes(words[index][0])));
+  const candidates = distinct.length >= 2 ? distinct : nearby;
+  const distractorStart = (question + order) % candidates.length;
+  const choices = [candidates[distractorStart], candidates[(distractorStart + 1) % candidates.length]];
+  choices.splice((1 + question + order) % 3, 0, question);
+  const buttons = choices.map(index => {
+    const [label, slug] = words[index];
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'picture-choice';
-    button.setAttribute('aria-label', word);
-    button.append(topic.id === 'colors' ? swatch(detail) : picture(word, detail));
+    button.setAttribute('aria-label', label);
+    button.append(picture(label, slug));
     button.disabled = phase !== 'question';
     if (phase === 'correct' && index === question) {
       button.classList.add('is-correct');
@@ -313,9 +323,17 @@ function renderRound() {
   renderRoundPicker();
 }
 
-function correctResponse() {
-  const confirmation = pluralWords.has(target()) ? 'Those are ' : "That's ";
-  return 'Yes! ' + confirmation + targetPhrase() + '! You earned a star!';
+function movePastCorrectPicture() {
+  const current = state();
+  if (current.phase === 'correct') {
+    current.phase = 'question';
+    current.question += 1;
+  }
+}
+
+function leaveRound() {
+  advanceTicket += 1;
+  movePastCorrectPicture();
 }
 
 function pick(index, button) {
@@ -338,11 +356,36 @@ function pick(index, button) {
   renderStarBank();
   renderRound();
 
-  const response = complete ? completionMessage : correctResponse();
-  elements.status.textContent = response;
-  elements['hero-action'].focus({ preventScroll: true });
-  speak(response, complete ? 'complete' : 'correct');
-  celebrateStar();
+  if (complete) {
+    elements.status.textContent = completionMessage;
+    elements['hero-action'].focus({ preventScroll: true });
+    speak(completionMessage, 'complete');
+    celebrateStar();
+    return;
+  }
+
+  const ticket = ++advanceTicket;
+  elements.status.textContent = 'You found ' + targetPhrase() + '! You earned a star.';
+  const feedback = speak("That's right!", 'correct');
+  const animation = celebrateStar();
+  let audioDeadline;
+  const timeout = new Promise(resolve => {
+    audioDeadline = setTimeout(resolve, 1200);
+  });
+  const briefFeedback = Promise.race([feedback, timeout])
+    .catch(() => {})
+    .finally(() => clearTimeout(audioDeadline));
+
+  Promise.all([animation, briefFeedback]).then(() => {
+    if (ticket !== advanceTicket || state() !== current || current.phase !== 'correct') return;
+    movePastCorrectPicture();
+    saveProgress();
+    renderRound();
+    if (document.activeElement === document.body) {
+      elements['hero-action'].focus({ preventScroll: true });
+    }
+    speak(questionText());
+  });
 }
 
 function topicArt(option) {
@@ -350,18 +393,8 @@ function topicArt(option) {
   art.className = 'topic-art';
   art.setAttribute('aria-hidden', 'true');
   art.style.setProperty('--chip', option.chip);
-  if (option.icon) {
-    art.append(picture(...option.rounds[0].find(([word]) => word === option.icon)));
-  } else {
-    const samples = document.createElement('span');
-    samples.className = 'topic-colors';
-    for (const [, color] of option.rounds[0].slice(0, 4)) {
-      const sample = document.createElement('i');
-      sample.style.backgroundColor = color;
-      samples.append(sample);
-    }
-    art.append(samples);
-  }
+  const sample = option.rounds.flat().find(([, slug]) => slug === option.icon) ?? option.rounds[0][0];
+  art.append(picture(...sample));
   return art;
 }
 
@@ -380,6 +413,7 @@ function createTopics() {
     button.type = 'button';
     button.append(topicArt(option), option.name);
     button.addEventListener('click', () => {
+      leaveRound();
       topic = option;
       quiz.topic = option.id;
       saveProgress();
@@ -394,6 +428,7 @@ function createTopics() {
 }
 
 function selectRound(index) {
+  leaveRound();
   topicProgress().selected = index;
   saveProgress();
   renderRound();
@@ -409,7 +444,8 @@ function createRoundControls() {
     check.className = 'round-check';
     check.setAttribute('aria-hidden', 'true');
     check.append(icon('check'));
-    button.append('Round ' + (index + 1), check);
+    button.setAttribute('aria-label', 'Round ' + (index + 1));
+    button.append(String(index + 1), check);
     button.addEventListener('click', () => selectRound(index));
     elements['round-grid'].append(button);
   });
@@ -419,7 +455,7 @@ function replayRound() {
   const current = state();
   current.phase = 'question';
   current.question = 0;
-  current.order = (current.order + 1) % pictureChoices[0].length;
+  current.order = (current.order + 1) % 3;
   saveProgress();
   renderRound();
   elements['hero-action'].focus({ preventScroll: true });
@@ -437,12 +473,8 @@ elements['hero-action'].addEventListener('click', () => {
     return;
   }
 
-  if (current.phase === 'correct') {
-    current.phase = 'question';
-    current.question += 1;
-    saveProgress();
-    renderRound();
-  } else if (window.WordAudio?.muted) {
+  if (current.phase === 'correct') return;
+  if (window.WordAudio?.muted) {
     window.WordAudio.mute(false);
     renderSound();
   }

@@ -1,0 +1,2482 @@
+{
+  "banana": {
+    "title": "Banana-Single",
+    "author": "Evan-Amos",
+    "source": "https://commons.wikimedia.org/wiki/File:Banana-Single.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Banana-Single.jpg",
+    "file": "banana.webp"
+  },
+  "orange": {
+    "title": "Oranges - whole-halved-segment",
+    "author": "Ivar Leidus",
+    "source": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Oranges - whole-halved-segment.jpg",
+    "file": "orange.webp"
+  },
+  "strawberry": {
+    "title": "Garden strawberry (Fragaria × ananassa) single2",
+    "author": "Ivar Leidus",
+    "source": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Garden strawberry (Fragaria × ananassa) single2.jpg",
+    "file": "strawberry.webp"
+  },
+  "grapes": {
+    "title": "Grapes, Rostov-on-Don, Russia",
+    "author": "© Vyacheslav Argenberg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Grapes, Rostov-on-Don, Russia.jpg",
+    "file": "grapes.webp"
+  },
+  "pear": {
+    "title": "Pears",
+    "author": "Keith Weller",
+    "source": "https://commons.wikimedia.org/wiki/File:Pears.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Pears.jpg",
+    "file": "pear.webp"
+  },
+  "watermelon": {
+    "title": "Cut watermelon",
+    "author": "Ronggy",
+    "source": "https://commons.wikimedia.org/wiki/File:Cut_watermelon.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Cut watermelon.jpg",
+    "file": "watermelon.webp"
+  },
+  "lemon": {
+    "title": "P1030323",
+    "author": "Elena Chochkova",
+    "source": "https://commons.wikimedia.org/wiki/File:P1030323.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "P1030323.JPG",
+    "file": "lemon.webp"
+  },
+  "pineapple": {
+    "title": "കൈതച്ചക്ക",
+    "author": "Suniltg at Malayalam Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "കൈതച്ചക്ക.jpg",
+    "file": "pineapple.webp"
+  },
+  "cherry": {
+    "title": "Cherry season (48216568227)",
+    "author": "spurekar",
+    "source": "https://commons.wikimedia.org/wiki/File:Cherry_season_(48216568227).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Cherry season (48216568227).jpg",
+    "file": "cherry.webp"
+  },
+  "mango": {
+    "title": "Mangos - single and halved",
+    "author": "Ivar Leidus",
+    "source": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Mangos - single and halved.jpg",
+    "file": "mango.webp"
+  },
+  "blueberry": {
+    "title": "Blueberries",
+    "author": "The original Uploader was Oven Fresh at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Blueberries.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Blueberries.jpg",
+    "file": "blueberry.webp"
+  },
+  "raspberry": {
+    "title": "Raspberries (Rubus idaeus)",
+    "author": "Ivar Leidus",
+    "source": "https://commons.wikimedia.org/wiki/File:Raspberries_(Rubus_idaeus).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Raspberries (Rubus idaeus).jpg",
+    "file": "raspberry.webp"
+  },
+  "plum": {
+    "title": "Plums African Rose - whole, halved and slice",
+    "author": "Ivar Leidus",
+    "source": "https://commons.wikimedia.org/wiki/File:Plums_African_Rose_-_whole,_halved_and_slice.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Plums African Rose - whole, halved and slice.jpg",
+    "file": "plum.webp"
+  },
+  "lime": {
+    "title": "Lime Blossom",
+    "author": "Prosthetic Head",
+    "source": "https://commons.wikimedia.org/wiki/File:Lime_Blossom.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Lime Blossom.jpg",
+    "file": "lime.webp"
+  },
+  "avocado": {
+    "title": "Persea americana fruit 2",
+    "author": "B.navez",
+    "source": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Persea americana fruit 2.JPG",
+    "file": "avocado.webp"
+  },
+  "carrot": {
+    "title": "Vegetable-Carrot-Bundle-wStalks",
+    "author": "Evan-Amos",
+    "source": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Vegetable-Carrot-Bundle-wStalks.jpg",
+    "file": "carrot.webp"
+  },
+  "cucumber": {
+    "title": "ARS cucumber",
+    "author": "Stephen Ausmus, USDA ARS",
+    "source": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "ARS cucumber.jpg",
+    "file": "cucumber.webp"
+  },
+  "tomato": {
+    "title": "Tomato je",
+    "author": "Softeis",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Tomato je.jpg",
+    "file": "tomato.webp"
+  },
+  "potato": {
+    "title": "Patates",
+    "author": "Scott Bauer, USDA ARS",
+    "source": "https://commons.wikimedia.org/wiki/File:Patates.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Patates.jpg",
+    "file": "potato.webp"
+  },
+  "onion": {
+    "title": "Mixed onions",
+    "author": "© User:Colin / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Mixed onions.jpg",
+    "file": "onion.webp"
+  },
+  "lettuce": {
+    "title": "Iceberg lettuce in SB",
+    "author": "en:User:Geographer",
+    "source": "https://commons.wikimedia.org/wiki/File:Iceberg_lettuce_in_SB.jpg",
+    "license": "CC BY 1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/1.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Iceberg lettuce in SB.jpg",
+    "file": "lettuce.webp"
+  },
+  "pumpkin": {
+    "title": "FrenchMarketPumpkinsB",
+    "author": "Infrogmation of New Orleans",
+    "source": "https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "FrenchMarketPumpkinsB.jpg",
+    "file": "pumpkin.webp"
+  },
+  "bell-pepper": {
+    "title": "Green-Yellow-Red-Pepper-2009",
+    "author": "Kham Tran - www.khamtran.com",
+    "source": "https://commons.wikimedia.org/wiki/File:Green-Yellow-Red-Pepper-2009.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Green-Yellow-Red-Pepper-2009.jpg",
+    "file": "bell-pepper.webp"
+  },
+  "beet": {
+    "title": "Detroitdarkredbeets",
+    "author": "BriannaWalther",
+    "source": "https://commons.wikimedia.org/wiki/File:Detroitdarkredbeets.png",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Detroitdarkredbeets.png",
+    "file": "beet.webp"
+  },
+  "cat": {
+    "title": "Siam lilacpoint",
+    "author": "Karin Langner-Bahmann , upload von Martin Bahmann",
+    "source": "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Siam lilacpoint.jpg",
+    "file": "cat.webp"
+  },
+  "dog": {
+    "title": "Lengthy body Kanni",
+    "author": "Crkuberan",
+    "source": "https://commons.wikimedia.org/wiki/File:Lengthy_body_Kanni.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Lengthy body Kanni.jpg",
+    "file": "dog.webp"
+  },
+  "duck": {
+    "title": "Bucephala-albeola-010",
+    "author": "Mdf",
+    "source": "https://commons.wikimedia.org/wiki/File:Bucephala-albeola-010.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Bucephala-albeola-010.jpg",
+    "file": "duck.webp"
+  },
+  "rabbit": {
+    "title": "Oryctolagus cuniculus Rcdo",
+    "author": "JM Ligero Loarte",
+    "source": "https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_Rcdo.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Oryctolagus cuniculus Rcdo.jpg",
+    "file": "rabbit.webp"
+  },
+  "lion": {
+    "title": "020 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent",
+    "author": "© Giles Laurent , gileslaurent.com , License CC BY-SA",
+    "source": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "020 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent.jpg",
+    "file": "lion.webp"
+  },
+  "bird": {
+    "title": "House sparrow male in Prospect Park (53532)",
+    "author": "Rhododendrites",
+    "source": "https://commons.wikimedia.org/wiki/File:House_sparrow_male_in_Prospect_Park_(53532).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "House sparrow male in Prospect Park (53532).jpg",
+    "file": "bird.webp"
+  },
+  "fish": {
+    "title": "Gold fish1",
+    "author": "לינה אבוגוש",
+    "source": "https://commons.wikimedia.org/wiki/File:Gold_fish1.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Gold fish1.jpg",
+    "file": "fish.webp"
+  },
+  "frog": {
+    "title": "Red-eyed Leaf Frog (49661076226)",
+    "author": "Charlie Jackson",
+    "source": "https://commons.wikimedia.org/wiki/File:Red-eyed_Leaf_Frog_(49661076226).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Red-eyed Leaf Frog (49661076226).jpg",
+    "file": "frog.webp"
+  },
+  "horse": {
+    "title": "Nokota Horses cropped",
+    "author": "Nokota_Horses.jpg : François Marchal derivative work: Dana boomer ( talk )",
+    "source": "https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Nokota Horses cropped.jpg",
+    "file": "horse.webp"
+  },
+  "cow": {
+    "title": "Cow (Fleckvieh breed) Oeschinensee Slaunger 2009-07-07",
+    "author": "Kim Hansen",
+    "source": "https://commons.wikimedia.org/wiki/File:Cow_(Fleckvieh_breed)_Oeschinensee_Slaunger_2009-07-07.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Cow (Fleckvieh breed) Oeschinensee Slaunger 2009-07-07.jpg",
+    "file": "cow.webp"
+  },
+  "sheep": {
+    "title": "Flock of sheep",
+    "author": "Keith Weller",
+    "source": "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Flock of sheep.jpg",
+    "file": "sheep.webp"
+  },
+  "pig": {
+    "title": "Pig farm Vampula 1",
+    "author": "kallerna",
+    "source": "https://commons.wikimedia.org/wiki/File:Pig_farm_Vampula_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Pig farm Vampula 1.jpg",
+    "file": "pig.webp"
+  },
+  "goat": {
+    "title": "Hausziege 04",
+    "author": "Kuebi = Armin Kübelbeck",
+    "source": "https://commons.wikimedia.org/wiki/File:Hausziege_04.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Hausziege 04.jpg",
+    "file": "goat.webp"
+  },
+  "monkey": {
+    "title": "Macaca mulatta (22886604281)",
+    "author": "Donald Hobern from Copenhagen, Denmark",
+    "source": "https://commons.wikimedia.org/wiki/File:Macaca_mulatta_(22886604281).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Macaca mulatta (22886604281).jpg",
+    "file": "monkey.webp"
+  },
+  "bear": {
+    "title": "2010-kodiak-bear-1",
+    "author": "Yathin S Krishnappa",
+    "source": "https://commons.wikimedia.org/wiki/File:2010-kodiak-bear-1.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "2010-kodiak-bear-1.jpg",
+    "file": "bear.webp"
+  },
+  "tiger": {
+    "title": "Bengal tiger (Panthera tigris tigris) female 3 crop",
+    "author": "Charles James Sharp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Bengal tiger (Panthera tigris tigris) female 3 crop.jpg",
+    "file": "tiger.webp"
+  },
+  "penguin": {
+    "title": "South Shetland-2016-Deception Island–Chinstrap penguin (Pygoscelis antarctica) 04",
+    "author": "Andrew Shiva / Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:South_Shetland-2016-Deception_Island%E2%80%93Chinstrap_penguin_(Pygoscelis_antarctica)_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "South Shetland-2016-Deception Island–Chinstrap penguin (Pygoscelis antarctica) 04.jpg",
+    "file": "penguin.webp"
+  },
+  "shark": {
+    "title": "Corl0207 (28225976491)",
+    "author": "NOAA Photo Library",
+    "source": "https://commons.wikimedia.org/wiki/File:Corl0207_(28225976491).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Corl0207 (28225976491).jpg",
+    "file": "shark.webp"
+  },
+  "snail": {
+    "title": "Snail",
+    "author": "Geierunited",
+    "source": "https://commons.wikimedia.org/wiki/File:Snail.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Snail.jpg",
+    "file": "snail.webp"
+  },
+  "butterfly": {
+    "title": "Fesoj - Papilio machaon (by)",
+    "author": "fesoj",
+    "source": "https://commons.wikimedia.org/wiki/File:Fesoj_-_Papilio_machaon_(by).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Fesoj - Papilio machaon (by).jpg",
+    "file": "butterfly.webp"
+  },
+  "bee": {
+    "title": "The Lone Pollinator",
+    "author": "Tanner Smida",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Lone_Pollinator.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "The Lone Pollinator.jpg",
+    "file": "bee.webp"
+  },
+  "ant": {
+    "title": "Red Ant - March 2025",
+    "author": "Samantha Henneke from Seagrove, North Carolina, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Ant_-_March_2025.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Red Ant - March 2025.jpg",
+    "file": "ant.webp"
+  },
+  "chicken": {
+    "title": "Male and female chicken sitting together",
+    "author": "Andrei Niemimäki from Turku, Finland",
+    "source": "https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Male and female chicken sitting together.jpg",
+    "file": "chicken.webp"
+  },
+  "owl": {
+    "title": "Bubo bubo sibiricus - 01",
+    "author": "Carlos Delgado",
+    "source": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_sibiricus_-_01.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Bubo bubo sibiricus - 01.JPG",
+    "file": "owl.webp"
+  },
+  "fox": {
+    "title": "Portrait of a red fox in Rautas fjällurskog (4×3)",
+    "author": "ClaudiaTen",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Portrait of a red fox in Rautas fjällurskog (4×3).jpg",
+    "file": "fox.webp"
+  },
+  "kangaroo": {
+    "title": "Forester kangaroo (Macropus giganteus tasmaniensis) juvenile hopping Esk Valley",
+    "author": "Charles J. Sharp",
+    "source": "https://commons.wikimedia.org/wiki/File:Forester_kangaroo_(Macropus_giganteus_tasmaniensis)_juvenile_hopping_Esk_Valley.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Forester kangaroo (Macropus giganteus tasmaniensis) juvenile hopping Esk Valley.jpg",
+    "file": "kangaroo.webp"
+  },
+  "camel": {
+    "title": "07. Camel Profile, near Silverton, NSW, 07.07.2007",
+    "author": "Jjron",
+    "source": "https://commons.wikimedia.org/wiki/File:07._Camel_Profile,_near_Silverton,_NSW,_07.07.2007.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "07. Camel Profile, near Silverton, NSW, 07.07.2007.jpg",
+    "file": "camel.webp"
+  },
+  "kite": {
+    "title": "Kitesflying",
+    "author": "Jon Sullivan",
+    "source": "https://commons.wikimedia.org/wiki/File:Kitesflying.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Kitesflying.jpg",
+    "file": "kite.webp"
+  },
+  "teddy-bear": {
+    "title": "Teddy bear early 1900s - Smithsonian Museum of Natural History",
+    "author": "Smithsonian Museum of Natural History",
+    "source": "https://commons.wikimedia.org/wiki/File:Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Teddy bear early 1900s - Smithsonian Museum of Natural History.jpg",
+    "file": "teddy-bear.webp"
+  },
+  "toy-robot": {
+    "title": "Sony Qrio Robot",
+    "author": "Dschen Reinecke",
+    "source": "https://commons.wikimedia.org/wiki/File:Sony_Qrio_Robot.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Sony Qrio Robot.jpg",
+    "file": "toy-robot.webp"
+  },
+  "toy-train": {
+    "title": "Distler-Zug, um 1950 (Foto Sp b)",
+    "author": "Lothar Spurzem",
+    "source": "https://commons.wikimedia.org/wiki/File:Distler-Zug,_um_1950_(Foto_Sp_b).JPG",
+    "license": "CC BY-SA 2.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Distler-Zug, um 1950 (Foto Sp b).JPG",
+    "file": "toy-train.webp"
+  },
+  "doll": {
+    "title": "Poupée c 1870",
+    "author": "Photo: Andreas Praefcke",
+    "source": "https://commons.wikimedia.org/wiki/File:Poup%C3%A9e_c_1870.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Poupée c 1870.jpg",
+    "file": "doll.webp"
+  },
+  "blocks": {
+    "title": "Toyblocks",
+    "author": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyblocks.JPG",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Toyblocks.JPG",
+    "file": "blocks.webp"
+  },
+  "puzzle": {
+    "title": "Jigsaw puzzle 01 by Scouten",
+    "author": "Scouten",
+    "source": "https://commons.wikimedia.org/wiki/File:Jigsaw_puzzle_01_by_Scouten.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Jigsaw puzzle 01 by Scouten.jpg",
+    "file": "puzzle.webp"
+  },
+  "yo-yo": {
+    "title": "Yo-Yo-Plastic-Toy-Green",
+    "author": "Evan-Amos",
+    "source": "https://commons.wikimedia.org/wiki/File:Yo-Yo-Plastic-Toy-Green.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Yo-Yo-Plastic-Toy-Green.jpg",
+    "file": "yo-yo.webp"
+  },
+  "slide": {
+    "title": "A girl sliding in Valparaiso, Chile",
+    "author": "Havardtl",
+    "source": "https://commons.wikimedia.org/wiki/File:A_girl_sliding_in_Valparaiso,_Chile.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "A girl sliding in Valparaiso, Chile.jpg",
+    "file": "slide.webp"
+  },
+  "hula-hoop": {
+    "title": "Girl twirling Hula Hoop, 1958",
+    "author": "BeenAroundAWhile at en.wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Girl_twirling_Hula_Hoop,_1958.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Girl twirling Hula Hoop, 1958.jpg",
+    "file": "hula-hoop.webp"
+  },
+  "marbles": {
+    "title": "Marble collector - Flickr - smkybear",
+    "author": "Wendy",
+    "source": "https://commons.wikimedia.org/wiki/File:Marble_collector_-_Flickr_-_smkybear.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Marble collector - Flickr - smkybear.jpg",
+    "file": "marbles.webp"
+  },
+  "balloon": {
+    "title": "Congrats bqt",
+    "author": "Photographer: Warren Denning. Creative Director: Stan Weir. Marketing Director: Tim Vlamis",
+    "source": "https://commons.wikimedia.org/wiki/File:Congrats_bqt.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Congrats bqt.jpg",
+    "file": "balloon.webp"
+  },
+  "crayons": {
+    "title": "Crayones cera",
+    "author": "Jorge Barrios",
+    "source": "https://commons.wikimedia.org/wiki/File:Crayones_cera.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Crayones cera.jpg",
+    "file": "crayons.webp"
+  },
+  "paintbrush": {
+    "title": "Paintbrushes",
+    "author": "Krestavilis at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Paintbrushes.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Paintbrushes.jpg",
+    "file": "paintbrush.webp"
+  },
+  "bubbles": {
+    "title": "Reflection in a soap bubble edit",
+    "author": "Brocken Inaglory . The image was edited by user:Alvesgaspar",
+    "source": "https://commons.wikimedia.org/wiki/File:Reflection_in_a_soap_bubble_edit.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Reflection in a soap bubble edit.jpg",
+    "file": "bubbles.webp"
+  },
+  "model-airplane": {
+    "title": "Model B747-400 - SINGAPORE AIRLINES",
+    "author": "Poudou99",
+    "source": "https://commons.wikimedia.org/wiki/File:Model_B747-400_-_SINGAPORE_AIRLINES.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Model B747-400 - SINGAPORE AIRLINES.jpg",
+    "file": "model-airplane.webp"
+  },
+  "bat": {
+    "title": "Fourbats",
+    "author": "The original uploader was Anetode at English Wikipedia .",
+    "source": "https://commons.wikimedia.org/wiki/File:Fourbats.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Fourbats.jpg",
+    "file": "bat.webp"
+  },
+  "racket": {
+    "title": "Squash-racquet-and-ball",
+    "author": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Squash-racquet-and-ball.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Squash-racquet-and-ball.jpg",
+    "file": "racket.webp"
+  },
+  "frisbee": {
+    "title": "Frisbee 090719",
+    "author": "Petey21",
+    "source": "https://commons.wikimedia.org/wiki/File:Frisbee_090719.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Frisbee 090719.jpg",
+    "file": "frisbee.webp"
+  },
+  "rocking-horse": {
+    "title": "Rocking Horse",
+    "author": "The Children's Museum of Indianapolis",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Childrens_Museum_of_Indianapolis_-_Rocking_Horse.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "The Childrens Museum of Indianapolis - Rocking Horse.jpg",
+    "file": "rocking-horse.webp"
+  },
+  "chalk": {
+    "title": "Sidewalk chalk",
+    "author": "Nakaner",
+    "source": "https://commons.wikimedia.org/wiki/File:Sidewalk_chalk.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Sidewalk chalk.jpg",
+    "file": "chalk.webp"
+  },
+  "bread": {
+    "title": "Korb mit Brötchen",
+    "author": "3268zauber",
+    "source": "https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Korb mit Brötchen.JPG",
+    "file": "bread.webp"
+  },
+  "cheese": {
+    "title": "International cheese platters",
+    "author": "Tim Reckmann",
+    "source": "https://commons.wikimedia.org/wiki/File:International_cheese_platters.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "International cheese platters.jpg",
+    "file": "cheese.webp"
+  },
+  "egg": {
+    "title": "Huevo frito",
+    "author": "Horacio Cambeiro",
+    "source": "https://commons.wikimedia.org/wiki/File:Huevo_frito.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Huevo frito.jpg",
+    "file": "egg.webp"
+  },
+  "rice": {
+    "title": "Meshi 001",
+    "author": "Ocdp",
+    "source": "https://commons.wikimedia.org/wiki/File:Meshi_001.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Meshi 001.jpg",
+    "file": "rice.webp"
+  },
+  "soup": {
+    "title": "Asparagus soup (spargelsuppe)",
+    "author": "Petar Milošević",
+    "source": "https://commons.wikimedia.org/wiki/File:Asparagus_soup_(spargelsuppe).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Asparagus soup (spargelsuppe).jpg",
+    "file": "soup.webp"
+  },
+  "sandwich": {
+    "title": "Bacon, lettuce, tomato, and avocado",
+    "author": "Jami430",
+    "source": "https://commons.wikimedia.org/wiki/File:Bacon,_lettuce,_tomato,_and_avocado.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Bacon, lettuce, tomato, and avocado.jpg",
+    "file": "sandwich.webp"
+  },
+  "pizza": {
+    "title": "Pizza-3007395",
+    "author": "igorovsyannykov",
+    "source": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Pizza-3007395.jpg",
+    "file": "pizza.webp"
+  },
+  "cake": {
+    "title": "Pound layer cake",
+    "author": "Scheinwerfermann",
+    "source": "https://commons.wikimedia.org/wiki/File:Pound_layer_cake.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Pound layer cake.jpg",
+    "file": "cake.webp"
+  },
+  "pancake": {
+    "title": "Foodiesfeed.com pouring-honey-on-pancakes-with-walnuts",
+    "author": "Mae Mu",
+    "source": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Foodiesfeed.com pouring-honey-on-pancakes-with-walnuts.jpg",
+    "file": "pancake.webp"
+  },
+  "yogurt": {
+    "title": "Joghurt",
+    "author": "No machine-readable author provided. Rainer Zenz assumed (based on copyright claims).",
+    "source": "https://commons.wikimedia.org/wiki/File:Joghurt.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Joghurt.jpg",
+    "file": "yogurt.webp"
+  },
+  "milk": {
+    "title": "Glass of Milk (33657535532)",
+    "author": "NIAID",
+    "source": "https://commons.wikimedia.org/wiki/File:Glass_of_Milk_(33657535532).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Glass of Milk (33657535532).jpg",
+    "file": "milk.webp"
+  },
+  "butter": {
+    "title": "Švédský koláč naruby 904 (cropped)",
+    "author": "Matěj Baťha",
+    "source": "https://commons.wikimedia.org/wiki/File:%C5%A0v%C3%A9dsk%C3%BD_kol%C3%A1%C4%8D_naruby_904_(cropped).JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Švédský koláč naruby 904 (cropped).JPG",
+    "file": "butter.webp"
+  },
+  "cereal": {
+    "title": "NCI Visuals Food Meal Breakfast",
+    "author": "Unknown photographer/artist",
+    "source": "https://commons.wikimedia.org/wiki/File:NCI_Visuals_Food_Meal_Breakfast.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "NCI Visuals Food Meal Breakfast.jpg",
+    "file": "cereal.webp"
+  },
+  "pasta": {
+    "title": "(Pasta) by David Adam Kess (pic.2)",
+    "author": "David Adam Kess",
+    "source": "https://commons.wikimedia.org/wiki/File:(Pasta)_by_David_Adam_Kess_(pic.2).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "(Pasta) by David Adam Kess (pic.2).jpg",
+    "file": "pasta.webp"
+  },
+  "burger": {
+    "title": "RedDot Burger",
+    "author": "Hongreddotbrewhouse",
+    "source": "https://commons.wikimedia.org/wiki/File:RedDot_Burger.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "RedDot Burger.jpg",
+    "file": "burger.webp"
+  },
+  "toast": {
+    "title": "Toast-3",
+    "author": "Rainer Z ...",
+    "source": "https://commons.wikimedia.org/wiki/File:Toast-3.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Toast-3.jpg",
+    "file": "toast.webp"
+  },
+  "muffin": {
+    "title": "NCI Visuals Food Muffins",
+    "author": "Unknown photographer/artist",
+    "source": "https://commons.wikimedia.org/wiki/File:NCI_Visuals_Food_Muffins.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "NCI Visuals Food Muffins.jpg",
+    "file": "muffin.webp"
+  },
+  "ice-cream": {
+    "title": "Vanilla Ice Cream Cone at Camp Manitoulin",
+    "author": "Steven Depolo",
+    "source": "https://commons.wikimedia.org/wiki/File:Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Vanilla Ice Cream Cone at Camp Manitoulin.jpg",
+    "file": "ice-cream.webp"
+  },
+  "chocolate": {
+    "title": "Three Bars (1)",
+    "author": "Lynnereal",
+    "source": "https://commons.wikimedia.org/wiki/File:Three_Bars_(1).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Three Bars (1).jpg",
+    "file": "chocolate.webp"
+  },
+  "honey": {
+    "title": "Runny hunny",
+    "author": "Scott Bauer, USDA ARS",
+    "source": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Runny hunny.jpg",
+    "file": "honey.webp"
+  },
+  "juice": {
+    "title": "Orangejuice",
+    "author": "rawpixel.com",
+    "source": "https://commons.wikimedia.org/wiki/File:Orangejuice.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Orangejuice.jpg",
+    "file": "juice.webp"
+  },
+  "crackers": {
+    "title": "Crackers with herring and garlic sauce",
+    "author": "Giovanni JL from Singapore",
+    "source": "https://commons.wikimedia.org/wiki/File:Crackers_with_herring_and_garlic_sauce.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Crackers with herring and garlic sauce.jpg",
+    "file": "crackers.webp"
+  },
+  "pretzel": {
+    "title": "BrezelnSalz02 (cropped)",
+    "author": "Sundar1",
+    "source": "https://commons.wikimedia.org/wiki/File:BrezelnSalz02_(cropped).JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "BrezelnSalz02 (cropped).JPG",
+    "file": "pretzel.webp"
+  },
+  "donut": {
+    "title": "Glazed-Donut",
+    "author": "Evan-Amos",
+    "source": "https://commons.wikimedia.org/wiki/File:Glazed-Donut.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Glazed-Donut.jpg",
+    "file": "donut.webp"
+  },
+  "shirt": {
+    "title": "Charvet shirt",
+    "author": "Author of the photograph unknown.",
+    "source": "https://commons.wikimedia.org/wiki/File:Charvet_shirt.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Charvet shirt.jpg",
+    "file": "shirt.webp"
+  },
+  "pants": {
+    "title": "Trousers-colourisolated",
+    "author": "Dressed_for_summer.jpg : Ed Yourdon derivative work: Themightyquill ( talk )",
+    "source": "https://commons.wikimedia.org/wiki/File:Trousers-colourisolated.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Trousers-colourisolated.jpg",
+    "file": "pants.webp"
+  },
+  "socks": {
+    "title": "HandKnittedWhiteLaceSock",
+    "author": "Loggie-log",
+    "source": "https://commons.wikimedia.org/wiki/File:HandKnittedWhiteLaceSock.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "HandKnittedWhiteLaceSock.jpg",
+    "file": "socks.webp"
+  },
+  "dress": {
+    "title": "Afternoon ensemble",
+    "author": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Afternoon_ensemble_MET_63.212a-b_CP4.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Afternoon ensemble MET 63.212a-b CP4.jpg",
+    "file": "dress.webp"
+  },
+  "gloves": {
+    "title": "Centre de Documentació Museu Tèxtil de Terrassa- Reserves- Teixits- Guants002",
+    "author": "Kippelboy",
+    "source": "https://commons.wikimedia.org/wiki/File:Centre_de_Documentaci%C3%B3_Museu_T%C3%A8xtil_de_Terrassa-_Reserves-_Teixits-_Guants002.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Centre de Documentació Museu Tèxtil de Terrassa- Reserves- Teixits- Guants002.JPG",
+    "file": "gloves.webp"
+  },
+  "scarf": {
+    "title": "100% Kaschmir Wolle vonk kaschmirprodukte.de",
+    "author": "https://www.kaschmirprodukte.de",
+    "source": "https://commons.wikimedia.org/wiki/File:100%25_Kaschmir_Wolle_vonk_kaschmirprodukte.de.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "100% Kaschmir Wolle vonk kaschmirprodukte.de.jpg",
+    "file": "scarf.webp"
+  },
+  "boots": {
+    "title": "Cliff Climbers Combat boot Shoes Blast",
+    "author": "Cliff Climbers",
+    "source": "https://commons.wikimedia.org/wiki/File:Cliff_Climbers_Combat_boot_Shoes_Blast.png",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "changes": "Resized and converted to WebP",
+    "filename": "Cliff Climbers Combat boot Shoes Blast.png",
+    "file": "boots.webp"
+  },
+  "sweater": {
+    "title": "Selburose-sweater",
+    "author": "Nils R. Barth",
+    "source": "https://commons.wikimedia.org/wiki/File:Selburose-sweater.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Selburose-sweater.jpg",
+    "file": "sweater.webp"
+  },
+  "belt": {
+    "title": "Germany Belt-and-Buckle-02",
+    "author": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+    "source": "https://commons.wikimedia.org/wiki/File:Germany_Belt-and-Buckle-02.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Germany Belt-and-Buckle-02.jpg",
+    "file": "belt.webp"
+  },
+  "cap": {
+    "title": "Basecap New York Yankees",
+    "author": "Ulrich Waack",
+    "source": "https://commons.wikimedia.org/wiki/File:Basecap_New_York_Yankees.jpg",
+    "license": "CC BY-SA 2.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Basecap New York Yankees.jpg",
+    "file": "cap.webp"
+  },
+  "tie": {
+    "title": "Memphis tie 1A",
+    "author": "Affärside",
+    "source": "https://commons.wikimedia.org/wiki/File:Memphis_tie_1A.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Memphis tie 1A.JPG",
+    "file": "tie.webp"
+  },
+  "raincoat": {
+    "title": "David Julian Kirchner (cropped)",
+    "author": "Donni Schoenemond",
+    "source": "https://commons.wikimedia.org/wiki/File:David_Julian_Kirchner_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "David Julian Kirchner (cropped).jpg",
+    "file": "raincoat.webp"
+  },
+  "mittens": {
+    "title": "Southern Sami Mittens Norway",
+    "author": "Thorguds",
+    "source": "https://commons.wikimedia.org/wiki/File:Southern_Sami_Mittens_Norway.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Southern Sami Mittens Norway.JPG",
+    "file": "mittens.webp"
+  },
+  "sneakers": {
+    "title": "Air Jordan 1 Banned",
+    "author": "HI 622",
+    "source": "https://commons.wikimedia.org/wiki/File:Air_Jordan_1_Banned.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Air Jordan 1 Banned.jpg",
+    "file": "sneakers.webp"
+  },
+  "slippers": {
+    "title": "Slippers",
+    "author": "PiccoloNamek at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Slippers.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Slippers.jpg",
+    "file": "slippers.webp"
+  },
+  "apron": {
+    "title": "Preparing the Cake (5285262061)",
+    "author": "Serge Melki from Indianapolis, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:Preparing_the_Cake_(5285262061).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Preparing the Cake (5285262061).jpg",
+    "file": "apron.webp"
+  },
+  "overalls": {
+    "title": "PalmercarpenterA",
+    "author": "Alfred T. Palmer",
+    "source": "https://commons.wikimedia.org/wiki/File:PalmercarpenterA.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "PalmercarpenterA.jpg",
+    "file": "overalls.webp"
+  },
+  "chair": {
+    "title": "Set of fourteen side chairs",
+    "author": "Thomas Chippendale",
+    "source": "https://commons.wikimedia.org/wiki/File:Set_of_fourteen_side_chairs_MET_DP110780.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Set of fourteen side chairs MET DP110780.jpg",
+    "file": "chair.webp"
+  },
+  "table": {
+    "title": "Beautiful Baroque gilded table from the Cinquantenaire Museum (Bruxelles, Belgium)",
+    "author": "Neoclassicism Enthusiast",
+    "source": "https://commons.wikimedia.org/wiki/File:Beautiful_Baroque_gilded_table_from_the_Cinquantenaire_Museum_(Bruxelles,_Belgium).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Beautiful Baroque gilded table from the Cinquantenaire Museum (Bruxelles, Belgium).jpg",
+    "file": "table.webp"
+  },
+  "bed": {
+    "title": "2008-04-12 Freilichtmuseum Detmold (11)",
+    "author": "R-E-AL ( talk | contribs | Gallery ) (German Wikipedia)",
+    "source": "https://commons.wikimedia.org/wiki/File:2008-04-12_Freilichtmuseum_Detmold_(11).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "2008-04-12 Freilichtmuseum Detmold (11).jpg",
+    "file": "bed.webp"
+  },
+  "couch": {
+    "title": "2009-05-16 Main office lobby at Hampton Forest Apartments",
+    "author": "Ildar Sagdejev ( Specious )",
+    "source": "https://commons.wikimedia.org/wiki/File:2009-05-16_Main_office_lobby_at_Hampton_Forest_Apartments.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "2009-05-16 Main office lobby at Hampton Forest Apartments.jpg",
+    "file": "couch.webp"
+  },
+  "lamp": {
+    "title": "Wide array of lamps",
+    "author": "Ragesoss",
+    "source": "https://commons.wikimedia.org/wiki/File:Wide_array_of_lamps.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Wide array of lamps.jpg",
+    "file": "lamp.webp"
+  },
+  "window": {
+    "title": "Atua Kosua shrine4",
+    "author": "Shahadusadik",
+    "source": "https://commons.wikimedia.org/wiki/File:Atua_Kosua_shrine4.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Atua Kosua shrine4.jpg",
+    "file": "window.webp"
+  },
+  "clock": {
+    "title": "Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit",
+    "author": "Christoph Braun",
+    "source": "https://commons.wikimedia.org/wiki/File:Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit.jpg",
+    "file": "clock.webp"
+  },
+  "cup": {
+    "title": "Cup and Saucer (image 1 of 3)",
+    "author": "Vincennes Porcelain (France, circa 1739–1756), Francois Binet (France, active 1750-1775, born 1731)",
+    "source": "https://commons.wikimedia.org/wiki/File:Cup_and_Saucer_LACMA_47.35.6a-b_(1_of_3).jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Cup and Saucer LACMA 47.35.6a-b (1 of 3).jpg",
+    "file": "cup.webp"
+  },
+  "plate": {
+    "title": "Botanical plate with spray of fruiting Indian Bean Tree",
+    "author": "Chelsea porcelain factory",
+    "source": "https://commons.wikimedia.org/wiki/File:Botanical_plate_with_spray_of_fruiting_Indian_Bean_Tree_MET_DP-1687-038_(cropped).jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Botanical plate with spray of fruiting Indian Bean Tree MET DP-1687-038 (cropped).jpg",
+    "file": "plate.webp"
+  },
+  "spoon": {
+    "title": "Soup Spoon",
+    "author": "Donovan Govan.",
+    "source": "https://commons.wikimedia.org/wiki/File:Soup_Spoon.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Soup Spoon.jpg",
+    "file": "spoon.webp"
+  },
+  "bowl": {
+    "title": "Bowl with Decoration of the \"Three Friends\"",
+    "author": "",
+    "source": "https://commons.wikimedia.org/wiki/File:China,_Jiangxi_province,_Jingdezhen,_Ming_dynasty_(1368-1644),_Xuande_mark_-_Bowl_with_Decoration_of_the_%22Three_Friends%22_-_1953.631_-_Cleveland_Museum_of_Art.tif",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Xuande mark - Bowl with Decoration of the \"Three Friends\" - 1953.631 - Cleveland Museum of Art.tif",
+    "file": "bowl.webp"
+  },
+  "kettle": {
+    "title": "Bernadotte Wasserkessel",
+    "author": "I, Holger.Ellgaard",
+    "source": "https://commons.wikimedia.org/wiki/File:Bernadotte_Wasserkessel.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Bernadotte Wasserkessel.jpg",
+    "file": "kettle.webp"
+  },
+  "pillow": {
+    "title": "Pillows on a hotel bed",
+    "author": "Amin",
+    "source": "https://commons.wikimedia.org/wiki/File:Pillows_on_a_hotel_bed.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Pillows on a hotel bed.jpg",
+    "file": "pillow.webp"
+  },
+  "blanket": {
+    "title": "Cutecathaha",
+    "author": "RyanKola",
+    "source": "https://commons.wikimedia.org/wiki/File:Cutecathaha.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Cutecathaha.jpg",
+    "file": "blanket.webp"
+  },
+  "toothbrush": {
+    "title": "Toothbrush 20050716 004",
+    "author": "Jonas Bergsten",
+    "source": "https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Toothbrush 20050716 004.jpg",
+    "file": "toothbrush.webp"
+  },
+  "comb": {
+    "title": "Plastic comb, 2015-06-07",
+    "author": "Crisco 1492",
+    "source": "https://commons.wikimedia.org/wiki/File:Plastic_comb,_2015-06-07.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Plastic comb, 2015-06-07.jpg",
+    "file": "comb.webp"
+  },
+  "towel": {
+    "title": "Zusammengelegte Handtücher",
+    "author": "User:Mattes",
+    "source": "https://commons.wikimedia.org/wiki/File:Zusammengelegte_Handt%C3%BCcher.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Zusammengelegte Handtücher.jpg",
+    "file": "towel.webp"
+  },
+  "mirror": {
+    "title": "Mirror",
+    "author": "Cgs",
+    "source": "https://commons.wikimedia.org/wiki/File:Mirror.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Mirror.jpg",
+    "file": "mirror.webp"
+  },
+  "soap": {
+    "title": "Handmade soap cropped and simplified",
+    "author": "I, Malene",
+    "source": "https://commons.wikimedia.org/wiki/File:Handmade_soap_cropped_and_simplified.jpg",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "changes": "Resized and converted to WebP",
+    "filename": "Handmade soap cropped and simplified.jpg",
+    "file": "soap.webp"
+  },
+  "broom": {
+    "title": "BroomsforSale",
+    "author": "Edal Anton Lefterov",
+    "source": "https://commons.wikimedia.org/wiki/File:BroomsforSale.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "BroomsforSale.jpg",
+    "file": "broom.webp"
+  },
+  "bucket": {
+    "title": "Gotland-Bottarve Museumshof 07",
+    "author": "Wolfgang Sauber",
+    "source": "https://commons.wikimedia.org/wiki/File:Gotland-Bottarve_Museumshof_07.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Gotland-Bottarve Museumshof 07.jpg",
+    "file": "bucket.webp"
+  },
+  "box": {
+    "title": "Box.agr",
+    "author": "ArnoldReinhold",
+    "source": "https://commons.wikimedia.org/wiki/File:Box.agr.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Box.agr.jpg",
+    "file": "box.webp"
+  },
+  "key": {
+    "title": "Solex 99 30 padlock with keys (DSCF2659)",
+    "author": "Trougnouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Solex 99 30 padlock with keys (DSCF2659).jpg",
+    "file": "key.webp"
+  },
+  "book": {
+    "title": "Gutenberg Bible, Lenox Copy, New York Public Library, 2009. Pic 01",
+    "author": "NYC Wanderer (Kevin Eng)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Gutenberg Bible, Lenox Copy, New York Public Library, 2009. Pic 01.jpg",
+    "file": "book.webp"
+  },
+  "bag": {
+    "title": "Mi'kmaq porcupine quill purse (40412695490)",
+    "author": "Thomas Quine",
+    "source": "https://commons.wikimedia.org/wiki/File:Mi%27kmaq_porcupine_quill_purse_(40412695490).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Mi'kmaq porcupine quill purse (40412695490).jpg",
+    "file": "bag.webp"
+  },
+  "bottle": {
+    "title": "Bouteille",
+    "author": "Aurélien Mole",
+    "source": "https://commons.wikimedia.org/wiki/File:Bouteille.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Bouteille.jpg",
+    "file": "bottle.webp"
+  },
+  "tree": {
+    "title": "Usamljeni jasen - panoramio (cropped)",
+    "author": "menergo",
+    "source": "https://commons.wikimedia.org/wiki/File:Usamljeni_jasen_-_panoramio_(cropped).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Usamljeni jasen - panoramio (cropped).jpg",
+    "file": "tree.webp"
+  },
+  "leaf": {
+    "title": "Lisc lipy",
+    "author": "Krzysztof P. Jasiutowicz",
+    "source": "https://commons.wikimedia.org/wiki/File:Lisc_lipy.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Lisc lipy.jpg",
+    "file": "leaf.webp"
+  },
+  "flower": {
+    "title": "Magnolia grandiflora - flower 1",
+    "author": "Ianaré Sévi",
+    "source": "https://commons.wikimedia.org/wiki/File:Magnolia_grandiflora_-_flower_1.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Magnolia grandiflora - flower 1.jpg",
+    "file": "flower.webp"
+  },
+  "river": {
+    "title": "Pirogue running on the Mekong at golden hour between Don Det and Don Khon Laos",
+    "author": "Basile Morin",
+    "source": "https://commons.wikimedia.org/wiki/File:Pirogue_running_on_the_Mekong_at_golden_hour_between_Don_Det_and_Don_Khon_Laos.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Pirogue running on the Mekong at golden hour between Don Det and Don Khon Laos.jpg",
+    "file": "river.webp"
+  },
+  "lake": {
+    "title": "Lake Idro Italy 2005-08-16",
+    "author": "No machine-readable author provided. Marius~commonswiki assumed (based on copyright claims).",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Idro_Italy_2005-08-16.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Lake Idro Italy 2005-08-16.jpg",
+    "file": "lake.webp"
+  },
+  "mountain": {
+    "title": "Mount Elbert and horses",
+    "author": "David Herrera from Albuquerque, NM, Bernalillo",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Elbert_and_horses.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Mount Elbert and horses.jpg",
+    "file": "mountain.webp"
+  },
+  "rain": {
+    "title": "Hard rain on a roof",
+    "author": "W.carter",
+    "source": "https://commons.wikimedia.org/wiki/File:Hard_rain_on_a_roof.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Hard rain on a roof.jpg",
+    "file": "rain.webp"
+  },
+  "snow": {
+    "title": "CargoNet Di 12 Euro 4000 Lønsdal - Bolna",
+    "author": "Kabelleger / David Gubler ( http://www.bahnbilder.ch ).",
+    "source": "https://commons.wikimedia.org/wiki/File:CargoNet_Di_12_Euro_4000_L%C3%B8nsdal_-_Bolna.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "CargoNet Di 12 Euro 4000 Lønsdal - Bolna.jpg",
+    "file": "snow.webp"
+  },
+  "rainbow": {
+    "title": "Double-alaskan-rainbow",
+    "author": "Eric Rolph at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Double-alaskan-rainbow.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "changes": "Resized and converted to WebP",
+    "filename": "Double-alaskan-rainbow.jpg",
+    "file": "rainbow.webp"
+  },
+  "hill": {
+    "title": "Uliveti monte cinto",
+    "author": "Rics1299",
+    "source": "https://commons.wikimedia.org/wiki/File:Uliveti_monte_cinto.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Uliveti monte cinto.JPG",
+    "file": "hill.webp"
+  },
+  "beach": {
+    "title": "Race point (308191326)",
+    "author": "Art01852",
+    "source": "https://commons.wikimedia.org/wiki/File:Race_point_(308191326).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Race point (308191326).jpg",
+    "file": "beach.webp"
+  },
+  "sand": {
+    "title": "Libya 4608 Idehan Ubari Dunes Luca Galuzzi 2007",
+    "author": "Luca Galuzzi ( Lucag )",
+    "source": "https://commons.wikimedia.org/wiki/File:Libya_4608_Idehan_Ubari_Dunes_Luca_Galuzzi_2007.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "changes": "Resized and converted to WebP",
+    "filename": "Libya 4608 Idehan Ubari Dunes Luca Galuzzi 2007.jpg",
+    "file": "sand.webp"
+  },
+  "shell": {
+    "title": "Conchiglie Seashells 01",
+    "author": "Alessio Sbarbaro User_talk:Yoggysot",
+    "source": "https://commons.wikimedia.org/wiki/File:Conchiglie_Seashells_01.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "changes": "Resized and converted to WebP",
+    "filename": "Conchiglie Seashells 01.jpg",
+    "file": "shell.webp"
+  },
+  "pond": {
+    "title": "Cornjum, Martenastate 010",
+    "author": "Agnes Monkelbaan",
+    "source": "https://commons.wikimedia.org/wiki/File:Cornjum,_Martenastate_010.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Cornjum, Martenastate 010.jpg",
+    "file": "pond.webp"
+  },
+  "waterfall": {
+    "title": "Cascada Dynjandi, Vestfirðir, Islandia, 2014-08-14, DD 136-138 HDR",
+    "author": "Diego Delso",
+    "source": "https://commons.wikimedia.org/wiki/File:Cascada_Dynjandi,_Vestfir%C3%B0ir,_Islandia,_2014-08-14,_DD_136-138_HDR.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Cascada Dynjandi, Vestfirðir, Islandia, 2014-08-14, DD 136-138 HDR.JPG",
+    "file": "waterfall.webp"
+  },
+  "pebble": {
+    "title": "Pebble Dash (15366562092)",
+    "author": "wardyboy400",
+    "source": "https://commons.wikimedia.org/wiki/File:Pebble_Dash_(15366562092).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Pebble Dash (15366562092).jpg",
+    "file": "pebble.webp"
+  },
+  "mushroom": {
+    "title": "Sparrige Schüppling (Pholiota squarrosa)",
+    "author": "Holger Krisp",
+    "source": "https://commons.wikimedia.org/wiki/File:Sparrige_Sch%C3%BCppling_(Pholiota_squarrosa).jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Sparrige Schüppling (Pholiota squarrosa).jpg",
+    "file": "mushroom.webp"
+  },
+  "branch": {
+    "title": "Branches (DSC 0326)",
+    "author": "Trougnouf (Benoit Brummer)",
+    "source": "https://commons.wikimedia.org/wiki/File:Branches_(DSC_0326).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Branches (DSC 0326).jpg",
+    "file": "branch.webp"
+  },
+  "pinecone": {
+    "title": "Pinus coulteri MHNT Cone",
+    "author": "Didier Descouens",
+    "source": "https://commons.wikimedia.org/wiki/File:Pinus_coulteri_MHNT_Cone.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Pinus coulteri MHNT Cone.jpg",
+    "file": "pinecone.webp"
+  },
+  "path": {
+    "title": "Lush greenery of the Kangla Fort (Kangla Palace), the ancient capital of Kangleipak — Early modern era street lamps — Old Footpath",
+    "author": "Haoreima",
+    "source": "https://commons.wikimedia.org/wiki/File:Lush_greenery_of_the_Kangla_Fort_(Kangla_Palace),_the_ancient_capital_of_Kangleipak_%E2%80%94_Early_modern_era_street_lamps_%E2%80%94_Old_Footpath.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Lush greenery of the Kangla Fort (Kangla Palace), the ancient capital of Kangleipak — Early modern era street lamps — Old Footpath.jpg",
+    "file": "path.webp"
+  },
+  "seed": {
+    "title": "Разнообразие семян",
+    "author": "Alexander Klepnev",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%B8%D0%B5_%D1%81%D0%B5%D0%BC%D1%8F%D0%BD.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Разнообразие семян.jpg",
+    "file": "seed.webp"
+  },
+  "moon": {
+    "title": "FullMoon2010",
+    "author": "Gregory H. Revera",
+    "source": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "FullMoon2010.jpg",
+    "file": "moon.webp"
+  },
+  "car": {
+    "title": "White Toyota Corolla sedan in San Jose California dllu",
+    "author": "Daniel Lu ( User:dllu )",
+    "source": "https://commons.wikimedia.org/wiki/File:White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "White Toyota Corolla sedan in San Jose California dllu.jpg",
+    "file": "car.webp"
+  },
+  "bus": {
+    "title": "LTZ1328-19-20241030-160332",
+    "author": "SIA321",
+    "source": "https://commons.wikimedia.org/wiki/File:LTZ1328-19-20241030-160332.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "LTZ1328-19-20241030-160332.jpg",
+    "file": "bus.webp"
+  },
+  "train": {
+    "title": "Поезд на фоне горы Шатрище. Воронежская область",
+    "author": "Алексей Задонский",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B5%D0%B7%D0%B4_%D0%BD%D0%B0_%D1%84%D0%BE%D0%BD%D0%B5_%D0%B3%D0%BE%D1%80%D1%8B_%D0%A8%D0%B0%D1%82%D1%80%D0%B8%D1%89%D0%B5._%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Поезд на фоне горы Шатрище. Воронежская область.jpg",
+    "file": "train.webp"
+  },
+  "bicycle": {
+    "title": "Left side of Flying Pigeon",
+    "author": "齐健 from Peking, People's Republic of China",
+    "source": "https://commons.wikimedia.org/wiki/File:Left_side_of_Flying_Pigeon.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Left side of Flying Pigeon.jpg",
+    "file": "bicycle.webp"
+  },
+  "truck": {
+    "title": "2001 Ford F-250 Super Duty XL regular cab flatbed, front left, 05-17-2025",
+    "author": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2001_Ford_F-250_Super_Duty_XL_regular_cab_flatbed,_front_left,_05-17-2025.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "2001 Ford F-250 Super Duty XL regular cab flatbed, front left, 05-17-2025.jpg",
+    "file": "truck.webp"
+  },
+  "boat": {
+    "title": "Motorboat at Kankaria lake",
+    "author": "Kondicherry",
+    "source": "https://commons.wikimedia.org/wiki/File:Motorboat_at_Kankaria_lake.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Motorboat at Kankaria lake.JPG",
+    "file": "boat.webp"
+  },
+  "helicopter": {
+    "title": "VH-SUF Taking Off",
+    "author": "Fly45yt",
+    "source": "https://commons.wikimedia.org/wiki/File:VH-SUF_Taking_Off.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "VH-SUF Taking Off.jpg",
+    "file": "helicopter.webp"
+  },
+  "ship": {
+    "title": "Containerterminal Altenwerder (Hamburg-Altenwerder).Iris Bolten.4.phb.ajb",
+    "author": "Bild: © Ajepbah / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Containerterminal_Altenwerder_(Hamburg-Altenwerder).Iris_Bolten.4.phb.ajb.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Containerterminal Altenwerder (Hamburg-Altenwerder).Iris Bolten.4.phb.ajb.jpg",
+    "file": "ship.webp"
+  },
+  "van": {
+    "title": "2018 Ford Transit Custom 300 Base 2.0 facelift",
+    "author": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Ford_Transit_Custom_300_Base_2.0_facelift.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "2018 Ford Transit Custom 300 Base 2.0 facelift.jpg",
+    "file": "van.webp"
+  },
+  "ambulance": {
+    "title": "Stockholm, ambulans, 2014, 21",
+    "author": "AleWi",
+    "source": "https://commons.wikimedia.org/wiki/File:Stockholm,_ambulans,_2014,_21.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Stockholm, ambulans, 2014, 21.jpg",
+    "file": "ambulance.webp"
+  },
+  "fire-truck": {
+    "title": "Dublin Fire Brigade Pump Ladder D32",
+    "author": "William Murphy",
+    "source": "https://commons.wikimedia.org/wiki/File:Dublin_Fire_Brigade_Pump_Ladder_D32.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Dublin Fire Brigade Pump Ladder D32.jpg",
+    "file": "fire-truck.webp"
+  },
+  "police-car": {
+    "title": "Washington DC Metropolitan Police Department Dodge Charger No. 1605",
+    "author": "Raymond Wambsgans",
+    "source": "https://commons.wikimedia.org/wiki/File:Washington_DC_Metropolitan_Police_Department_Dodge_Charger_No._1605.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Washington DC Metropolitan Police Department Dodge Charger No. 1605.jpg",
+    "file": "police-car.webp"
+  },
+  "tractor": {
+    "title": "Ford 8N",
+    "author": "Mulad",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_8N.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Ford 8N.jpg",
+    "file": "tractor.webp"
+  },
+  "motorcycle": {
+    "title": "Istockphoto-114285168-612x612",
+    "author": "Devanand.j",
+    "source": "https://commons.wikimedia.org/wiki/File:Istockphoto-114285168-612x612.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Istockphoto-114285168-612x612.jpg",
+    "file": "motorcycle.webp"
+  },
+  "subway": {
+    "title": "Seoul-metro-2009-20180916-103548",
+    "author": "LERK",
+    "source": "https://commons.wikimedia.org/wiki/File:Seoul-metro-2009-20180916-103548.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Seoul-metro-2009-20180916-103548.jpg",
+    "file": "subway.webp"
+  },
+  "tram": {
+    "title": "Muzeum MHD, tramvaje T3 8084 a 6149, zepředu",
+    "author": "ŠJů, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Muzeum_MHD,_tramvaje_T3_8084_a_6149,_zep%C5%99edu.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Muzeum MHD, tramvaje T3 8084 a 6149, zepředu.jpg",
+    "file": "tram.webp"
+  },
+  "rowboat": {
+    "title": "Portland Pudgy safety dinghy, rowing",
+    "author": "Poe artist",
+    "source": "https://commons.wikimedia.org/wiki/File:Portland_Pudgy_safety_dinghy,_rowing.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Portland Pudgy safety dinghy, rowing.JPG",
+    "file": "rowboat.webp"
+  },
+  "ferry": {
+    "title": "DFDS Transmanche Ferry loading at Newhaven Harbour",
+    "author": "FrogsLegs71",
+    "source": "https://commons.wikimedia.org/wiki/File:DFDS_Transmanche_Ferry_loading_at_Newhaven_Harbour.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "DFDS Transmanche Ferry loading at Newhaven Harbour.jpg",
+    "file": "ferry.webp"
+  },
+  "hot-air-balloon": {
+    "title": "2006 Ojiya balloon festival 011",
+    "author": "Kropsoq",
+    "source": "https://commons.wikimedia.org/wiki/File:2006_Ojiya_balloon_festival_011.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "2006 Ojiya balloon festival 011.jpg",
+    "file": "hot-air-balloon.webp"
+  },
+  "rocket": {
+    "title": "Soyuz TMA-9 launch",
+    "author": "Bill Ingalls",
+    "source": "https://commons.wikimedia.org/wiki/File:Soyuz_TMA-9_launch.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Soyuz TMA-9 launch.jpg",
+    "file": "rocket.webp"
+  },
+  "excavator": {
+    "title": "Excavator Postiguet Beach 2",
+    "author": "kallerna",
+    "source": "https://commons.wikimedia.org/wiki/File:Excavator_Postiguet_Beach_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Excavator Postiguet Beach 2.jpg",
+    "file": "excavator.webp"
+  },
+  "bulldozer": {
+    "title": "CatD9T",
+    "author": "Shaun Greiner",
+    "source": "https://commons.wikimedia.org/wiki/File:CatD9T.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "CatD9T.jpg",
+    "file": "bulldozer.webp"
+  },
+  "dump-truck": {
+    "title": "Freightliner M2 106 6x4 2014 (14240376744)",
+    "author": "order_242 from Chile",
+    "source": "https://commons.wikimedia.org/wiki/File:Freightliner_M2_106_6x4_2014_(14240376744).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Freightliner M2 106 6x4 2014 (14240376744).jpg",
+    "file": "dump-truck.webp"
+  },
+  "school-bus": {
+    "title": "IC CE school bus (shortened chassis)",
+    "author": "Atomic Taco",
+    "source": "https://commons.wikimedia.org/wiki/File:IC_CE_school_bus_(shortened_chassis).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "IC CE school bus (shortened chassis).jpg",
+    "file": "school-bus.webp"
+  },
+  "school": {
+    "title": "Школа №2 г. Краснотурьинска",
+    "author": "S. Kleinmichel",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%BA%D0%BE%D0%BB%D0%B0_%E2%84%962_%D0%B3._%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%82%D1%83%D1%80%D1%8C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Школа №2 г. Краснотурьинска.jpg",
+    "file": "school.webp"
+  },
+  "library": {
+    "title": "Long Room Interior, Trinity College Dublin, Ireland - Diliff",
+    "author": "Diliff",
+    "source": "https://commons.wikimedia.org/wiki/File:Long_Room_Interior,_Trinity_College_Dublin,_Ireland_-_Diliff.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Long Room Interior, Trinity College Dublin, Ireland - Diliff.jpg",
+    "file": "library.webp"
+  },
+  "hospital": {
+    "title": "Hospital-de-Bellvitge",
+    "author": "H501zalc",
+    "source": "https://commons.wikimedia.org/wiki/File:Hospital-de-Bellvitge.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Hospital-de-Bellvitge.jpg",
+    "file": "hospital.webp"
+  },
+  "park": {
+    "title": "20170721 Gotham Shield NYC Aerials-225 medium (cropped)",
+    "author": "FEMA/Kenneth Wilsey",
+    "source": "https://commons.wikimedia.org/wiki/File:20170721_Gotham_Shield_NYC_Aerials-225_medium_(cropped).jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "20170721 Gotham Shield NYC Aerials-225 medium (cropped).jpg",
+    "file": "park.webp"
+  },
+  "playground": {
+    "title": "Argos playground",
+    "author": "NikosLikomitros",
+    "source": "https://commons.wikimedia.org/wiki/File:Argos_playground.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Argos playground.jpg",
+    "file": "playground.webp"
+  },
+  "farm": {
+    "title": "Church Farm, Stockton, Norfolk - geograph.org.uk - 1968544",
+    "author": "Church Farm, Stockton, Norfolk by Adrian S Pye",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_Farm,_Stockton,_Norfolk_-_geograph.org.uk_-_1968544.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Church Farm, Stockton, Norfolk - geograph.org.uk - 1968544.jpg",
+    "file": "farm.webp"
+  },
+  "supermarket": {
+    "title": "Stop&Shop",
+    "author": "NYC Guru",
+    "source": "https://commons.wikimedia.org/wiki/File:Stop%26Shop.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Stop&Shop.jpg",
+    "file": "supermarket.webp"
+  },
+  "bakery": {
+    "title": "Belgium 2013 (11620905224)",
+    "author": "Bryan Ledgard",
+    "source": "https://commons.wikimedia.org/wiki/File:Belgium_2013_(11620905224).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Belgium 2013 (11620905224).jpg",
+    "file": "bakery.webp"
+  },
+  "restaurant": {
+    "title": "Barbieri - ViaSophia25668",
+    "author": "Mcg2132",
+    "source": "https://commons.wikimedia.org/wiki/File:Barbieri_-_ViaSophia25668.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Barbieri - ViaSophia25668.jpg",
+    "file": "restaurant.webp"
+  },
+  "bank": {
+    "title": "Wellington BMO",
+    "author": "SimonP at en.wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Wellington_BMO.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Wellington BMO.JPG",
+    "file": "bank.webp"
+  },
+  "post-office": {
+    "title": "EdithburghPostOffice",
+    "author": "Mattinbgn",
+    "source": "https://commons.wikimedia.org/wiki/File:EdithburghPostOffice.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "EdithburghPostOffice.JPG",
+    "file": "post-office.webp"
+  },
+  "train-station": {
+    "title": "Gare Du Nord Interior, Paris, France - Diliff (cropped)",
+    "author": "Diliff",
+    "source": "https://commons.wikimedia.org/wiki/File:Gare_Du_Nord_Interior,_Paris,_France_-_Diliff_(cropped).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Gare Du Nord Interior, Paris, France - Diliff (cropped).jpg",
+    "file": "train-station.webp"
+  },
+  "bus-stop": {
+    "title": "People waiting at bus stop",
+    "author": "Frank Hank",
+    "source": "https://commons.wikimedia.org/wiki/File:People_waiting_at_bus_stop.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "People waiting at bus stop.jpg",
+    "file": "bus-stop.webp"
+  },
+  "police-station": {
+    "title": "NYPD Bx 42nd Precinct IMG 3248 HLG",
+    "author": "Hugo L. González",
+    "source": "https://commons.wikimedia.org/wiki/File:NYPD_Bx_42nd_Precinct_IMG_3248_HLG.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "NYPD Bx 42nd Precinct IMG 3248 HLG.jpg",
+    "file": "police-station.webp"
+  },
+  "fire-station": {
+    "title": "FDNY eng264 328 Ladder 134 20190214 135053~2",
+    "author": "CaptJayRuffins",
+    "source": "https://commons.wikimedia.org/wiki/File:FDNY_eng264_328_Ladder_134_20190214_135053~2.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "FDNY eng264 328 Ladder 134 20190214 135053~2.jpg",
+    "file": "fire-station.webp"
+  },
+  "museum": {
+    "title": "Museo Chileno de Arte Precolombino - 2020 - 10",
+    "author": "LuisCG11",
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_Chileno_de_Arte_Precolombino_-_2020_-_10.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Museo Chileno de Arte Precolombino - 2020 - 10.jpg",
+    "file": "museum.webp"
+  },
+  "swimming-pool": {
+    "title": "Backyardpool",
+    "author": "Vic Brincat from Keswick, Ontario, Canada",
+    "source": "https://commons.wikimedia.org/wiki/File:Backyardpool.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Backyardpool.jpg",
+    "file": "swimming-pool.webp"
+  },
+  "cinema": {
+    "title": "Ptuj, city cinema",
+    "author": "Ajznponar",
+    "source": "https://commons.wikimedia.org/wiki/File:Ptuj,_city_cinema.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Ptuj, city cinema.jpg",
+    "file": "cinema.webp"
+  },
+  "stadium": {
+    "title": "Narendra Modi Stadium view from the gallery",
+    "author": "A Cricket Premi",
+    "source": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_Stadium_view_from_the_gallery.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Narendra Modi Stadium view from the gallery.jpg",
+    "file": "stadium.webp"
+  },
+  "hotel": {
+    "title": "Livorno - Hotel Palazzo - 2025-09-29 20-09-38 001",
+    "author": "Terragio67",
+    "source": "https://commons.wikimedia.org/wiki/File:Livorno_-_Hotel_Palazzo_-_2025-09-29_20-09-38_001.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Livorno - Hotel Palazzo - 2025-09-29 20-09-38 001.jpg",
+    "file": "hotel.webp"
+  },
+  "church": {
+    "title": "Husby-Sjuhundra kyrka",
+    "author": "Atleett",
+    "source": "https://commons.wikimedia.org/wiki/File:Husby-Sjuhundra_kyrka.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Husby-Sjuhundra kyrka.jpg",
+    "file": "church.webp"
+  },
+  "lighthouse": {
+    "title": "Aerial photograph 60D 2012 05 13 8760 DxO retusche",
+    "author": "Walter Rademacher / Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_60D_2012_05_13_8760_DxO_retusche.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Aerial photograph 60D 2012 05 13 8760 DxO retusche.jpg",
+    "file": "lighthouse.webp"
+  },
+  "aquarium": {
+    "title": "Male whale shark at Georgia Aquarium",
+    "author": "Zac Wolf",
+    "source": "https://commons.wikimedia.org/wiki/File:Male_whale_shark_at_Georgia_Aquarium.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "changes": "Resized and converted to WebP",
+    "filename": "Male whale shark at Georgia Aquarium.jpg",
+    "file": "aquarium.webp"
+  },
+  "silver": {
+    "title": "1 ecu Louis XVI 1- 1784 M",
+    "author": "Windrain",
+    "source": "https://commons.wikimedia.org/wiki/File:1_ecu_Louis_XVI_1-_1784_M.png",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "1 ecu Louis XVI 1- 1784 M.png",
+    "file": "silver.webp"
+  },
+  "red": {
+    "title": "RedBellPepper",
+    "author": "Renee Comet (photographer)",
+    "source": "https://commons.wikimedia.org/wiki/File:RedBellPepper.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "RedBellPepper.jpg",
+    "file": "red.webp"
+  },
+  "blue": {
+    "title": "Denim texture 03",
+    "author": "Nikodem Nijaki",
+    "source": "https://commons.wikimedia.org/wiki/File:Denim_texture_03.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Denim texture 03.jpg",
+    "file": "blue.webp"
+  },
+  "purple": {
+    "title": "Purple Tulips (26991688887)",
+    "author": "Jonathan Miske from United States",
+    "source": "https://commons.wikimedia.org/wiki/File:Purple_Tulips_(26991688887).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Purple Tulips (26991688887).jpg",
+    "file": "purple.webp"
+  },
+  "pink": {
+    "title": "Pink tulips closed",
+    "author": "Owen Benson from UK",
+    "source": "https://commons.wikimedia.org/wiki/File:Pink_tulips_closed.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Pink tulips closed.jpg",
+    "file": "pink.webp"
+  },
+  "white": {
+    "title": "Chou-fleur 02",
+    "author": "Coyau / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Chou-fleur 02.jpg",
+    "file": "white.webp"
+  },
+  "gray": {
+    "title": "Small gray pebbles",
+    "author": "Pseudopanax at en.wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Small_gray_pebbles.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Small gray pebbles.jpg",
+    "file": "gray.webp"
+  },
+  "color-orange": {
+    "title": "Orange pumpkins",
+    "author": "Igor Sivolob",
+    "source": "https://commons.wikimedia.org/wiki/File:Orange_pumpkins.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Orange pumpkins.jpg",
+    "file": "color-orange.webp"
+  },
+  "gold": {
+    "title": "Gold bullion bars",
+    "author": "Stevebidmead",
+    "source": "https://commons.wikimedia.org/wiki/File:Gold_bullion_bars.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Gold bullion bars.jpg",
+    "file": "gold.webp"
+  },
+  "apple": {
+    "title": "Red Apple",
+    "author": "Abhijit Tembhekar from Mumbai, India",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Red Apple.jpg",
+    "file": "apple.webp"
+  },
+  "giraffe": {
+    "title": "Giraffe giraffa camelopardalis male",
+    "author": "Charles J. Sharp",
+    "source": "https://commons.wikimedia.org/wiki/File:Giraffe_giraffa_camelopardalis_male.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Giraffe giraffa camelopardalis male.jpg",
+    "file": "giraffe.webp"
+  },
+  "elephant": {
+    "title": "178 Male African bush elephant in Etosha National Park Photo by Giles Laurent",
+    "author": "Giles Laurent",
+    "source": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "178 Male African bush elephant in Etosha National Park Photo by Giles Laurent.jpg",
+    "file": "elephant.webp"
+  },
+  "turtle": {
+    "title": "Green sea turtle (Chelonia mydas) Moorea",
+    "author": "Charles J. Sharp",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Green sea turtle (Chelonia mydas) Moorea.jpg",
+    "file": "turtle.webp"
+  },
+  "cookie": {
+    "title": "Choco chip cookie",
+    "author": "brainloc on sxc.hu (Bob Smith)",
+    "source": "https://commons.wikimedia.org/wiki/File:Choco_chip_cookie.png",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "changes": "Resized and converted to WebP",
+    "filename": "Choco chip cookie.png",
+    "file": "cookie.webp"
+  },
+  "corn": {
+    "title": "CookedCornOnTheCob",
+    "author": "Jonathunder",
+    "source": "https://commons.wikimedia.org/wiki/File:CookedCornOnTheCob.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "CookedCornOnTheCob.JPG",
+    "file": "corn.webp"
+  },
+  "shoes": {
+    "title": "Pair of Brown Shoes (2)",
+    "author": "Jonatan Svensson Glad // CC-BY-SA 4.0 // via Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Pair_of_Brown_Shoes_(2).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Pair of Brown Shoes (2).jpg",
+    "file": "shoes.webp"
+  },
+  "hat": {
+    "title": "Hat",
+    "author": "Deavmi",
+    "source": "https://commons.wikimedia.org/wiki/File:Hat.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Hat.jpg",
+    "file": "hat.webp"
+  },
+  "jeans": {
+    "title": "Jeans",
+    "author": "uploaded by Juanmak",
+    "source": "https://commons.wikimedia.org/wiki/File:Jeans.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Jeans.jpg",
+    "file": "jeans.webp"
+  },
+  "door": {
+    "title": "Bright blue door",
+    "author": "Lyxy Lue",
+    "source": "https://commons.wikimedia.org/wiki/File:Bright_blue_door.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Bright blue door.jpg",
+    "file": "door.webp"
+  },
+  "pot": {
+    "title": "Kupferkasserolle Stielkasserolle 16 cm Casserole",
+    "author": "Erik Streb",
+    "source": "https://commons.wikimedia.org/wiki/File:Kupferkasserolle_Stielkasserolle_16_cm_Casserole.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Kupferkasserolle Stielkasserolle 16 cm Casserole.jpg",
+    "file": "pot.webp"
+  },
+  "grass": {
+    "title": "Close-Up of Green Grass Blades",
+    "author": "Sandra Aceng",
+    "source": "https://commons.wikimedia.org/wiki/File:Close-Up_of_Green_Grass_Blades.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Close-Up of Green Grass Blades.jpg",
+    "file": "grass.webp"
+  },
+  "cloud": {
+    "title": "GoldenMedows",
+    "author": "PiccoloNamek at the English-language Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:GoldenMedows.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "GoldenMedows.jpg",
+    "file": "cloud.webp"
+  },
+  "cactus": {
+    "title": "Carnegiea gigantea in Saguaro National Park near Tucson, Arizona during November (58)",
+    "author": "WClarke",
+    "source": "https://commons.wikimedia.org/wiki/File:Carnegiea_gigantea_in_Saguaro_National_Park_near_Tucson,_Arizona_during_November_(58).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Carnegiea gigantea in Saguaro National Park near Tucson, Arizona during November (58).jpg",
+    "file": "cactus.webp"
+  },
+  "bridge": {
+    "title": "NagasakiMeganebashi",
+    "author": "Fg2 at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:NagasakiMeganebashi.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "NagasakiMeganebashi.jpg",
+    "file": "bridge.webp"
+  },
+  "rock": {
+    "title": "Balanced Rock",
+    "author": "EvanS",
+    "source": "https://commons.wikimedia.org/wiki/File:Balanced_Rock.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Balanced Rock.jpg",
+    "file": "rock.webp"
+  },
+  "taxi": {
+    "title": "Taxicabs of New York City",
+    "author": "Z22",
+    "source": "https://commons.wikimedia.org/wiki/File:Taxicabs_of_New_York_City.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Taxicabs of New York City.jpg",
+    "file": "taxi.webp"
+  },
+  "sailboat": {
+    "title": "2013 Ahmanson Cup Regatta yacht Zapata II b photo Don Ramey Logan",
+    "author": "Photograph by Don Ramey Logan",
+    "source": "https://commons.wikimedia.org/wiki/File:2013_Ahmanson_Cup_Regatta_yacht_Zapata_II_b_photo_Don_Ramey_Logan.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "2013 Ahmanson Cup Regatta yacht Zapata II b photo Don Ramey Logan.jpg",
+    "file": "sailboat.webp"
+  },
+  "market": {
+    "title": "Fruit and vegetable market",
+    "author": "Matthew Paul Argall",
+    "source": "https://commons.wikimedia.org/wiki/File:Fruit_and_vegetable_market.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Fruit and vegetable market.jpg",
+    "file": "market.webp"
+  },
+  "yellow": {
+    "title": "Banana-Single",
+    "author": "Evan-Amos",
+    "source": "https://commons.wikimedia.org/wiki/File:Banana-Single.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Banana-Single.jpg",
+    "file": "yellow.webp"
+  },
+  "green": {
+    "title": "Green grass texture (Unsplash)",
+    "author": "Marc Wilnauer wk25",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_grass_texture_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Green grass texture (Unsplash).jpg",
+    "file": "green.webp"
+  },
+  "black": {
+    "title": "Black Cotton velvet",
+    "author": "I, Amadscientist",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_Cotton_velvet.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized and converted to WebP",
+    "filename": "Black Cotton velvet.JPG",
+    "file": "black.webp"
+  },
+  "brown": {
+    "title": "Roasted Coffee Beans Texture",
+    "author": "freestock.ca",
+    "source": "https://commons.wikimedia.org/wiki/File:Roasted_Coffee_Beans_Texture.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Roasted Coffee Beans Texture.jpg",
+    "file": "brown.webp"
+  },
+  "toy-car": {
+    "title": "A toy car",
+    "author": "Microrao",
+    "source": "https://commons.wikimedia.org/wiki/File:A_toy_car.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "A toy car.jpg",
+    "file": "toy-car.webp"
+  },
+  "drum": {
+    "title": "Red Wooden snare drum isolated on a white background (27825736163)",
+    "author": "TheMusicianLab.com",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Wooden_snare_drum_isolated_on_a_white_background_(27825736163).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Red Wooden snare drum isolated on a white background (27825736163).jpg",
+    "file": "drum.webp"
+  },
+  "popcorn": {
+    "title": "Popcorn in a bowl",
+    "author": "Ziongarage",
+    "source": "https://commons.wikimedia.org/wiki/File:Popcorn_in_a_bowl.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "Popcorn in a bowl.jpg",
+    "file": "popcorn.webp"
+  },
+  "airport": {
+    "title": "Heathrow Terminal 5 012",
+    "author": "Dbx54",
+    "source": "https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_012.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "changes": "Resized and converted to WebP",
+    "filename": "Heathrow Terminal 5 012.jpg",
+    "file": "airport.webp"
+  },
+  "broccoli": {
+    "title": "Broccoli",
+    "author": "USDA Lance Cheung",
+    "source": "https://commons.wikimedia.org/wiki/File:Broccoli.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Broccoli.jpg",
+    "file": "broccoli.webp"
+  },
+  "peach": {
+    "title": "White-Peaches-Bunch",
+    "author": "Evan-Amos",
+    "source": "https://commons.wikimedia.org/wiki/File:White-Peaches-Bunch.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP",
+    "filename": "White-Peaches-Bunch.jpg",
+    "file": "peach.webp"
+  },
+  "ball": {
+    "title": "Soccer ball (5670288071)",
+    "author": "nicgep114",
+    "source": "https://commons.wikimedia.org/wiki/File:Soccer_ball_(5670288071).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Soccer ball (5670288071).jpg",
+    "file": "ball.webp"
+  },
+  "airplane": {
+    "title": "Boeing 737-800 (9527930171) (3)",
+    "author": "Lars Steffens",
+    "source": "https://commons.wikimedia.org/wiki/File:Boeing_737-800_(9527930171)_(3).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP",
+    "filename": "Boeing 737-800 (9527930171) (3).jpg",
+    "file": "airplane.webp"
+  }
+}

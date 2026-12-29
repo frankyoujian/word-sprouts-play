@@ -3,9 +3,8 @@
 
   const audioDirectory = new URL('audio/', document.currentScript.src);
   const fixedClips = new Map([
-    ['you found all six pictures great job', 'complete'],
     ['you found all the pictures great job', 'complete'],
-    ['you earned six stars', 'six-stars'],
+    ['you found all ten pictures great job', 'complete'],
     ["that's right you earned a star", 'correct'],
     ["let's try again", 'try-again'],
     ['try again', 'try-again'],
@@ -15,86 +14,160 @@
 
   let muted = false;
   let player;
-  let spoken;
-  let request = 0;
+  let active;
 
-  function findClip(prompt) {
-    const key = prompt.toLowerCase().replace(/[‘’]/g, "'")
+  function clipNames(prompt, cue) {
+    const line = prompt.toLowerCase().replace(/[‘’]/g, "'")
       .replace(/[!?.,]/g, ' ').replace(/\s+/g, ' ').trim();
 
-    if (fixedClips.has(key)) return fixedClips.get(key);
+    if (fixedClips.has(line)) return [fixedClips.get(line)];
+    if (cue === 'correct' || /^yes (?:that's|those are) the .+ you earned a star$/.test(line)) {
+      return ['correct'];
+    }
+    if (cue === 'complete') return ['complete'];
 
-    const question = /^(?:((?:let's )?try again) )?can you find the ([a-z]+(?:[ -][a-z]+)*)$/.exec(key);
+    const question = /^(?:((?:let's )?try again) )?can you find the (.+)$/.exec(line);
     if (question) {
-      const type = question[1] ? 'retry' : 'find';
-      return `${type}-${question[2].replaceAll(' ', '-')}`;
+      const label = question[2].normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+        .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      if (!label) return [];
+      return cue === 'retry' || question[1] ? ['try-again', `find-${label}`] : [`find-${label}`];
     }
 
-    if (/^yes (?:that's|those are) the [a-z]+(?:[ -][a-z]+)* you earned a star$/.test(key)) {
-      return 'correct';
-    }
-
-    return null;
+    if (cue === 'retry') return ['try-again'];
+    return [];
   }
 
   function clipSource(clip) {
     const source = new URL(`${clip}.mp3`, audioDirectory);
-    source.searchParams.set('v', '2');
+    source.searchParams.set('v', '3');
     return source.href;
   }
 
-  function stop() {
-    request += 1;
-    if (player) {
-      player.pause();
-      player = null;
-    }
-    if (spoken) {
-      window.speechSynthesis.cancel();
-      spoken = null;
-    }
+  function finish(request, status) {
+    if (active !== request) return;
+
+    active = null;
+    request.dispose?.();
+    request.resolve({ status });
   }
 
-  function speak(prompt, ticket) {
+  function interrupt(status) {
+    if (!active) return;
+
+    const request = active;
+    finish(request, status);
+    player?.pause();
+    if (request.utterance) window.speechSynthesis.cancel();
+  }
+
+  function speakFallback(request, prompt) {
+    if (active !== request) return;
+
     const synthesis = window.speechSynthesis;
-    if (ticket !== request || muted || !synthesis || !window.SpeechSynthesisUtterance) {
+    if (!synthesis || !window.SpeechSynthesisUtterance) {
+      finish(request, 'unavailable');
       return;
     }
 
-    spoken = new SpeechSynthesisUtterance(prompt);
-    spoken.lang = 'en-US';
-    spoken.rate = 0.87;
-    const voices = synthesis.getVoices();
-    const english = voices.filter((voice) => /^en[-_]/i.test(voice.lang));
-    spoken.voice = english.find((voice) => voice.localService && /^en[-_]us$/i.test(voice.lang))
+    const utterance = new SpeechSynthesisUtterance(prompt);
+    request.utterance = utterance;
+    utterance.lang = 'en-US';
+    utterance.rate = 0.88;
+    const english = synthesis.getVoices().filter((voice) => /^en[-_]/i.test(voice.lang));
+    utterance.voice = english.find((voice) => voice.localService && /^en[-_]us$/i.test(voice.lang))
       ?? english.find((voice) => voice.localService) ?? english[0] ?? null;
-    synthesis.speak(spoken);
+    utterance.onend = () => finish(request, 'ended');
+    utterance.onerror = () => finish(request, 'unavailable');
+    const timer = window.setTimeout(() => {
+      finish(request, 'unavailable');
+      synthesis.cancel();
+    }, 12000);
+    request.dispose = () => {
+      window.clearTimeout(timer);
+      utterance.onend = null;
+      utterance.onerror = null;
+    };
+    try {
+      synthesis.speak(utterance);
+    } catch {
+      finish(request, 'unavailable');
+    }
+  }
+
+  function playClip(request, index) {
+    if (active !== request) return;
+    if (index === request.clips.length) {
+      finish(request, 'ended');
+      return;
+    }
+
+    const source = clipSource(request.clips[index]);
+    try {
+      player ??= new Audio();
+      player.src = source;
+    } catch {
+      speakFallback(request, request.prompt);
+      return;
+    }
+    let waiting = true;
+
+    function ended() {
+      if (!waiting || !player.ended || player.currentSrc !== source) return;
+      request.dispose();
+      playClip(request, index + 1);
+    }
+
+    function failed() {
+      if (!waiting || active !== request || player.src !== source) return;
+      request.dispose();
+      player.pause();
+      const fallback = index > 0 ? request.prompt.replace(/^.*?can you find/i, 'Can you find') : request.prompt;
+      speakFallback(request, fallback);
+    }
+
+    const timer = window.setTimeout(failed, 12000);
+    request.dispose = () => {
+      waiting = false;
+      window.clearTimeout(timer);
+      player.removeEventListener('ended', ended);
+      player.removeEventListener('error', failed);
+    };
+
+    player.addEventListener('ended', ended);
+    player.addEventListener('error', failed);
+    try {
+      Promise.resolve(player.play()).catch(failed);
+    } catch {
+      failed();
+    }
   }
 
   function play(prompt, cue) {
-    stop();
-    if (muted || !prompt) return;
+    interrupt('canceled');
+    if (muted) return Promise.resolve({ status: 'muted' });
+    if (typeof prompt !== 'string' || !prompt.trim()) return Promise.resolve({ status: 'unavailable' });
 
-    const ticket = request;
-    const clip = findClip(prompt);
-    if (clip) {
-      player = new Audio(clipSource(clip));
-      player.play().catch(() => speak(prompt, ticket));
-    } else if (['correct', 'retry', 'complete'].includes(cue)) {
-      player = new Audio(clipSource(`effect-${cue}`));
-      player.addEventListener('ended', () => speak(prompt, ticket), { once: true });
-      player.play().catch(() => speak(prompt, ticket));
-    } else {
-      speak(prompt, ticket);
-    }
+    return new Promise((resolve) => {
+      const request = { prompt, resolve, clips: clipNames(prompt, cue) };
+      active = request;
+      try {
+        if (request.clips.length) playClip(request, 0);
+        else speakFallback(request, prompt);
+      } catch {
+        finish(request, 'unavailable');
+      }
+    });
   }
 
   window.WordAudio = {
     play,
-    stop,
+    stop() {
+      interrupt('canceled');
+    },
     mute(value) {
       muted = Boolean(value);
-      if (muted) stop();
+      if (muted) interrupt('muted');
     },
     get muted() {
       return muted;

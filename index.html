@@ -7,10 +7,10 @@
   <meta name="description" content="Listen, pick a picture, and earn stars while learning everyday English words.">
   <title>Word Sprouts · English Picture Game</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./style.css?v=2">
-  <script src="./audio.js?v=2" defer></script>
-  <script src="./curriculum.js?v=2" defer></script>
-  <script src="./game.js?v=2" defer></script>
+  <link rel="stylesheet" href="./style.css?v=3">
+  <script src="./audio.js?v=3" defer></script>
+  <script src="./curriculum.js?v=3" defer></script>
+  <script src="./game.js?v=3" defer></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -67,7 +67,10 @@
   <main class="layout">
     <nav class="round-toolbar" aria-label="Practice rounds">
       <div class="round-topic" id="round-topic"></div>
-      <div class="round-grid" id="round-grid" role="group" aria-label="Choose a round"></div>
+      <div class="round-choices">
+        <span class="rounds-label" aria-hidden="true">Rounds</span>
+        <div class="round-grid" id="round-grid" role="group" aria-label="Choose a round"></div>
+      </div>
     </nav>
 
     <section class="hero" id="hero" aria-labelledby="question">
@@ -98,13 +101,17 @@
           <span class="heading-mark"><svg class="icon" aria-hidden="true"><use href="#i-tap"></use></svg></span>
           <span id="pictures-label">Tap the right picture</span>
         </h2>
-        <div class="round-progress" id="round-progress" role="img" aria-label="Picture 1 of 6">
-          <span id="round-label" aria-hidden="true">1 of 6</span>
+        <div class="round-progress" id="round-progress" role="img" aria-label="Picture 1 of 10">
+          <span id="round-label" aria-hidden="true">1 of 10</span>
           <div class="progress-pips" id="progress-pips" aria-hidden="true"></div>
         </div>
       </div>
       <div class="picture-grid" id="picture-grid"></div>
-      <div class="round-rewards" id="round-rewards" hidden role="img" aria-label="Six stars earned">
+      <div class="round-rewards" id="round-rewards" hidden role="img" aria-label="Ten stars earned">
+        <svg class="icon star-icon" aria-hidden="true"><use href="#i-star"></use></svg>
+        <svg class="icon star-icon" aria-hidden="true"><use href="#i-star"></use></svg>
+        <svg class="icon star-icon" aria-hidden="true"><use href="#i-star"></use></svg>
+        <svg class="icon star-icon" aria-hidden="true"><use href="#i-star"></use></svg>
         <svg class="icon star-icon" aria-hidden="true"><use href="#i-star"></use></svg>
         <svg class="icon star-icon" aria-hidden="true"><use href="#i-star"></use></svg>
         <svg class="icon star-icon" aria-hidden="true"><use href="#i-star"></use></svg>
@@ -122,6 +129,7 @@
       <h2 id="topics-heading">Choose a topic</h2>
       <div class="topic-grid" id="topic-grid"></div>
     </section>
+    <footer class="site-footer"><a href="./photo-credits.html">Photo credits</a></footer>
     <p class="sr-only" id="status" role="status" aria-live="polite"></p>
     <noscript><p>Turn on JavaScript to play Word Sprouts.</p></noscript>
   </main>
