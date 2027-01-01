@@ -40,7 +40,7 @@
 
   function clipSource(clip) {
     const source = new URL(`${clip}.mp3`, audioDirectory);
-    source.searchParams.set('v', '3');
+    source.searchParams.set('v', '4');
     return source.href;
   }
 

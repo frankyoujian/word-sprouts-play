@@ -4,427 +4,427 @@ const topics = [
   {
     "id": "fruit",
     "name": "Fruit & Veg",
-    "icon": "apple",
+    "icon": "fruit/apple",
     "chip": "#fce6e2",
     "rounds": [
       [
         [
           "banana",
-          "banana"
+          "fruit/banana"
         ],
         [
           "apple",
-          "apple"
+          "fruit/apple"
         ],
         [
           "orange",
-          "orange"
+          "fruit/orange"
         ],
         [
           "strawberry",
-          "strawberry"
+          "fruit/strawberry"
         ],
         [
           "grapes",
-          "grapes"
+          "fruit/grapes"
         ],
         [
           "pear",
-          "pear"
+          "fruit/pear"
         ],
         [
           "watermelon",
-          "watermelon"
+          "fruit/watermelon"
         ],
         [
           "lemon",
-          "lemon"
+          "fruit/lemon"
         ],
         [
           "peach",
-          "peach"
+          "fruit/peach"
         ],
         [
           "pineapple",
-          "pineapple"
+          "fruit/pineapple"
         ]
       ],
       [
         [
           "cherry",
-          "cherry"
+          "fruit/cherry"
         ],
         [
           "mango",
-          "mango"
+          "fruit/mango"
         ],
         [
           "blueberry",
-          "blueberry"
+          "fruit/blueberry"
         ],
         [
           "raspberry",
-          "raspberry"
+          "fruit/raspberry"
+        ],
+        [
+          "kiwi fruit",
+          "fruit/kiwi-fruit"
+        ],
+        [
+          "papaya",
+          "fruit/papaya"
         ],
         [
           "plum",
-          "plum"
-        ],
-        [
-          "lime",
-          "lime"
+          "fruit/plum"
         ],
         [
           "avocado",
-          "avocado"
+          "fruit/avocado"
         ],
         [
           "carrot",
-          "carrot"
-        ],
-        [
-          "broccoli",
-          "broccoli"
+          "fruit/carrot"
         ],
         [
           "cucumber",
-          "cucumber"
+          "fruit/cucumber"
         ]
       ],
       [
         [
+          "broccoli",
+          "fruit/broccoli"
+        ],
+        [
           "tomato",
-          "tomato"
+          "fruit/tomato"
         ],
         [
           "potato",
-          "potato"
+          "fruit/potato"
         ],
         [
           "onion",
-          "onion"
+          "fruit/onion"
         ],
         [
           "lettuce",
-          "lettuce"
+          "fruit/lettuce"
+        ],
+        [
+          "pea",
+          "fruit/pea"
         ],
         [
           "corn",
-          "corn"
+          "fruit/corn"
         ],
         [
           "pumpkin",
-          "pumpkin"
+          "fruit/pumpkin"
         ],
         [
           "bell pepper",
-          "bell-pepper"
+          "fruit/bell-pepper"
         ],
         [
           "beet",
-          "beet"
-        ],
-        [
-          "banana",
-          "banana"
-        ],
-        [
-          "apple",
-          "apple"
+          "fruit/beet"
         ]
       ],
       [
         [
-          "orange",
-          "orange"
+          "asparagus",
+          "fruit/asparagus"
         ],
         [
-          "pear",
-          "pear"
+          "radish",
+          "fruit/radish"
         ],
         [
-          "peach",
-          "peach"
+          "celery",
+          "fruit/celery"
         ],
         [
-          "mango",
-          "mango"
+          "cauliflower",
+          "fruit/cauliflower"
         ],
         [
-          "plum",
-          "plum"
+          "cabbage",
+          "fruit/cabbage"
         ],
         [
-          "carrot",
-          "carrot"
+          "eggplant",
+          "fruit/eggplant"
         ],
         [
-          "tomato",
-          "tomato"
+          "zucchini",
+          "fruit/zucchini"
         ],
         [
-          "lettuce",
-          "lettuce"
+          "kale",
+          "fruit/kale"
         ],
         [
-          "bell pepper",
-          "bell-pepper"
+          "spinach",
+          "fruit/spinach"
         ],
         [
-          "apple",
-          "apple"
+          "garlic",
+          "fruit/garlic"
         ]
       ],
       [
         [
-          "raspberry",
-          "raspberry"
+          "ginger",
+          "fruit/ginger"
         ],
         [
-          "broccoli",
-          "broccoli"
+          "sweet potato",
+          "fruit/sweet-potato"
         ],
         [
-          "lettuce",
-          "lettuce"
+          "shallot",
+          "fruit/shallot"
         ],
         [
-          "banana",
-          "banana"
+          "bok choy",
+          "fruit/bok-choy"
         ],
         [
-          "pear",
-          "pear"
+          "rutabaga",
+          "fruit/rutabaga"
         ],
         [
-          "cherry",
-          "cherry"
+          "brussels sprout",
+          "fruit/brussels-sprout"
         ],
         [
-          "lime",
-          "lime"
+          "okra",
+          "fruit/okra"
         ],
         [
-          "tomato",
-          "tomato"
+          "bamboo shoot",
+          "fruit/bamboo-shoot"
         ],
         [
-          "pumpkin",
-          "pumpkin"
+          "kohlrabi",
+          "fruit/kohlrabi"
         ],
         [
-          "orange",
-          "orange"
+          "swiss chard",
+          "fruit/swiss-chard"
         ]
       ],
       [
         [
-          "corn",
-          "corn"
+          "rhubarb",
+          "fruit/rhubarb"
         ],
         [
-          "pear",
-          "pear"
+          "basil",
+          "fruit/basil"
         ],
         [
-          "plum",
-          "plum"
+          "mint",
+          "fruit/mint"
         ],
         [
-          "lettuce",
-          "lettuce"
+          "parsley",
+          "fruit/parsley"
         ],
         [
-          "grapes",
-          "grapes"
+          "rosemary",
+          "fruit/rosemary"
         ],
         [
-          "raspberry",
-          "raspberry"
+          "thyme",
+          "fruit/thyme"
         ],
         [
-          "onion",
-          "onion"
+          "cilantro",
+          "fruit/cilantro"
         ],
         [
-          "strawberry",
-          "strawberry"
+          "oregano",
+          "fruit/oregano"
         ],
         [
-          "blueberry",
-          "blueberry"
+          "sage",
+          "fruit/sage"
         ],
         [
-          "potato",
-          "potato"
+          "lemongrass",
+          "fruit/lemongrass"
         ]
       ],
       [
         [
-          "lemon",
-          "lemon"
+          "snow pea",
+          "fruit/snow-pea"
         ],
         [
-          "broccoli",
-          "broccoli"
+          "green beans",
+          "fruit/green-beans"
         ],
         [
-          "apple",
-          "apple"
+          "edamame",
+          "fruit/edamame"
         ],
         [
-          "blueberry",
-          "blueberry"
+          "lentils",
+          "fruit/lentils"
         ],
         [
-          "lettuce",
-          "lettuce"
+          "almond",
+          "fruit/almond"
         ],
         [
-          "watermelon",
-          "watermelon"
+          "cashew",
+          "fruit/cashew"
         ],
         [
-          "carrot",
-          "carrot"
+          "pistachio",
+          "fruit/pistachio"
         ],
         [
-          "banana",
-          "banana"
+          "walnut",
+          "fruit/walnut"
         ],
         [
-          "mango",
-          "mango"
+          "hazelnut",
+          "fruit/hazelnut"
         ],
         [
-          "onion",
-          "onion"
+          "pecan",
+          "fruit/pecan"
         ]
       ],
       [
         [
-          "broccoli",
-          "broccoli"
+          "chestnut",
+          "fruit/chestnut"
         ],
         [
-          "cucumber",
-          "cucumber"
+          "apricot",
+          "fruit/apricot"
         ],
         [
-          "tomato",
-          "tomato"
+          "persimmon",
+          "fruit/persimmon"
         ],
         [
-          "potato",
-          "potato"
+          "tangerine",
+          "fruit/tangerine"
         ],
         [
-          "onion",
-          "onion"
+          "clementine",
+          "fruit/clementine"
         ],
         [
-          "lettuce",
-          "lettuce"
+          "grapefruit",
+          "fruit/grapefruit"
         ],
         [
-          "corn",
-          "corn"
+          "pomelo",
+          "fruit/pomelo"
         ],
         [
-          "pumpkin",
-          "pumpkin"
+          "kumquat",
+          "fruit/kumquat"
         ],
         [
-          "bell pepper",
-          "bell-pepper"
+          "fig",
+          "fruit/fig"
         ],
         [
-          "beet",
-          "beet"
+          "pomegranate",
+          "fruit/pomegranate"
         ]
       ],
       [
         [
-          "apple",
-          "apple"
+          "blackberry",
+          "fruit/blackberry"
         ],
         [
-          "grapes",
-          "grapes"
+          "mulberry",
+          "fruit/mulberry"
         ],
         [
-          "lemon",
-          "lemon"
+          "elderberry",
+          "fruit/elderberry"
         ],
         [
-          "cherry",
-          "cherry"
+          "blackcurrant",
+          "fruit/blackcurrant"
         ],
         [
-          "raspberry",
-          "raspberry"
+          "redcurrant",
+          "fruit/redcurrant"
         ],
         [
-          "avocado",
-          "avocado"
+          "huckleberry",
+          "fruit/huckleberry"
         ],
         [
-          "cucumber",
-          "cucumber"
+          "lingonberry",
+          "fruit/lingonberry"
         ],
         [
-          "onion",
-          "onion"
+          "passion fruit",
+          "fruit/passion-fruit"
         ],
         [
-          "pumpkin",
-          "pumpkin"
+          "dragon fruit",
+          "fruit/dragon-fruit"
         ],
         [
-          "banana",
-          "banana"
+          "star fruit",
+          "fruit/star-fruit"
         ]
       ],
       [
         [
-          "blueberry",
-          "blueberry"
+          "guava",
+          "fruit/guava"
         ],
         [
-          "carrot",
-          "carrot"
+          "lychee",
+          "fruit/lychee"
         ],
         [
-          "onion",
-          "onion"
+          "rambutan",
+          "fruit/rambutan"
         ],
         [
-          "beet",
-          "beet"
+          "soursop",
+          "fruit/soursop"
         ],
         [
-          "grapes",
-          "grapes"
+          "sapodilla",
+          "fruit/sapodilla"
         ],
         [
-          "pineapple",
-          "pineapple"
+          "loquat",
+          "fruit/loquat"
         ],
         [
-          "plum",
-          "plum"
+          "quince",
+          "fruit/quince"
         ],
         [
-          "cucumber",
-          "cucumber"
+          "prickly pear",
+          "fruit/prickly-pear"
         ],
         [
-          "corn",
-          "corn"
+          "dates",
+          "fruit/dates"
         ],
         [
-          "apple",
-          "apple"
+          "cantaloupe",
+          "fruit/cantaloupe"
         ]
       ]
     ]
@@ -432,427 +432,427 @@ const topics = [
   {
     "id": "animals",
     "name": "Animals",
-    "icon": "cat",
+    "icon": "animals/cat",
     "chip": "#fcebd9",
     "rounds": [
       [
         [
           "cat",
-          "cat"
+          "animals/cat"
         ],
         [
           "dog",
-          "dog"
+          "animals/dog"
         ],
         [
           "duck",
-          "duck"
+          "animals/duck"
         ],
         [
           "rabbit",
-          "rabbit"
+          "animals/rabbit"
         ],
         [
           "elephant",
-          "elephant"
+          "animals/elephant"
         ],
         [
           "lion",
-          "lion"
+          "animals/lion"
         ],
         [
           "bird",
-          "bird"
+          "animals/bird"
         ],
         [
           "fish",
-          "fish"
+          "animals/fish"
         ],
         [
           "frog",
-          "frog"
+          "animals/frog"
         ],
         [
           "horse",
-          "horse"
+          "animals/horse"
         ]
       ],
       [
         [
           "cow",
-          "cow"
+          "animals/cow"
         ],
         [
           "sheep",
-          "sheep"
+          "animals/sheep"
         ],
         [
           "pig",
-          "pig"
+          "animals/pig"
         ],
         [
           "goat",
-          "goat"
+          "animals/goat"
         ],
         [
           "monkey",
-          "monkey"
-        ],
-        [
-          "giraffe",
-          "giraffe"
+          "animals/monkey"
         ],
         [
           "bear",
-          "bear"
+          "animals/bear"
         ],
         [
           "tiger",
-          "tiger"
+          "animals/tiger"
         ],
         [
-          "penguin",
-          "penguin"
-        ],
-        [
-          "shark",
-          "shark"
-        ]
-      ],
-      [
-        [
-          "turtle",
-          "turtle"
-        ],
-        [
-          "snail",
-          "snail"
-        ],
-        [
-          "butterfly",
-          "butterfly"
-        ],
-        [
-          "bee",
-          "bee"
-        ],
-        [
-          "ant",
-          "ant"
-        ],
-        [
-          "chicken",
-          "chicken"
-        ],
-        [
-          "owl",
-          "owl"
-        ],
-        [
-          "fox",
-          "fox"
-        ],
-        [
-          "kangaroo",
-          "kangaroo"
-        ],
-        [
-          "camel",
-          "camel"
-        ]
-      ],
-      [
-        [
-          "cat",
-          "cat"
-        ],
-        [
-          "fish",
-          "fish"
-        ],
-        [
-          "monkey",
-          "monkey"
-        ],
-        [
-          "snail",
-          "snail"
-        ],
-        [
-          "kangaroo",
-          "kangaroo"
-        ],
-        [
-          "lion",
-          "lion"
-        ],
-        [
-          "pig",
-          "pig"
-        ],
-        [
-          "shark",
-          "shark"
-        ],
-        [
-          "owl",
-          "owl"
-        ],
-        [
-          "rabbit",
-          "rabbit"
-        ]
-      ],
-      [
-        [
-          "sheep",
-          "sheep"
-        ],
-        [
-          "butterfly",
-          "butterfly"
-        ],
-        [
-          "rabbit",
-          "rabbit"
-        ],
-        [
-          "monkey",
-          "monkey"
-        ],
-        [
-          "chicken",
-          "chicken"
-        ],
-        [
-          "bird",
-          "bird"
-        ],
-        [
-          "tiger",
-          "tiger"
-        ],
-        [
-          "kangaroo",
-          "kangaroo"
-        ],
-        [
-          "horse",
-          "horse"
-        ],
-        [
-          "turtle",
-          "turtle"
-        ]
-      ],
-      [
-        [
-          "butterfly",
-          "butterfly"
-        ],
-        [
-          "bee",
-          "bee"
-        ],
-        [
-          "ant",
-          "ant"
-        ],
-        [
-          "chicken",
-          "chicken"
-        ],
-        [
-          "owl",
-          "owl"
-        ],
-        [
-          "fox",
-          "fox"
-        ],
-        [
-          "kangaroo",
-          "kangaroo"
-        ],
-        [
-          "camel",
-          "camel"
-        ],
-        [
-          "cat",
-          "cat"
-        ],
-        [
-          "dog",
-          "dog"
-        ]
-      ],
-      [
-        [
-          "rabbit",
-          "rabbit"
-        ],
-        [
-          "cow",
-          "cow"
-        ],
-        [
-          "tiger",
-          "tiger"
-        ],
-        [
-          "ant",
-          "ant"
-        ],
-        [
-          "dog",
-          "dog"
-        ],
-        [
-          "frog",
-          "frog"
+          "zebra",
+          "animals/zebra"
         ],
         [
           "giraffe",
-          "giraffe"
-        ],
-        [
-          "butterfly",
-          "butterfly"
-        ],
-        [
-          "camel",
-          "camel"
-        ],
-        [
-          "bird",
-          "bird"
-        ]
-      ],
-      [
-        [
-          "monkey",
-          "monkey"
-        ],
-        [
-          "chicken",
-          "chicken"
-        ],
-        [
-          "bird",
-          "bird"
-        ],
-        [
-          "tiger",
-          "tiger"
-        ],
-        [
-          "kangaroo",
-          "kangaroo"
-        ],
-        [
-          "horse",
-          "horse"
-        ],
-        [
-          "turtle",
-          "turtle"
-        ],
-        [
-          "dog",
-          "dog"
-        ],
-        [
-          "pig",
-          "pig"
-        ],
-        [
-          "bee",
-          "bee"
-        ]
-      ],
-      [
-        [
-          "chicken",
-          "chicken"
-        ],
-        [
-          "owl",
-          "owl"
-        ],
-        [
-          "fox",
-          "fox"
-        ],
-        [
-          "kangaroo",
-          "kangaroo"
-        ],
-        [
-          "camel",
-          "camel"
-        ],
-        [
-          "cat",
-          "cat"
-        ],
-        [
-          "dog",
-          "dog"
-        ],
-        [
-          "duck",
-          "duck"
-        ],
-        [
-          "rabbit",
-          "rabbit"
-        ],
-        [
-          "elephant",
-          "elephant"
-        ]
-      ],
-      [
-        [
-          "bird",
-          "bird"
-        ],
-        [
-          "goat",
-          "goat"
-        ],
-        [
-          "turtle",
-          "turtle"
-        ],
-        [
-          "fox",
-          "fox"
-        ],
-        [
-          "elephant",
-          "elephant"
-        ],
-        [
-          "sheep",
-          "sheep"
+          "animals/giraffe"
         ],
         [
           "penguin",
-          "penguin"
+          "animals/penguin"
+        ]
+      ],
+      [
+        [
+          "dolphin",
+          "animals/dolphin"
+        ],
+        [
+          "shark",
+          "animals/shark"
+        ],
+        [
+          "turtle",
+          "animals/turtle"
+        ],
+        [
+          "snail",
+          "animals/snail"
+        ],
+        [
+          "butterfly",
+          "animals/butterfly"
+        ],
+        [
+          "bee",
+          "animals/bee"
+        ],
+        [
+          "ant",
+          "animals/ant"
         ],
         [
           "chicken",
-          "chicken"
+          "animals/chicken"
         ],
         [
-          "duck",
-          "duck"
+          "owl",
+          "animals/owl"
         ],
         [
-          "horse",
-          "horse"
+          "fox",
+          "animals/fox"
+        ]
+      ],
+      [
+        [
+          "kangaroo",
+          "animals/kangaroo"
+        ],
+        [
+          "camel",
+          "animals/camel"
+        ],
+        [
+          "squirrel",
+          "animals/squirrel"
+        ],
+        [
+          "rat",
+          "animals/rat"
+        ],
+        [
+          "guinea pig",
+          "animals/guinea-pig"
+        ],
+        [
+          "hamster",
+          "animals/hamster"
+        ],
+        [
+          "hedgehog",
+          "animals/hedgehog"
+        ],
+        [
+          "raccoon",
+          "animals/raccoon"
+        ],
+        [
+          "deer",
+          "animals/deer"
+        ],
+        [
+          "moose",
+          "animals/moose"
+        ]
+      ],
+      [
+        [
+          "elk",
+          "animals/elk"
+        ],
+        [
+          "reindeer",
+          "animals/reindeer"
+        ],
+        [
+          "bison",
+          "animals/bison"
+        ],
+        [
+          "buffalo",
+          "animals/buffalo"
+        ],
+        [
+          "donkey",
+          "animals/donkey"
+        ],
+        [
+          "llama",
+          "animals/llama"
+        ],
+        [
+          "alpaca",
+          "animals/alpaca"
+        ],
+        [
+          "gazelle",
+          "animals/gazelle"
+        ],
+        [
+          "antelope",
+          "animals/antelope"
+        ],
+        [
+          "impala",
+          "animals/impala"
+        ]
+      ],
+      [
+        [
+          "wildebeest",
+          "animals/wildebeest"
+        ],
+        [
+          "rhino",
+          "animals/rhino"
+        ],
+        [
+          "warthog",
+          "animals/warthog"
+        ],
+        [
+          "leopard",
+          "animals/leopard"
+        ],
+        [
+          "jaguar",
+          "animals/jaguar"
+        ],
+        [
+          "cougar",
+          "animals/cougar"
+        ],
+        [
+          "lynx",
+          "animals/lynx"
+        ],
+        [
+          "bobcat",
+          "animals/bobcat"
+        ],
+        [
+          "hyena",
+          "animals/hyena"
+        ],
+        [
+          "wolf",
+          "animals/wolf"
+        ]
+      ],
+      [
+        [
+          "coyote",
+          "animals/coyote"
+        ],
+        [
+          "dingo",
+          "animals/dingo"
+        ],
+        [
+          "jackal",
+          "animals/jackal"
+        ],
+        [
+          "meerkat",
+          "animals/meerkat"
+        ],
+        [
+          "mongoose",
+          "animals/mongoose"
+        ],
+        [
+          "badger",
+          "animals/badger"
+        ],
+        [
+          "skunk",
+          "animals/skunk"
+        ],
+        [
+          "otter",
+          "animals/otter"
+        ],
+        [
+          "beaver",
+          "animals/beaver"
+        ],
+        [
+          "echidna",
+          "animals/echidna"
+        ]
+      ],
+      [
+        [
+          "koala",
+          "animals/koala"
+        ],
+        [
+          "wombat",
+          "animals/wombat"
+        ],
+        [
+          "quokka",
+          "animals/quokka"
+        ],
+        [
+          "sloth",
+          "animals/sloth"
+        ],
+        [
+          "aardvark",
+          "animals/aardvark"
+        ],
+        [
+          "gorilla",
+          "animals/gorilla"
+        ],
+        [
+          "chimpanzee",
+          "animals/chimpanzee"
+        ],
+        [
+          "baboon",
+          "animals/baboon"
+        ],
+        [
+          "lemur",
+          "animals/lemur"
+        ],
+        [
+          "tarsier",
+          "animals/tarsier"
+        ]
+      ],
+      [
+        [
+          "panda",
+          "animals/panda"
+        ],
+        [
+          "red panda",
+          "animals/red-panda"
+        ],
+        [
+          "polar bear",
+          "animals/polar-bear"
+        ],
+        [
+          "bat",
+          "animals/bat"
+        ],
+        [
+          "weasel",
+          "animals/weasel"
+        ],
+        [
+          "ferret",
+          "animals/ferret"
+        ],
+        [
+          "mole",
+          "animals/mole"
+        ],
+        [
+          "possum",
+          "animals/possum"
+        ],
+        [
+          "capybara",
+          "animals/capybara"
+        ],
+        [
+          "chinchilla",
+          "animals/chinchilla"
+        ]
+      ],
+      [
+        [
+          "seal",
+          "animals/seal"
+        ],
+        [
+          "sea lion",
+          "animals/sea-lion"
+        ],
+        [
+          "walrus",
+          "animals/walrus"
+        ],
+        [
+          "orca",
+          "animals/orca"
+        ],
+        [
+          "dugong",
+          "animals/dugong"
+        ],
+        [
+          "octopus",
+          "animals/octopus"
+        ],
+        [
+          "squid",
+          "animals/squid"
+        ],
+        [
+          "jellyfish",
+          "animals/jellyfish"
+        ],
+        [
+          "starfish",
+          "animals/starfish"
+        ],
+        [
+          "stingray",
+          "animals/stingray"
         ]
       ]
     ]
@@ -860,855 +860,885 @@ const topics = [
   {
     "id": "toys",
     "name": "Toys & Play",
-    "icon": "teddy-bear",
+    "icon": "toys/teddy-bear",
     "chip": "#e5f3ea",
     "rounds": [
       [
         [
           "ball",
-          "ball"
-        ],
-        [
-          "kite",
-          "kite"
+          "toys/ball"
         ],
         [
           "teddy bear",
-          "teddy-bear"
+          "toys/teddy-bear"
         ],
         [
           "toy robot",
-          "toy-robot"
+          "toys/toy-robot"
         ],
         [
           "toy train",
-          "toy-train"
-        ],
-        [
-          "toy car",
-          "toy-car"
+          "toys/toy-train"
         ],
         [
           "doll",
-          "doll"
+          "toys/doll"
         ],
         [
           "blocks",
-          "blocks"
+          "toys/blocks"
         ],
         [
           "drum",
-          "drum"
+          "toys/drum"
         ],
         [
           "puzzle",
-          "puzzle"
-        ]
-      ],
-      [
-        [
-          "yo-yo",
-          "yo-yo"
-        ],
-        [
-          "slide",
-          "slide"
-        ],
-        [
-          "hula hoop",
-          "hula-hoop"
-        ],
-        [
-          "marbles",
-          "marbles"
-        ],
-        [
-          "balloon",
-          "balloon"
-        ],
-        [
-          "crayons",
-          "crayons"
-        ],
-        [
-          "paintbrush",
-          "paintbrush"
-        ],
-        [
-          "bubbles",
-          "bubbles"
-        ],
-        [
-          "model airplane",
-          "model-airplane"
-        ],
-        [
-          "bat",
-          "bat"
-        ]
-      ],
-      [
-        [
-          "racket",
-          "racket"
-        ],
-        [
-          "frisbee",
-          "frisbee"
-        ],
-        [
-          "rocking horse",
-          "rocking-horse"
-        ],
-        [
-          "chalk",
-          "chalk"
-        ],
-        [
-          "ball",
-          "ball"
-        ],
-        [
-          "kite",
-          "kite"
-        ],
-        [
-          "teddy bear",
-          "teddy-bear"
-        ],
-        [
-          "toy robot",
-          "toy-robot"
-        ],
-        [
-          "toy train",
-          "toy-train"
-        ],
-        [
-          "toy car",
-          "toy-car"
-        ]
-      ],
-      [
-        [
-          "doll",
-          "doll"
-        ],
-        [
-          "slide",
-          "slide"
-        ],
-        [
-          "paintbrush",
-          "paintbrush"
-        ],
-        [
-          "frisbee",
-          "frisbee"
-        ],
-        [
-          "teddy bear",
-          "teddy-bear"
-        ],
-        [
-          "blocks",
-          "blocks"
-        ],
-        [
-          "hula hoop",
-          "hula-hoop"
-        ],
-        [
-          "bubbles",
-          "bubbles"
-        ],
-        [
-          "rocking horse",
-          "rocking-horse"
-        ],
-        [
-          "toy robot",
-          "toy-robot"
-        ]
-      ],
-      [
-        [
-          "bubbles",
-          "bubbles"
-        ],
-        [
-          "ball",
-          "ball"
-        ],
-        [
-          "blocks",
-          "blocks"
-        ],
-        [
-          "balloon",
-          "balloon"
-        ],
-        [
-          "frisbee",
-          "frisbee"
-        ],
-        [
-          "toy train",
-          "toy-train"
-        ],
-        [
-          "slide",
-          "slide"
-        ],
-        [
-          "model airplane",
-          "model-airplane"
-        ],
-        [
-          "kite",
-          "kite"
-        ],
-        [
-          "drum",
-          "drum"
-        ]
-      ],
-      [
-        [
-          "toy train",
-          "toy-train"
-        ],
-        [
-          "crayons",
-          "crayons"
-        ],
-        [
-          "teddy bear",
-          "teddy-bear"
-        ],
-        [
-          "marbles",
-          "marbles"
-        ],
-        [
-          "ball",
-          "ball"
-        ],
-        [
-          "slide",
-          "slide"
-        ],
-        [
-          "rocking horse",
-          "rocking-horse"
-        ],
-        [
-          "puzzle",
-          "puzzle"
-        ],
-        [
-          "racket",
-          "racket"
-        ],
-        [
-          "blocks",
-          "blocks"
-        ]
-      ],
-      [
-        [
-          "crayons",
-          "crayons"
-        ],
-        [
-          "paintbrush",
-          "paintbrush"
-        ],
-        [
-          "bubbles",
-          "bubbles"
-        ],
-        [
-          "model airplane",
-          "model-airplane"
-        ],
-        [
-          "bat",
-          "bat"
-        ],
-        [
-          "racket",
-          "racket"
-        ],
-        [
-          "frisbee",
-          "frisbee"
-        ],
-        [
-          "rocking horse",
-          "rocking-horse"
-        ],
-        [
-          "chalk",
-          "chalk"
-        ],
-        [
-          "ball",
-          "ball"
-        ]
-      ],
-      [
-        [
-          "teddy bear",
-          "teddy-bear"
-        ],
-        [
-          "blocks",
-          "blocks"
-        ],
-        [
-          "hula hoop",
-          "hula-hoop"
-        ],
-        [
-          "bubbles",
-          "bubbles"
-        ],
-        [
-          "rocking horse",
-          "rocking-horse"
-        ],
-        [
-          "toy robot",
-          "toy-robot"
-        ],
-        [
-          "drum",
-          "drum"
-        ],
-        [
-          "marbles",
-          "marbles"
-        ],
-        [
-          "model airplane",
-          "model-airplane"
-        ],
-        [
-          "chalk",
-          "chalk"
-        ]
-      ],
-      [
-        [
-          "marbles",
-          "marbles"
-        ],
-        [
-          "racket",
-          "racket"
-        ],
-        [
-          "toy robot",
-          "toy-robot"
+          "toys/puzzle"
         ],
         [
           "yo-yo",
-          "yo-yo"
+          "toys/yo-yo"
         ],
         [
-          "bubbles",
-          "bubbles"
-        ],
-        [
-          "ball",
-          "ball"
-        ],
-        [
-          "blocks",
-          "blocks"
-        ],
-        [
-          "balloon",
-          "balloon"
-        ],
-        [
-          "frisbee",
-          "frisbee"
-        ],
-        [
-          "toy train",
-          "toy-train"
+          "swing",
+          "toys/swing"
         ]
       ],
       [
         [
-          "ball",
-          "ball"
-        ],
-        [
           "slide",
-          "slide"
+          "toys/slide"
         ],
         [
-          "rocking horse",
-          "rocking-horse"
+          "tricycle",
+          "toys/tricycle"
         ],
         [
-          "puzzle",
-          "puzzle"
+          "skateboard",
+          "toys/skateboard"
         ],
         [
-          "racket",
-          "racket"
+          "hula hoop",
+          "toys/hula-hoop"
         ],
         [
-          "blocks",
-          "blocks"
+          "marbles",
+          "toys/marbles"
         ],
         [
-          "model airplane",
-          "model-airplane"
+          "balloon",
+          "toys/balloon"
         ],
         [
-          "toy car",
-          "toy-car"
+          "crayons",
+          "toys/crayons"
         ],
         [
           "paintbrush",
-          "paintbrush"
+          "toys/paintbrush"
         ],
         [
-          "toy robot",
-          "toy-robot"
+          "stickers",
+          "toys/stickers"
+        ],
+        [
+          "bubbles",
+          "toys/bubbles"
+        ]
+      ],
+      [
+        [
+          "model airplane",
+          "toys/model-airplane"
+        ],
+        [
+          "bat",
+          "toys/bat"
+        ],
+        [
+          "racket",
+          "toys/racket"
+        ],
+        [
+          "frisbee",
+          "toys/frisbee"
+        ],
+        [
+          "chalk",
+          "toys/chalk"
+        ],
+        [
+          "sandbox",
+          "toys/sandbox"
+        ],
+        [
+          "climbing frame",
+          "toys/climbing-frame"
+        ],
+        [
+          "roller skates",
+          "toys/roller-skates"
+        ],
+        [
+          "inline skates",
+          "toys/inline-skates"
+        ],
+        [
+          "ice skates",
+          "toys/ice-skates"
+        ]
+      ],
+      [
+        [
+          "snowboard",
+          "toys/snowboard"
+        ],
+        [
+          "hockey puck",
+          "toys/hockey-puck"
+        ],
+        [
+          "goal net",
+          "toys/goal-net"
+        ],
+        [
+          "baseball",
+          "toys/baseball"
+        ],
+        [
+          "basketball",
+          "toys/basketball"
+        ],
+        [
+          "shuttlecock",
+          "toys/shuttlecock"
+        ],
+        [
+          "badminton racket",
+          "toys/badminton-racket"
+        ],
+        [
+          "golf ball",
+          "toys/golf-ball"
+        ],
+        [
+          "golf club",
+          "toys/golf-club"
+        ],
+        [
+          "table football",
+          "toys/table-football"
+        ]
+      ],
+      [
+        [
+          "pool table",
+          "toys/pool-table"
+        ],
+        [
+          "billiard balls",
+          "toys/billiard-balls"
+        ],
+        [
+          "lawn bowls",
+          "toys/lawn-bowls"
+        ],
+        [
+          "bicycle helmet",
+          "toys/bicycle-helmet"
+        ],
+        [
+          "surfboard",
+          "toys/surfboard"
+        ],
+        [
+          "dodgeball",
+          "toys/dodgeball"
+        ],
+        [
+          "exercise ball",
+          "toys/exercise-ball"
+        ],
+        [
+          "gymnastics rings",
+          "toys/gymnastics-rings"
+        ],
+        [
+          "balance beam",
+          "toys/balance-beam"
+        ],
+        [
+          "vaulting table",
+          "toys/vaulting-table"
+        ]
+      ],
+      [
+        [
+          "juggling balls",
+          "toys/juggling-balls"
+        ],
+        [
+          "spinning top",
+          "toys/spinning-top"
+        ],
+        [
+          "hand puppet",
+          "toys/hand-puppet"
+        ],
+        [
+          "marionette",
+          "toys/marionette"
+        ],
+        [
+          "shadow puppet",
+          "toys/shadow-puppet"
+        ],
+        [
+          "dollhouse",
+          "toys/dollhouse"
+        ],
+        [
+          "kaleidoscope",
+          "toys/kaleidoscope"
+        ],
+        [
+          "magnifying glass",
+          "toys/magnifying-glass"
+        ],
+        [
+          "model ship",
+          "toys/model-ship"
+        ],
+        [
+          "paper airplane",
+          "toys/paper-airplane"
+        ]
+      ],
+      [
+        [
+          "toy piano",
+          "toys/toy-piano"
+        ],
+        [
+          "remote control helicopter",
+          "toys/remote-control-helicopter"
+        ],
+        [
+          "toy wagon",
+          "toys/toy-wagon"
+        ],
+        [
+          "construction set",
+          "toys/construction-set"
+        ],
+        [
+          "train set",
+          "toys/train-set"
+        ],
+        [
+          "snow globe",
+          "toys/snow-globe"
+        ],
+        [
+          "play dough",
+          "toys/play-dough"
+        ],
+        [
+          "origami",
+          "toys/origami"
+        ],
+        [
+          "paper lantern",
+          "toys/paper-lantern"
+        ],
+        [
+          "soap box racer",
+          "toys/soap-box-racer"
+        ]
+      ],
+      [
+        [
+          "colored pencils",
+          "toys/colored-pencils"
+        ],
+        [
+          "marker pens",
+          "toys/marker-pens"
+        ],
+        [
+          "scissors",
+          "toys/scissors"
+        ],
+        [
+          "glue stick",
+          "toys/glue-stick"
+        ],
+        [
+          "glitter",
+          "toys/glitter"
+        ],
+        [
+          "beads",
+          "toys/beads"
+        ],
+        [
+          "sequins",
+          "toys/sequins"
+        ],
+        [
+          "yarn",
+          "toys/yarn"
+        ],
+        [
+          "knitting needles",
+          "toys/knitting-needles"
+        ],
+        [
+          "crochet hook",
+          "toys/crochet-hook"
+        ]
+      ],
+      [
+        [
+          "drawing pad",
+          "toys/drawing-pad"
+        ],
+        [
+          "easel",
+          "toys/easel"
+        ],
+        [
+          "chalkboard",
+          "toys/chalkboard"
+        ],
+        [
+          "loom",
+          "toys/loom"
+        ],
+        [
+          "chess set",
+          "toys/chess-set"
+        ],
+        [
+          "mahjong tiles",
+          "toys/mahjong-tiles"
+        ],
+        [
+          "game controller",
+          "toys/game-controller"
+        ],
+        [
+          "headphones",
+          "toys/headphones"
+        ],
+        [
+          "metronome",
+          "toys/metronome"
+        ],
+        [
+          "xylophone",
+          "toys/xylophone"
+        ]
+      ],
+      [
+        [
+          "maracas",
+          "toys/maracas"
+        ],
+        [
+          "tambourine",
+          "toys/tambourine"
+        ],
+        [
+          "guitar",
+          "toys/guitar"
+        ],
+        [
+          "banjo",
+          "toys/banjo"
+        ],
+        [
+          "mandolin",
+          "toys/mandolin"
+        ],
+        [
+          "violin",
+          "toys/violin"
+        ],
+        [
+          "viola",
+          "toys/viola"
+        ],
+        [
+          "double bass",
+          "toys/double-bass"
+        ],
+        [
+          "harp",
+          "toys/harp"
+        ],
+        [
+          "recorder",
+          "toys/recorder"
         ]
       ]
     ]
   },
   {
     "id": "colors",
-    "name": "Colors",
-    "icon": "red",
+    "name": "Colors & Shapes",
+    "icon": "colors/red",
     "chip": "#f0e7ff",
     "rounds": [
       [
         [
           "red",
-          "red"
+          "colors/red",
+          "color red"
         ],
         [
           "blue",
-          "blue"
+          "colors/blue",
+          "color blue"
         ],
         [
           "yellow",
-          "yellow"
+          "colors/yellow",
+          "color yellow"
         ],
         [
           "green",
-          "green"
+          "colors/green",
+          "color green"
         ],
         [
           "purple",
-          "purple"
+          "colors/purple",
+          "color purple"
         ],
         [
           "pink",
-          "pink"
+          "colors/pink",
+          "color pink"
         ],
         [
           "brown",
-          "brown"
+          "colors/brown",
+          "color brown"
         ],
         [
           "black",
-          "black"
+          "colors/black",
+          "color black"
         ],
         [
           "white",
-          "white"
+          "colors/white",
+          "color white"
         ],
         [
           "gray",
-          "gray"
+          "colors/gray",
+          "color gray"
         ]
       ],
       [
         [
           "orange",
-          "color-orange"
+          "colors/color-orange",
+          "color orange"
         ],
         [
           "gold",
-          "gold"
+          "colors/gold",
+          "color gold"
         ],
         [
           "silver",
-          "silver"
+          "colors/silver",
+          "color silver"
         ],
         [
-          "red",
-          "red"
+          "turquoise",
+          "colors/turquoise",
+          "color turquoise"
         ],
         [
-          "blue",
-          "blue"
+          "olive green",
+          "colors/olive-green",
+          "color olive green"
         ],
         [
-          "yellow",
-          "yellow"
+          "rust",
+          "colors/rust",
+          "rust color"
         ],
         [
-          "green",
-          "green"
+          "circle",
+          "colors/circle",
+          "circle shape"
         ],
         [
-          "purple",
-          "purple"
+          "square",
+          "colors/square",
+          "square shape"
         ],
         [
-          "pink",
-          "pink"
+          "triangle",
+          "colors/triangle",
+          "triangle shape"
         ],
         [
-          "brown",
-          "brown"
+          "heart",
+          "colors/heart",
+          "heart shape"
         ]
       ],
       [
         [
-          "black",
-          "black"
+          "star",
+          "colors/star",
+          "star shape"
         ],
         [
-          "gray",
-          "gray"
+          "crescent",
+          "colors/crescent",
+          "crescent shape"
         ],
         [
-          "gold",
-          "gold"
+          "cone",
+          "colors/cone",
+          "cone shape"
         ],
         [
-          "red",
-          "red"
+          "cube",
+          "colors/cube",
+          "cube shape"
         ],
         [
-          "yellow",
-          "yellow"
+          "sphere",
+          "colors/sphere",
+          "sphere shape"
         ],
         [
-          "purple",
-          "purple"
+          "hexagon",
+          "colors/hexagon",
+          "hexagon shape"
         ],
         [
-          "brown",
-          "brown"
+          "octagon",
+          "colors/octagon",
+          "octagon shape"
         ],
         [
-          "white",
-          "white"
+          "spiral",
+          "colors/spiral",
+          "spiral shape"
         ],
         [
-          "orange",
-          "color-orange"
+          "arch",
+          "colors/arch"
         ],
         [
-          "silver",
-          "silver"
+          "ring",
+          "colors/ring"
         ]
       ],
       [
         [
-          "pink",
-          "pink"
+          "dome",
+          "colors/dome"
         ],
         [
-          "white",
-          "white"
+          "plaid",
+          "colors/plaid",
+          "plaid pattern"
         ],
         [
-          "gold",
-          "gold"
+          "mosaic",
+          "colors/mosaic",
+          "mosaic pattern"
         ],
         [
-          "blue",
-          "blue"
+          "patchwork",
+          "colors/patchwork"
         ],
         [
-          "purple",
-          "purple"
+          "braid",
+          "colors/braid"
         ],
         [
-          "black",
-          "black"
+          "wood",
+          "colors/wood"
         ],
         [
-          "orange",
-          "color-orange"
+          "paper",
+          "colors/paper"
         ],
         [
-          "red",
-          "red"
+          "cardboard",
+          "colors/cardboard"
         ],
         [
-          "green",
-          "green"
+          "glass",
+          "colors/glass"
         ],
         [
-          "brown",
-          "brown"
+          "plastic",
+          "colors/plastic"
         ]
       ],
       [
         [
-          "green",
-          "green"
+          "rubber",
+          "colors/rubber"
         ],
         [
-          "black",
-          "black"
+          "clay",
+          "colors/clay"
         ],
         [
-          "gold",
-          "gold"
+          "wax",
+          "colors/wax"
         ],
         [
-          "yellow",
-          "yellow"
+          "felt",
+          "colors/felt"
         ],
         [
-          "brown",
-          "brown"
+          "wool",
+          "colors/wool"
         ],
         [
-          "orange",
-          "color-orange"
+          "velvet",
+          "colors/velvet"
         ],
         [
-          "blue",
-          "blue"
+          "denim",
+          "colors/denim"
         ],
         [
-          "pink",
-          "pink"
+          "leather",
+          "colors/leather"
         ],
         [
-          "gray",
-          "gray"
+          "bamboo",
+          "colors/bamboo"
         ],
         [
-          "red",
-          "red"
+          "straw",
+          "colors/straw"
         ]
       ],
       [
         [
-          "blue",
-          "blue"
+          "foil",
+          "colors/foil"
         ],
         [
-          "brown",
-          "brown"
+          "copper",
+          "colors/copper"
         ],
         [
-          "gold",
-          "gold"
+          "brass",
+          "colors/brass"
         ],
         [
-          "green",
-          "green"
+          "steel",
+          "colors/steel"
         ],
         [
-          "white",
-          "white"
+          "aluminum",
+          "colors/aluminum"
         ],
         [
-          "red",
-          "red"
+          "lace",
+          "colors/lace"
         ],
         [
-          "pink",
-          "pink"
+          "canvas",
+          "colors/canvas"
         ],
         [
-          "orange",
-          "color-orange"
+          "corduroy",
+          "colors/corduroy"
         ],
         [
-          "yellow",
-          "yellow"
+          "crochet",
+          "colors/crochet"
         ],
         [
-          "black",
-          "black"
+          "knitting",
+          "colors/knitting"
         ]
       ],
       [
         [
-          "silver",
-          "silver"
+          "yarn",
+          "colors/yarn"
         ],
         [
-          "pink",
-          "pink"
+          "wire",
+          "colors/wire"
         ],
         [
-          "gold",
-          "gold"
+          "terracotta",
+          "colors/terracotta"
         ],
         [
-          "purple",
-          "purple"
+          "stone",
+          "colors/stone"
         ],
         [
-          "orange",
-          "color-orange"
+          "marble",
+          "colors/marble"
         ],
         [
-          "green",
-          "green"
+          "granite",
+          "colors/granite"
         ],
         [
-          "gray",
-          "gray"
+          "slate",
+          "colors/slate"
         ],
         [
-          "yellow",
-          "yellow"
+          "chalk",
+          "colors/chalk"
         ],
         [
-          "white",
-          "white"
+          "quartz",
+          "colors/quartz"
         ],
         [
-          "blue",
-          "blue"
+          "pearl",
+          "colors/pearl"
         ]
       ],
       [
         [
-          "orange",
-          "color-orange"
+          "opal",
+          "colors/opal"
         ],
         [
-          "purple",
-          "purple"
+          "amber",
+          "colors/amber"
         ],
         [
-          "gold",
-          "gold"
+          "jade",
+          "colors/jade"
         ],
         [
-          "pink",
-          "pink"
+          "brick",
+          "colors/brick"
         ],
         [
-          "silver",
-          "silver"
+          "gravel",
+          "colors/gravel"
         ],
         [
-          "brown",
-          "brown"
+          "sand",
+          "colors/sand"
         ],
         [
-          "red",
-          "red"
+          "pumice",
+          "colors/pumice"
         ],
         [
-          "black",
-          "black"
+          "coal",
+          "colors/coal"
         ],
         [
-          "blue",
-          "blue"
+          "ice",
+          "colors/ice"
         ],
         [
-          "white",
-          "white"
+          "snow",
+          "colors/snow"
         ]
       ],
       [
         [
-          "white",
-          "white"
+          "wicker",
+          "colors/wicker"
         ],
         [
-          "purple",
-          "purple"
+          "bead",
+          "colors/bead"
         ],
         [
-          "red",
-          "red"
+          "bubble wrap",
+          "colors/bubble-wrap"
         ],
         [
-          "gray",
-          "gray"
+          "confetti",
+          "colors/confetti"
         ],
         [
-          "pink",
-          "pink"
+          "ripple",
+          "colors/ripple"
         ],
         [
-          "blue",
-          "blue"
+          "red strawberry",
+          "colors/red-strawberry"
         ],
         [
-          "orange",
-          "color-orange"
+          "red cherry",
+          "colors/red-cherry"
         ],
         [
-          "brown",
-          "brown"
+          "red raspberry",
+          "colors/red-raspberry"
         ],
         [
-          "yellow",
-          "yellow"
+          "purple eggplant",
+          "colors/purple-eggplant"
         ],
         [
-          "gold",
-          "gold"
+          "brown bear",
+          "colors/brown-bear"
         ]
       ],
       [
         [
-          "brown",
-          "brown"
+          "spotted leopard",
+          "colors/spotted-leopard"
         ],
         [
-          "purple",
-          "purple"
+          "green leaf",
+          "colors/green-leaf"
         ],
         [
-          "yellow",
-          "yellow"
+          "round plate",
+          "colors/round-plate"
         ],
         [
-          "red",
-          "red"
+          "round clock",
+          "colors/round-clock"
         ],
         [
-          "gold",
-          "gold"
+          "round bowl",
+          "colors/round-bowl"
         ],
         [
-          "gray",
-          "gray"
+          "yellow school bus",
+          "colors/yellow-school-bus"
         ],
         [
-          "black",
-          "black"
+          "white rice",
+          "colors/white-rice"
         ],
         [
-          "pink",
-          "pink"
+          "brown bread",
+          "colors/brown-bread"
         ],
         [
-          "green",
-          "green"
+          "brown pretzel",
+          "colors/brown-pretzel"
         ],
         [
-          "blue",
-          "blue"
+          "brown chocolate",
+          "colors/brown-chocolate"
         ]
       ]
     ]
@@ -1716,427 +1746,427 @@ const topics = [
   {
     "id": "food",
     "name": "Food",
-    "icon": "sandwich",
+    "icon": "food/sandwich",
     "chip": "#fff0d3",
     "rounds": [
       [
         [
           "bread",
-          "bread"
+          "food/bread"
         ],
         [
           "cheese",
-          "cheese"
+          "food/cheese"
         ],
         [
           "egg",
-          "egg"
+          "food/egg"
         ],
         [
           "rice",
-          "rice"
+          "food/rice"
         ],
         [
           "soup",
-          "soup"
+          "food/soup"
         ],
         [
           "sandwich",
-          "sandwich"
+          "food/sandwich"
         ],
         [
           "cookie",
-          "cookie"
+          "food/cookie"
         ],
         [
           "pizza",
-          "pizza"
+          "food/pizza"
         ],
         [
           "cake",
-          "cake"
+          "food/cake"
         ],
         [
           "carrot",
-          "carrot"
+          "food/carrot"
         ]
       ],
       [
         [
           "corn",
-          "corn"
+          "food/corn"
         ],
         [
           "potato",
-          "potato"
+          "food/potato"
         ],
         [
           "pancake",
-          "pancake"
+          "food/pancake"
         ],
         [
           "yogurt",
-          "yogurt"
+          "food/yogurt"
         ],
         [
           "milk",
-          "milk"
+          "food/milk"
         ],
         [
           "butter",
-          "butter"
+          "food/butter"
         ],
         [
           "cereal",
-          "cereal"
+          "food/cereal"
         ],
         [
           "pasta",
-          "pasta"
+          "food/pasta"
         ],
         [
           "burger",
-          "burger"
+          "food/burger"
         ],
         [
           "toast",
-          "toast"
+          "food/toast"
         ]
       ],
       [
         [
           "muffin",
-          "muffin"
+          "food/muffin"
         ],
         [
           "ice cream",
-          "ice-cream"
+          "food/ice-cream"
         ],
         [
           "chocolate",
-          "chocolate"
+          "food/chocolate"
         ],
         [
           "honey",
-          "honey"
+          "food/honey"
         ],
         [
           "juice",
-          "juice"
+          "food/juice"
         ],
         [
           "crackers",
-          "crackers"
+          "food/crackers"
+        ],
+        [
+          "sausage",
+          "food/sausage"
         ],
         [
           "pretzel",
-          "pretzel"
+          "food/pretzel"
         ],
         [
           "popcorn",
-          "popcorn"
+          "food/popcorn"
         ],
         [
           "donut",
-          "donut"
-        ],
-        [
-          "bread",
-          "bread"
+          "food/donut"
         ]
       ],
       [
         [
-          "cheese",
-          "cheese"
+          "noodles",
+          "food/noodles"
         ],
         [
-          "rice",
-          "rice"
+          "salad",
+          "food/salad"
         ],
         [
-          "sandwich",
-          "sandwich"
+          "waffle",
+          "food/waffle"
         ],
         [
-          "pizza",
-          "pizza"
+          "bagel",
+          "food/bagel"
         ],
         [
-          "carrot",
-          "carrot"
+          "croissant",
+          "food/croissant"
         ],
         [
-          "potato",
-          "potato"
+          "cupcake",
+          "food/cupcake"
         ],
         [
-          "yogurt",
-          "yogurt"
+          "pie",
+          "food/pie"
         ],
         [
-          "butter",
-          "butter"
+          "tart",
+          "food/tart"
         ],
         [
-          "pasta",
-          "pasta"
+          "pudding",
+          "food/pudding"
         ],
         [
-          "toast",
-          "toast"
+          "custard",
+          "food/custard"
         ]
       ],
       [
         [
-          "pancake",
-          "pancake"
+          "jello",
+          "food/jello"
         ],
         [
-          "butter",
-          "butter"
+          "flan",
+          "food/flan"
         ],
         [
-          "burger",
-          "burger"
+          "cheesecake",
+          "food/cheesecake"
         ],
         [
-          "ice cream",
-          "ice-cream"
+          "crumble",
+          "food/crumble"
         ],
         [
-          "juice",
-          "juice"
+          "shortbread",
+          "food/shortbread"
         ],
         [
-          "popcorn",
-          "popcorn"
+          "macaron",
+          "food/macaron"
         ],
         [
-          "cheese",
-          "cheese"
+          "macaroon",
+          "food/macaroon"
         ],
         [
-          "soup",
-          "soup"
+          "meringue",
+          "food/meringue"
         ],
         [
-          "pizza",
-          "pizza"
+          "tiramisu",
+          "food/tiramisu"
         ],
         [
-          "corn",
-          "corn"
+          "churros",
+          "food/churros"
         ]
       ],
       [
         [
-          "honey",
-          "honey"
+          "gelato",
+          "food/gelato"
         ],
         [
-          "popcorn",
-          "popcorn"
+          "sorbet",
+          "food/sorbet"
         ],
         [
-          "egg",
-          "egg"
+          "popsicle",
+          "food/popsicle"
         ],
         [
-          "cookie",
-          "cookie"
+          "milkshake",
+          "food/milkshake"
         ],
         [
-          "corn",
-          "corn"
+          "smoothie",
+          "food/smoothie"
         ],
         [
-          "milk",
-          "milk"
+          "hot chocolate",
+          "food/hot-chocolate"
         ],
         [
-          "burger",
-          "burger"
+          "water",
+          "food/water"
         ],
         [
-          "chocolate",
-          "chocolate"
+          "tomato juice",
+          "food/tomato-juice"
         ],
         [
-          "pretzel",
-          "pretzel"
+          "fruit punch",
+          "food/fruit-punch"
         ],
         [
-          "cheese",
-          "cheese"
+          "ham",
+          "food/ham"
         ]
       ],
       [
         [
-          "sandwich",
-          "sandwich"
+          "roast turkey",
+          "food/roast-turkey"
         ],
         [
-          "corn",
-          "corn"
+          "bacon",
+          "food/bacon"
         ],
         [
-          "butter",
-          "butter"
+          "meatballs",
+          "food/meatballs"
         ],
         [
-          "muffin",
-          "muffin"
+          "steak",
+          "food/steak"
         ],
         [
-          "crackers",
-          "crackers"
+          "chicken nuggets",
+          "food/chicken-nuggets"
         ],
         [
-          "cheese",
-          "cheese"
+          "fried chicken",
+          "food/fried-chicken"
         ],
         [
-          "cookie",
-          "cookie"
+          "fish sticks",
+          "food/fish-sticks"
         ],
         [
-          "potato",
-          "potato"
+          "omelet",
+          "food/omelet"
         ],
         [
-          "cereal",
-          "cereal"
+          "boiled egg",
+          "food/boiled-egg"
         ],
         [
-          "ice cream",
-          "ice-cream"
+          "deviled eggs",
+          "food/deviled-eggs"
         ]
       ],
       [
         [
-          "cereal",
-          "cereal"
+          "quiche",
+          "food/quiche"
         ],
         [
-          "chocolate",
-          "chocolate"
+          "fried rice",
+          "food/fried-rice"
         ],
         [
-          "donut",
-          "donut"
+          "rice pudding",
+          "food/rice-pudding"
         ],
         [
-          "sandwich",
-          "sandwich"
+          "risotto",
+          "food/risotto"
         ],
         [
-          "potato",
-          "potato"
+          "paella",
+          "food/paella"
         ],
         [
-          "pasta",
-          "pasta"
+          "jambalaya",
+          "food/jambalaya"
         ],
         [
-          "honey",
-          "honey"
+          "couscous",
+          "food/couscous"
         ],
         [
-          "bread",
-          "bread"
+          "polenta",
+          "food/polenta"
         ],
         [
-          "cookie",
-          "cookie"
+          "grits",
+          "food/grits"
         ],
         [
-          "pancake",
-          "pancake"
+          "porridge",
+          "food/porridge"
         ]
       ],
       [
         [
-          "popcorn",
-          "popcorn"
+          "oatmeal",
+          "food/oatmeal"
         ],
         [
-          "sandwich",
-          "sandwich"
+          "granola",
+          "food/granola"
         ],
         [
-          "pancake",
-          "pancake"
+          "muesli",
+          "food/muesli"
         ],
         [
-          "toast",
-          "toast"
+          "congee",
+          "food/congee"
         ],
         [
-          "pretzel",
-          "pretzel"
+          "bulgur",
+          "food/bulgur"
         ],
         [
-          "soup",
-          "soup"
+          "tabbouleh",
+          "food/tabbouleh"
         ],
         [
-          "potato",
-          "potato"
+          "hummus",
+          "food/hummus"
         ],
         [
-          "burger",
-          "burger"
+          "guacamole",
+          "food/guacamole"
         ],
         [
-          "crackers",
-          "crackers"
+          "salsa",
+          "food/salsa"
         ],
         [
-          "rice",
-          "rice"
+          "tzatziki",
+          "food/tzatziki"
         ]
       ],
       [
         [
-          "carrot",
-          "carrot"
+          "jam",
+          "food/jam"
         ],
         [
-          "burger",
-          "burger"
+          "cream cheese",
+          "food/cream-cheese"
         ],
         [
-          "popcorn",
-          "popcorn"
+          "maple syrup",
+          "food/maple-syrup"
         ],
         [
-          "pizza",
-          "pizza"
+          "ketchup",
+          "food/ketchup"
         ],
         [
-          "cereal",
-          "cereal"
+          "mayonnaise",
+          "food/mayonnaise"
         ],
         [
-          "crackers",
-          "crackers"
+          "coleslaw",
+          "food/coleslaw"
         ],
         [
-          "sandwich",
-          "sandwich"
+          "fruit salad",
+          "food/fruit-salad"
         ],
         [
-          "milk",
-          "milk"
+          "caesar salad",
+          "food/caesar-salad"
         ],
         [
-          "honey",
-          "honey"
+          "greek salad",
+          "food/greek-salad"
         ],
         [
-          "rice",
-          "rice"
+          "pasta salad",
+          "food/pasta-salad"
         ]
       ]
     ]
@@ -2144,427 +2174,427 @@ const topics = [
   {
     "id": "clothes",
     "name": "Clothes",
-    "icon": "shirt",
+    "icon": "clothes/shirt",
     "chip": "#e5eefc",
     "rounds": [
       [
         [
           "shirt",
-          "shirt"
+          "clothes/shirt"
         ],
         [
           "pants",
-          "pants"
+          "clothes/pants"
         ],
         [
           "shoes",
-          "shoes"
+          "clothes/shoes"
         ],
         [
           "hat",
-          "hat"
+          "clothes/hat"
         ],
         [
           "socks",
-          "socks"
+          "clothes/socks"
+        ],
+        [
+          "coat",
+          "clothes/coat"
         ],
         [
           "dress",
-          "dress"
+          "clothes/dress"
+        ],
+        [
+          "skirt",
+          "clothes/skirt"
         ],
         [
           "gloves",
-          "gloves"
+          "clothes/gloves"
         ],
         [
           "scarf",
-          "scarf"
-        ],
-        [
-          "boots",
-          "boots"
-        ],
-        [
-          "sweater",
-          "sweater"
+          "clothes/scarf"
         ]
       ],
       [
         [
+          "boots",
+          "clothes/boots"
+        ],
+        [
+          "shorts",
+          "clothes/shorts"
+        ],
+        [
+          "jacket",
+          "clothes/jacket"
+        ],
+        [
           "belt",
-          "belt"
+          "clothes/belt"
         ],
         [
           "cap",
-          "cap"
+          "clothes/cap"
         ],
         [
           "tie",
-          "tie"
+          "clothes/tie"
         ],
         [
           "jeans",
-          "jeans"
+          "clothes/jeans"
         ],
         [
-          "raincoat",
-          "raincoat"
+          "pajamas",
+          "clothes/pajamas"
         ],
         [
           "mittens",
-          "mittens"
+          "clothes/mittens"
         ],
         [
           "sneakers",
-          "sneakers"
-        ],
-        [
-          "slippers",
-          "slippers"
-        ],
-        [
-          "apron",
-          "apron"
-        ],
-        [
-          "overalls",
-          "overalls"
-        ]
-      ],
-      [
-        [
-          "shirt",
-          "shirt"
-        ],
-        [
-          "hat",
-          "hat"
-        ],
-        [
-          "gloves",
-          "gloves"
-        ],
-        [
-          "sweater",
-          "sweater"
-        ],
-        [
-          "tie",
-          "tie"
-        ],
-        [
-          "mittens",
-          "mittens"
-        ],
-        [
-          "apron",
-          "apron"
-        ],
-        [
-          "pants",
-          "pants"
-        ],
-        [
-          "socks",
-          "socks"
-        ],
-        [
-          "scarf",
-          "scarf"
-        ]
-      ],
-      [
-        [
-          "cap",
-          "cap"
-        ],
-        [
-          "apron",
-          "apron"
-        ],
-        [
-          "dress",
-          "dress"
-        ],
-        [
-          "tie",
-          "tie"
-        ],
-        [
-          "overalls",
-          "overalls"
-        ],
-        [
-          "gloves",
-          "gloves"
-        ],
-        [
-          "jeans",
-          "jeans"
-        ],
-        [
-          "shirt",
-          "shirt"
-        ],
-        [
-          "scarf",
-          "scarf"
-        ],
-        [
-          "raincoat",
-          "raincoat"
-        ]
-      ],
-      [
-        [
-          "shoes",
-          "shoes"
-        ],
-        [
-          "cap",
-          "cap"
-        ],
-        [
-          "shirt",
-          "shirt"
-        ],
-        [
-          "sweater",
-          "sweater"
-        ],
-        [
-          "apron",
-          "apron"
-        ],
-        [
-          "scarf",
-          "scarf"
-        ],
-        [
-          "sneakers",
-          "sneakers"
-        ],
-        [
-          "dress",
-          "dress"
-        ],
-        [
-          "raincoat",
-          "raincoat"
-        ],
-        [
-          "hat",
-          "hat"
-        ]
-      ],
-      [
-        [
-          "jeans",
-          "jeans"
-        ],
-        [
-          "socks",
-          "socks"
-        ],
-        [
-          "mittens",
-          "mittens"
-        ],
-        [
-          "gloves",
-          "gloves"
-        ],
-        [
-          "slippers",
-          "slippers"
-        ],
-        [
-          "boots",
-          "boots"
-        ],
-        [
-          "overalls",
-          "overalls"
-        ],
-        [
-          "belt",
-          "belt"
-        ],
-        [
-          "pants",
-          "pants"
-        ],
-        [
-          "tie",
-          "tie"
-        ]
-      ],
-      [
-        [
-          "socks",
-          "socks"
-        ],
-        [
-          "dress",
-          "dress"
-        ],
-        [
-          "gloves",
-          "gloves"
-        ],
-        [
-          "scarf",
-          "scarf"
-        ],
-        [
-          "boots",
-          "boots"
-        ],
-        [
-          "sweater",
-          "sweater"
-        ],
-        [
-          "belt",
-          "belt"
-        ],
-        [
-          "cap",
-          "cap"
-        ],
-        [
-          "tie",
-          "tie"
-        ],
-        [
-          "jeans",
-          "jeans"
-        ]
-      ],
-      [
-        [
-          "mittens",
-          "mittens"
-        ],
-        [
-          "apron",
-          "apron"
-        ],
-        [
-          "pants",
-          "pants"
-        ],
-        [
-          "socks",
-          "socks"
-        ],
-        [
-          "scarf",
-          "scarf"
-        ],
-        [
-          "belt",
-          "belt"
-        ],
-        [
-          "jeans",
-          "jeans"
-        ],
-        [
-          "sneakers",
-          "sneakers"
-        ],
-        [
-          "overalls",
-          "overalls"
-        ],
-        [
-          "shoes",
-          "shoes"
-        ]
-      ],
-      [
-        [
-          "gloves",
-          "gloves"
-        ],
-        [
-          "jeans",
-          "jeans"
-        ],
-        [
-          "shirt",
-          "shirt"
-        ],
-        [
-          "scarf",
-          "scarf"
-        ],
-        [
-          "raincoat",
-          "raincoat"
-        ],
-        [
-          "pants",
-          "pants"
-        ],
-        [
-          "boots",
-          "boots"
-        ],
-        [
-          "mittens",
-          "mittens"
-        ],
-        [
-          "shoes",
-          "shoes"
-        ],
-        [
-          "sweater",
-          "sweater"
+          "clothes/sneakers"
         ]
       ],
       [
         [
           "slippers",
-          "slippers"
-        ],
-        [
-          "gloves",
-          "gloves"
-        ],
-        [
-          "mittens",
-          "mittens"
-        ],
-        [
-          "socks",
-          "socks"
-        ],
-        [
-          "jeans",
-          "jeans"
-        ],
-        [
-          "shoes",
-          "shoes"
-        ],
-        [
-          "cap",
-          "cap"
-        ],
-        [
-          "shirt",
-          "shirt"
-        ],
-        [
-          "sweater",
-          "sweater"
+          "clothes/slippers"
         ],
         [
           "apron",
-          "apron"
+          "clothes/apron"
+        ],
+        [
+          "button-up shirt",
+          "clothes/button-up-shirt"
+        ],
+        [
+          "cardigan",
+          "clothes/cardigan"
+        ],
+        [
+          "denim jacket",
+          "clothes/denim-jacket"
+        ],
+        [
+          "winter coat",
+          "clothes/winter-coat"
+        ],
+        [
+          "chef jacket",
+          "clothes/chef-jacket"
+        ],
+        [
+          "life jacket",
+          "clothes/life-jacket"
+        ],
+        [
+          "leggings",
+          "clothes/leggings"
+        ],
+        [
+          "wetsuit",
+          "clothes/wetsuit"
+        ]
+      ],
+      [
+        [
+          "wedding dress",
+          "clothes/wedding-dress"
+        ],
+        [
+          "evening gown",
+          "clothes/evening-gown"
+        ],
+        [
+          "ball gown",
+          "clothes/ball-gown"
+        ],
+        [
+          "school uniform",
+          "clothes/school-uniform"
+        ],
+        [
+          "basketball jersey",
+          "clothes/basketball-jersey"
+        ],
+        [
+          "scrubs",
+          "clothes/scrubs"
+        ],
+        [
+          "kimono",
+          "clothes/kimono"
+        ],
+        [
+          "nightgown",
+          "clothes/nightgown"
+        ],
+        [
+          "romper",
+          "clothes/romper"
+        ],
+        [
+          "sun hat",
+          "clothes/sun-hat"
+        ]
+      ],
+      [
+        [
+          "beanie",
+          "clothes/beanie"
+        ],
+        [
+          "cowboy hat",
+          "clothes/cowboy-hat"
+        ],
+        [
+          "bowler hat",
+          "clothes/bowler-hat"
+        ],
+        [
+          "beret",
+          "clothes/beret"
+        ],
+        [
+          "fedora",
+          "clothes/fedora"
+        ],
+        [
+          "turban",
+          "clothes/turban"
+        ],
+        [
+          "sunglasses",
+          "clothes/sunglasses"
+        ],
+        [
+          "eyeglasses",
+          "clothes/eyeglasses"
+        ],
+        [
+          "bike helmet",
+          "clothes/bike-helmet"
+        ],
+        [
+          "face mask",
+          "clothes/face-mask"
+        ]
+      ],
+      [
+        [
+          "bow tie",
+          "clothes/bow-tie"
+        ],
+        [
+          "watch",
+          "clothes/watch"
+        ],
+        [
+          "bracelet",
+          "clothes/bracelet"
+        ],
+        [
+          "necklace",
+          "clothes/necklace"
+        ],
+        [
+          "ring",
+          "clothes/ring"
+        ],
+        [
+          "earrings",
+          "clothes/earrings"
+        ],
+        [
+          "hair clip",
+          "clothes/hair-clip"
+        ],
+        [
+          "head scarf",
+          "clothes/head-scarf"
+        ],
+        [
+          "bandana",
+          "clothes/bandana"
+        ],
+        [
+          "belt buckle",
+          "clothes/belt-buckle"
+        ]
+      ],
+      [
+        [
+          "brooch",
+          "clothes/brooch"
+        ],
+        [
+          "shoelaces",
+          "clothes/shoelaces"
+        ],
+        [
+          "rain boots",
+          "clothes/rain-boots"
+        ],
+        [
+          "snow boots",
+          "clothes/snow-boots"
+        ],
+        [
+          "cowboy boots",
+          "clothes/cowboy-boots"
+        ],
+        [
+          "hiking boots",
+          "clothes/hiking-boots"
+        ],
+        [
+          "tap shoes",
+          "clothes/tap-shoes"
+        ],
+        [
+          "roller skates",
+          "clothes/roller-skates"
+        ],
+        [
+          "ice skates",
+          "clothes/ice-skates"
+        ],
+        [
+          "clogs",
+          "clothes/clogs"
+        ]
+      ],
+      [
+        [
+          "loafers",
+          "clothes/loafers"
+        ],
+        [
+          "blazer",
+          "clothes/blazer"
+        ],
+        [
+          "flight jacket",
+          "clothes/flight-jacket"
+        ],
+        [
+          "varsity jacket",
+          "clothes/varsity-jacket"
+        ],
+        [
+          "bolero jacket",
+          "clothes/bolero-jacket"
+        ],
+        [
+          "cagoule",
+          "clothes/cagoule"
+        ],
+        [
+          "salwar kameez",
+          "clothes/salwar-kameez"
+        ],
+        [
+          "hanbok",
+          "clothes/hanbok"
+        ],
+        [
+          "cheongsam",
+          "clothes/cheongsam"
+        ],
+        [
+          "djellaba",
+          "clothes/djellaba"
+        ]
+      ],
+      [
+        [
+          "yukata",
+          "clothes/yukata"
+        ],
+        [
+          "ao dai",
+          "clothes/ao-dai"
+        ],
+        [
+          "shawl",
+          "clothes/shawl"
+        ],
+        [
+          "ushanka",
+          "clothes/ushanka"
+        ],
+        [
+          "bonnet",
+          "clothes/bonnet"
+        ],
+        [
+          "pillbox hat",
+          "clothes/pillbox-hat"
+        ],
+        [
+          "cloche hat",
+          "clothes/cloche-hat"
+        ],
+        [
+          "panama hat",
+          "clothes/panama-hat"
+        ],
+        [
+          "bicorne",
+          "clothes/bicorne"
+        ],
+        [
+          "knee pad",
+          "clothes/knee-pad"
+        ]
+      ],
+      [
+        [
+          "anklet",
+          "clothes/anklet"
+        ],
+        [
+          "toe socks",
+          "clothes/toe-socks"
+        ],
+        [
+          "gown",
+          "clothes/gown"
+        ],
+        [
+          "collar pin",
+          "clothes/collar-pin"
+        ],
+        [
+          "cufflinks",
+          "clothes/cufflinks"
+        ],
+        [
+          "lapel pin",
+          "clothes/lapel-pin"
+        ],
+        [
+          "corsage",
+          "clothes/corsage"
+        ],
+        [
+          "boutonniere",
+          "clothes/boutonniere"
+        ],
+        [
+          "lace trim",
+          "clothes/lace-trim"
+        ],
+        [
+          "braid trim",
+          "clothes/braid-trim"
         ]
       ]
     ]
@@ -2572,427 +2602,427 @@ const topics = [
   {
     "id": "home",
     "name": "At Home",
-    "icon": "lamp",
+    "icon": "home/lamp",
     "chip": "#f7e9dc",
     "rounds": [
       [
         [
           "chair",
-          "chair"
-        ],
-        [
-          "table",
-          "table"
-        ],
-        [
-          "bed",
-          "bed"
-        ],
-        [
-          "couch",
-          "couch"
-        ],
-        [
-          "lamp",
-          "lamp"
-        ],
-        [
-          "door",
-          "door"
-        ],
-        [
-          "window",
-          "window"
-        ],
-        [
-          "clock",
-          "clock"
-        ],
-        [
-          "cup",
-          "cup"
-        ],
-        [
-          "plate",
-          "plate"
-        ]
-      ],
-      [
-        [
-          "spoon",
-          "spoon"
-        ],
-        [
-          "bowl",
-          "bowl"
-        ],
-        [
-          "kettle",
-          "kettle"
-        ],
-        [
-          "pot",
-          "pot"
-        ],
-        [
-          "pillow",
-          "pillow"
-        ],
-        [
-          "blanket",
-          "blanket"
+          "home/chair"
         ],
         [
           "toothbrush",
-          "toothbrush"
+          "home/toothbrush"
         ],
         [
-          "comb",
-          "comb"
+          "kettle",
+          "home/kettle"
         ],
         [
-          "towel",
-          "towel"
+          "whisk",
+          "home/whisk"
         ],
         [
-          "mirror",
-          "mirror"
+          "scissors",
+          "home/scissors"
+        ],
+        [
+          "lock",
+          "home/lock"
+        ],
+        [
+          "zipper",
+          "home/zipper"
+        ],
+        [
+          "screw",
+          "home/screw"
+        ],
+        [
+          "speaker",
+          "home/speaker"
+        ],
+        [
+          "flowerpot",
+          "home/flowerpot"
         ]
       ],
       [
-        [
-          "soap",
-          "soap"
-        ],
-        [
-          "broom",
-          "broom"
-        ],
-        [
-          "bucket",
-          "bucket"
-        ],
-        [
-          "box",
-          "box"
-        ],
-        [
-          "key",
-          "key"
-        ],
-        [
-          "book",
-          "book"
-        ],
-        [
-          "bag",
-          "bag"
-        ],
-        [
-          "bottle",
-          "bottle"
-        ],
-        [
-          "chair",
-          "chair"
-        ],
         [
           "table",
-          "table"
+          "home/table"
+        ],
+        [
+          "toothpaste",
+          "home/toothpaste"
+        ],
+        [
+          "mixer",
+          "home/mixer"
+        ],
+        [
+          "rolling pin",
+          "home/rolling-pin"
+        ],
+        [
+          "tongs",
+          "home/tongs"
+        ],
+        [
+          "doorknob",
+          "home/doorknob"
+        ],
+        [
+          "safety pin",
+          "home/safety-pin"
+        ],
+        [
+          "tape",
+          "home/tape"
+        ],
+        [
+          "telephone",
+          "home/telephone"
+        ],
+        [
+          "vase",
+          "home/vase"
         ]
       ],
       [
         [
-          "bed",
-          "bed"
+          "sofa",
+          "home/sofa"
         ],
         [
-          "door",
-          "door"
+          "soap",
+          "home/soap"
         ],
         [
-          "cup",
-          "cup"
+          "coffee maker",
+          "home/coffee-maker"
         ],
         [
-          "bowl",
-          "bowl"
+          "cutting board",
+          "home/cutting-board"
         ],
+        [
+          "grater",
+          "home/grater"
+        ],
+        [
+          "doorbell",
+          "home/doorbell"
+        ],
+        [
+          "tape measure",
+          "home/tape-measure"
+        ],
+        [
+          "ruler",
+          "home/ruler"
+        ],
+        [
+          "headphones",
+          "home/headphones"
+        ],
+        [
+          "watering can",
+          "home/watering-can"
+        ]
+      ],
+      [
         [
           "pillow",
-          "pillow"
+          "home/pillow"
         ],
         [
-          "comb",
-          "comb"
+          "dustpan",
+          "home/dustpan"
         ],
         [
-          "soap",
-          "soap"
+          "dishwasher",
+          "home/dishwasher"
         ],
         [
-          "box",
-          "box"
+          "strainer",
+          "home/strainer"
         ],
         [
-          "bag",
-          "bag"
+          "peeler",
+          "home/peeler"
         ],
         [
-          "table",
-          "table"
+          "coat rack",
+          "home/coat-rack"
+        ],
+        [
+          "scale",
+          "home/scale"
+        ],
+        [
+          "stapler",
+          "home/stapler"
+        ],
+        [
+          "computer",
+          "home/computer"
+        ],
+        [
+          "hammock",
+          "home/hammock"
         ]
       ],
       [
-        [
-          "pot",
-          "pot"
-        ],
-        [
-          "towel",
-          "towel"
-        ],
-        [
-          "box",
-          "box"
-        ],
-        [
-          "chair",
-          "chair"
-        ],
-        [
-          "door",
-          "door"
-        ],
-        [
-          "spoon",
-          "spoon"
-        ],
-        [
-          "blanket",
-          "blanket"
-        ],
-        [
-          "soap",
-          "soap"
-        ],
-        [
-          "book",
-          "book"
-        ],
-        [
-          "bed",
-          "bed"
-        ]
-      ],
-      [
-        [
-          "key",
-          "key"
-        ],
-        [
-          "door",
-          "door"
-        ],
-        [
-          "pillow",
-          "pillow"
-        ],
-        [
-          "box",
-          "box"
-        ],
         [
           "lamp",
-          "lamp"
+          "home/lamp"
         ],
         [
-          "pot",
-          "pot"
-        ],
-        [
-          "bucket",
-          "bucket"
-        ],
-        [
-          "couch",
-          "couch"
-        ],
-        [
-          "kettle",
-          "kettle"
-        ],
-        [
-          "broom",
-          "broom"
-        ]
-      ],
-      [
-        [
-          "clock",
-          "clock"
-        ],
-        [
-          "towel",
-          "towel"
-        ],
-        [
-          "table",
-          "table"
-        ],
-        [
-          "kettle",
-          "kettle"
-        ],
-        [
-          "box",
-          "box"
-        ],
-        [
-          "window",
-          "window"
-        ],
-        [
-          "comb",
-          "comb"
-        ],
-        [
-          "chair",
-          "chair"
-        ],
-        [
-          "bowl",
-          "bowl"
-        ],
-        [
-          "bucket",
-          "bucket"
-        ]
-      ],
-      [
-        [
-          "towel",
-          "towel"
-        ],
-        [
-          "mirror",
-          "mirror"
-        ],
-        [
-          "soap",
-          "soap"
-        ],
-        [
-          "broom",
-          "broom"
-        ],
-        [
-          "bucket",
-          "bucket"
-        ],
-        [
-          "box",
-          "box"
-        ],
-        [
-          "key",
-          "key"
-        ],
-        [
-          "book",
-          "book"
-        ],
-        [
-          "bag",
-          "bag"
-        ],
-        [
-          "bottle",
-          "bottle"
-        ]
-      ],
-      [
-        [
-          "table",
-          "table"
-        ],
-        [
-          "lamp",
-          "lamp"
-        ],
-        [
-          "clock",
-          "clock"
-        ],
-        [
-          "spoon",
-          "spoon"
-        ],
-        [
-          "pot",
-          "pot"
-        ],
-        [
-          "toothbrush",
-          "toothbrush"
-        ],
-        [
-          "mirror",
-          "mirror"
-        ],
-        [
-          "bucket",
-          "bucket"
-        ],
-        [
-          "book",
-          "book"
-        ],
-        [
-          "chair",
-          "chair"
-        ]
-      ],
-      [
-        [
-          "kettle",
-          "kettle"
-        ],
-        [
-          "comb",
-          "comb"
-        ],
-        [
-          "bucket",
-          "bucket"
-        ],
-        [
-          "bottle",
-          "bottle"
-        ],
-        [
-          "lamp",
-          "lamp"
+          "mop",
+          "home/mop"
         ],
         [
           "plate",
-          "plate"
+          "home/plate"
         ],
         [
-          "pillow",
-          "pillow"
+          "tray",
+          "home/tray"
         ],
         [
-          "mirror",
-          "mirror"
+          "funnel",
+          "home/funnel"
         ],
         [
-          "key",
-          "key"
+          "basket",
+          "home/basket"
         ],
         [
-          "table",
-          "table"
+          "toolbox",
+          "home/toolbox"
+        ],
+        [
+          "rubber band",
+          "home/rubber-band"
+        ],
+        [
+          "keyboard",
+          "home/keyboard"
+        ],
+        [
+          "stool",
+          "home/stool"
+        ]
+      ],
+      [
+        [
+          "rug",
+          "home/rug"
+        ],
+        [
+          "vacuum",
+          "home/vacuum"
+        ],
+        [
+          "bowl",
+          "home/bowl"
+        ],
+        [
+          "frying pan",
+          "home/frying-pan"
+        ],
+        [
+          "napkin",
+          "home/napkin"
+        ],
+        [
+          "bin",
+          "home/bin"
+        ],
+        [
+          "hammer",
+          "home/hammer"
+        ],
+        [
+          "pencil sharpener",
+          "home/pencil-sharpener"
+        ],
+        [
+          "mouse",
+          "home/mouse"
+        ],
+        [
+          "desk",
+          "home/desk"
+        ]
+      ],
+      [
+        [
+          "clock",
+          "home/clock"
+        ],
+        [
+          "washing machine",
+          "home/washing-machine"
+        ],
+        [
+          "mug",
+          "home/mug"
+        ],
+        [
+          "pitcher",
+          "home/pitcher"
+        ],
+        [
+          "coaster",
+          "home/coaster"
+        ],
+        [
+          "recycling bin",
+          "home/recycling-bin"
+        ],
+        [
+          "screwdriver",
+          "home/screwdriver"
+        ],
+        [
+          "envelope",
+          "home/envelope"
+        ],
+        [
+          "fan",
+          "home/fan"
+        ],
+        [
+          "dresser",
+          "home/dresser"
+        ]
+      ],
+      [
+        [
+          "shelf",
+          "home/shelf"
+        ],
+        [
+          "dryer",
+          "home/dryer"
+        ],
+        [
+          "spoon",
+          "home/spoon"
+        ],
+        [
+          "bottle",
+          "home/bottle"
+        ],
+        [
+          "lighter",
+          "home/lighter"
+        ],
+        [
+          "iron",
+          "home/iron"
+        ],
+        [
+          "wrench",
+          "home/wrench"
+        ],
+        [
+          "photo frame",
+          "home/photo-frame"
+        ],
+        [
+          "heater",
+          "home/heater"
+        ],
+        [
+          "wardrobe",
+          "home/wardrobe"
+        ]
+      ],
+      [
+        [
+          "sink",
+          "home/sink"
+        ],
+        [
+          "refrigerator",
+          "home/refrigerator"
+        ],
+        [
+          "knife",
+          "home/knife"
+        ],
+        [
+          "jar",
+          "home/jar"
+        ],
+        [
+          "candle",
+          "home/candle"
+        ],
+        [
+          "needle",
+          "home/needle"
+        ],
+        [
+          "saw",
+          "home/saw"
+        ],
+        [
+          "remote control",
+          "home/remote-control"
+        ],
+        [
+          "air conditioner",
+          "home/air-conditioner"
+        ],
+        [
+          "chandelier",
+          "home/chandelier"
+        ]
+      ],
+      [
+        [
+          "towel",
+          "home/towel"
+        ],
+        [
+          "toaster",
+          "home/toaster"
+        ],
+        [
+          "chopsticks",
+          "home/chopsticks"
+        ],
+        [
+          "tin opener",
+          "home/tin-opener"
+        ],
+        [
+          "flashlight",
+          "home/flashlight"
+        ],
+        [
+          "button",
+          "home/button"
+        ],
+        [
+          "nail",
+          "home/nail"
+        ],
+        [
+          "television",
+          "home/television"
+        ],
+        [
+          "fire extinguisher",
+          "home/fire-extinguisher"
+        ],
+        [
+          "cabinet",
+          "home/cabinet"
         ]
       ]
     ]
@@ -3000,427 +3030,427 @@ const topics = [
   {
     "id": "outdoors",
     "name": "Outdoors",
-    "icon": "flower",
+    "icon": "outdoors/flower",
     "chip": "#e6f1e0",
     "rounds": [
       [
         [
           "tree",
-          "tree"
+          "outdoors/tree"
         ],
         [
-          "leaf",
-          "leaf"
+          "pine tree",
+          "outdoors/pine-tree"
         ],
         [
-          "flower",
-          "flower"
+          "daisy",
+          "outdoors/daisy"
         ],
         [
-          "grass",
-          "grass"
+          "iris",
+          "outdoors/iris"
         ],
         [
-          "rock",
-          "rock"
-        ],
-        [
-          "river",
-          "river"
-        ],
-        [
-          "lake",
-          "lake"
-        ],
-        [
-          "mountain",
-          "mountain"
-        ],
-        [
-          "cloud",
-          "cloud"
-        ],
-        [
-          "rain",
-          "rain"
-        ]
-      ],
-      [
-        [
-          "snow",
-          "snow"
-        ],
-        [
-          "rainbow",
-          "rainbow"
-        ],
-        [
-          "hill",
-          "hill"
-        ],
-        [
-          "beach",
-          "beach"
-        ],
-        [
-          "sand",
-          "sand"
-        ],
-        [
-          "shell",
-          "shell"
-        ],
-        [
-          "pond",
-          "pond"
+          "boulder",
+          "outdoors/boulder"
         ],
         [
           "waterfall",
-          "waterfall"
+          "outdoors/waterfall"
         ],
         [
-          "bridge",
-          "bridge"
+          "desert",
+          "outdoors/desert"
         ],
         [
-          "pebble",
-          "pebble"
+          "frost",
+          "outdoors/frost"
+        ],
+        [
+          "fence",
+          "outdoors/fence"
+        ],
+        [
+          "greenhouse",
+          "outdoors/greenhouse"
         ]
       ],
       [
+        [
+          "leaf",
+          "outdoors/leaf"
+        ],
+        [
+          "willow",
+          "outdoors/willow"
+        ],
+        [
+          "rose",
+          "outdoors/rose"
+        ],
+        [
+          "daffodil",
+          "outdoors/daffodil"
+        ],
+        [
+          "pebble",
+          "outdoors/pebble"
+        ],
+        [
+          "river",
+          "outdoors/river"
+        ],
+        [
+          "forest",
+          "outdoors/forest"
+        ],
+        [
+          "dew",
+          "outdoors/dew"
+        ],
+        [
+          "gate",
+          "outdoors/gate"
+        ],
+        [
+          "wheelbarrow",
+          "outdoors/wheelbarrow"
+        ]
+      ],
+      [
+        [
+          "grass",
+          "outdoors/grass"
+        ],
+        [
+          "palm tree",
+          "outdoors/palm-tree"
+        ],
+        [
+          "tulip",
+          "outdoors/tulip"
+        ],
+        [
+          "bluebell",
+          "outdoors/bluebell"
+        ],
+        [
+          "shell",
+          "outdoors/shell"
+        ],
+        [
+          "creek",
+          "outdoors/creek"
+        ],
+        [
+          "meadow",
+          "outdoors/meadow"
+        ],
+        [
+          "fog",
+          "outdoors/fog"
+        ],
+        [
+          "campfire",
+          "outdoors/campfire"
+        ],
+        [
+          "rake",
+          "outdoors/rake"
+        ]
+      ],
+      [
+        [
+          "flower",
+          "outdoors/flower"
+        ],
+        [
+          "birch",
+          "outdoors/birch"
+        ],
+        [
+          "sunflower",
+          "outdoors/sunflower"
+        ],
+        [
+          "snowdrop",
+          "outdoors/snowdrop"
+        ],
+        [
+          "coral",
+          "outdoors/coral"
+        ],
+        [
+          "lake",
+          "outdoors/lake"
+        ],
+        [
+          "marsh",
+          "outdoors/marsh"
+        ],
+        [
+          "sunset",
+          "outdoors/sunset"
+        ],
+        [
+          "tent",
+          "outdoors/tent"
+        ],
+        [
+          "garden hose",
+          "outdoors/garden-hose"
+        ]
+      ],
+      [
+        [
+          "moss",
+          "outdoors/moss"
+        ],
+        [
+          "pine cone",
+          "outdoors/pine-cone"
+        ],
+        [
+          "lavender",
+          "outdoors/lavender"
+        ],
+        [
+          "cherry blossom",
+          "outdoors/cherry-blossom"
+        ],
+        [
+          "driftwood",
+          "outdoors/driftwood"
+        ],
+        [
+          "pond",
+          "outdoors/pond"
+        ],
+        [
+          "rainbow",
+          "outdoors/rainbow"
+        ],
+        [
+          "sunrise",
+          "outdoors/sunrise"
+        ],
+        [
+          "camping chair",
+          "outdoors/camping-chair"
+        ],
+        [
+          "sprinkler",
+          "outdoors/sprinkler"
+        ]
+      ],
+      [
+        [
+          "fern",
+          "outdoors/fern"
+        ],
+        [
+          "seed",
+          "outdoors/seed"
+        ],
+        [
+          "poppy",
+          "outdoors/poppy"
+        ],
+        [
+          "honeysuckle",
+          "outdoors/honeysuckle"
+        ],
+        [
+          "beach",
+          "outdoors/beach"
+        ],
+        [
+          "ocean",
+          "outdoors/ocean"
+        ],
+        [
+          "cloud",
+          "outdoors/cloud"
+        ],
+        [
+          "moon",
+          "outdoors/moon"
+        ],
+        [
+          "picnic table",
+          "outdoors/picnic-table"
+        ],
+        [
+          "lawn mower",
+          "outdoors/lawn-mower"
+        ]
+      ],
+      [
+        [
+          "ivy",
+          "outdoors/ivy"
+        ],
+        [
+          "tree stump",
+          "outdoors/tree-stump"
+        ],
+        [
+          "marigold",
+          "outdoors/marigold"
+        ],
+        [
+          "thistle",
+          "outdoors/thistle"
+        ],
+        [
+          "mountain",
+          "outdoors/mountain"
+        ],
+        [
+          "island",
+          "outdoors/island"
+        ],
+        [
+          "rain",
+          "outdoors/rain"
+        ],
+        [
+          "sun",
+          "outdoors/sun"
+        ],
+        [
+          "birdhouse",
+          "outdoors/birdhouse"
+        ],
+        [
+          "terrace",
+          "outdoors/terrace"
+        ]
+      ],
+      [
+        [
+          "clover",
+          "outdoors/clover"
+        ],
+        [
+          "root",
+          "outdoors/root"
+        ],
+        [
+          "lily",
+          "outdoors/lily"
+        ],
+        [
+          "seaweed",
+          "outdoors/seaweed"
+        ],
+        [
+          "valley",
+          "outdoors/valley"
+        ],
+        [
+          "iceberg",
+          "outdoors/iceberg"
+        ],
+        [
+          "snow",
+          "outdoors/snow"
+        ],
+        [
+          "lightning",
+          "outdoors/lightning"
+        ],
+        [
+          "bird feeder",
+          "outdoors/bird-feeder"
+        ],
+        [
+          "footbridge",
+          "outdoors/footbridge"
+        ]
+      ],
+      [
+        [
+          "bamboo",
+          "outdoors/bamboo"
+        ],
+        [
+          "hedge",
+          "outdoors/hedge"
+        ],
+        [
+          "orchid",
+          "outdoors/orchid"
+        ],
         [
           "mushroom",
-          "mushroom"
+          "outdoors/mushroom"
         ],
         [
-          "branch",
-          "branch"
+          "canyon",
+          "outdoors/canyon"
         ],
         [
-          "pinecone",
-          "pinecone"
+          "glacier",
+          "outdoors/glacier"
         ],
         [
-          "path",
-          "path"
+          "snowflake",
+          "outdoors/snowflake"
         ],
+        [
+          "wave",
+          "outdoors/wave"
+        ],
+        [
+          "garden",
+          "outdoors/garden"
+        ],
+        [
+          "stepping stones",
+          "outdoors/stepping-stones"
+        ]
+      ],
+      [
         [
           "cactus",
-          "cactus"
+          "outdoors/cactus"
         ],
         [
-          "seed",
-          "seed"
+          "dandelion",
+          "outdoors/dandelion"
         ],
         [
-          "moon",
-          "moon"
+          "water lily",
+          "outdoors/water-lily"
         ],
         [
-          "tree",
-          "tree"
+          "toadstool",
+          "outdoors/toadstool"
         ],
         [
-          "leaf",
-          "leaf"
+          "cave",
+          "outdoors/cave"
         ],
         [
-          "flower",
-          "flower"
-        ]
-      ],
-      [
-        [
-          "grass",
-          "grass"
-        ],
-        [
-          "river",
-          "river"
-        ],
-        [
-          "mountain",
-          "mountain"
-        ],
-        [
-          "rain",
-          "rain"
-        ],
-        [
-          "rainbow",
-          "rainbow"
-        ],
-        [
-          "beach",
-          "beach"
-        ],
-        [
-          "shell",
-          "shell"
-        ],
-        [
-          "waterfall",
-          "waterfall"
-        ],
-        [
-          "pebble",
-          "pebble"
-        ],
-        [
-          "branch",
-          "branch"
-        ]
-      ],
-      [
-        [
-          "sand",
-          "sand"
-        ],
-        [
-          "bridge",
-          "bridge"
-        ],
-        [
-          "pinecone",
-          "pinecone"
-        ],
-        [
-          "moon",
-          "moon"
-        ],
-        [
-          "grass",
-          "grass"
-        ],
-        [
-          "mountain",
-          "mountain"
-        ],
-        [
-          "rainbow",
-          "rainbow"
-        ],
-        [
-          "shell",
-          "shell"
-        ],
-        [
-          "pebble",
-          "pebble"
-        ],
-        [
-          "path",
-          "path"
-        ]
-      ],
-      [
-        [
-          "seed",
-          "seed"
-        ],
-        [
-          "grass",
-          "grass"
-        ],
-        [
-          "cloud",
-          "cloud"
-        ],
-        [
-          "beach",
-          "beach"
-        ],
-        [
-          "bridge",
-          "bridge"
-        ],
-        [
-          "path",
-          "path"
-        ],
-        [
-          "leaf",
-          "leaf"
-        ],
-        [
-          "lake",
-          "lake"
-        ],
-        [
-          "rainbow",
-          "rainbow"
-        ],
-        [
-          "pond",
-          "pond"
-        ]
-      ],
-      [
-        [
-          "rain",
-          "rain"
-        ],
-        [
-          "pond",
-          "pond"
-        ],
-        [
-          "path",
-          "path"
-        ],
-        [
-          "grass",
-          "grass"
-        ],
-        [
-          "snow",
-          "snow"
-        ],
-        [
-          "waterfall",
-          "waterfall"
-        ],
-        [
-          "cactus",
-          "cactus"
-        ],
-        [
-          "rock",
-          "rock"
-        ],
-        [
-          "rainbow",
-          "rainbow"
-        ],
-        [
-          "bridge",
-          "bridge"
-        ]
-      ],
-      [
-        [
-          "mushroom",
-          "mushroom"
-        ],
-        [
-          "rock",
-          "rock"
-        ],
-        [
-          "shell",
-          "shell"
-        ],
-        [
-          "moon",
-          "moon"
-        ],
-        [
-          "snow",
-          "snow"
-        ],
-        [
-          "branch",
-          "branch"
-        ],
-        [
-          "river",
-          "river"
-        ],
-        [
-          "pond",
-          "pond"
-        ],
-        [
-          "tree",
-          "tree"
-        ],
-        [
-          "rainbow",
-          "rainbow"
-        ]
-      ],
-      [
-        [
-          "rock",
-          "rock"
-        ],
-        [
-          "river",
-          "river"
-        ],
-        [
-          "lake",
-          "lake"
-        ],
-        [
-          "mountain",
-          "mountain"
-        ],
-        [
-          "cloud",
-          "cloud"
-        ],
-        [
-          "rain",
-          "rain"
-        ],
-        [
-          "snow",
-          "snow"
-        ],
-        [
-          "rainbow",
-          "rainbow"
-        ],
-        [
-          "hill",
-          "hill"
-        ],
-        [
-          "beach",
-          "beach"
-        ]
-      ],
-      [
-        [
-          "shell",
-          "shell"
-        ],
-        [
-          "waterfall",
-          "waterfall"
-        ],
-        [
-          "pebble",
-          "pebble"
-        ],
-        [
-          "branch",
-          "branch"
-        ],
-        [
-          "path",
-          "path"
-        ],
-        [
-          "seed",
-          "seed"
+          "volcano",
+          "outdoors/volcano"
         ],
         [
-          "tree",
-          "tree"
+          "hail",
+          "outdoors/hail"
         ],
         [
-          "flower",
-          "flower"
+          "trail",
+          "outdoors/trail"
         ],
         [
-          "rock",
-          "rock"
+          "lawn",
+          "outdoors/lawn"
         ],
         [
-          "lake",
-          "lake"
+          "pavilion",
+          "outdoors/pavilion"
         ]
       ]
     ]
@@ -3428,427 +3458,427 @@ const topics = [
   {
     "id": "transport",
     "name": "Transport",
-    "icon": "bus",
+    "icon": "transport/bus",
     "chip": "#e5eff9",
     "rounds": [
       [
         [
           "car",
-          "car"
+          "transport/car"
         ],
         [
-          "bus",
-          "bus"
+          "high-speed train",
+          "transport/high-speed-train"
         ],
         [
-          "train",
-          "train"
+          "delivery truck",
+          "transport/delivery-truck"
         ],
         [
-          "bicycle",
-          "bicycle"
+          "trailer",
+          "transport/trailer"
         ],
         [
-          "truck",
-          "truck"
+          "station wagon",
+          "transport/station-wagon"
+        ],
+        [
+          "inline skates",
+          "transport/inline-skates"
+        ],
+        [
+          "hubcap",
+          "transport/hubcap"
+        ],
+        [
+          "crosswalk",
+          "transport/crosswalk"
+        ],
+        [
+          "train platform",
+          "transport/train-platform"
         ],
         [
           "airplane",
-          "airplane"
-        ],
-        [
-          "boat",
-          "boat"
-        ],
-        [
-          "helicopter",
-          "helicopter"
-        ],
-        [
-          "ship",
-          "ship"
-        ],
-        [
-          "van",
-          "van"
+          "transport/airplane"
         ]
       ],
       [
         [
-          "taxi",
-          "taxi"
+          "bus",
+          "transport/bus"
         ],
         [
-          "ambulance",
-          "ambulance"
-        ],
-        [
-          "fire truck",
-          "fire-truck"
-        ],
-        [
-          "police car",
-          "police-car"
+          "monorail",
+          "transport/monorail"
         ],
         [
           "tractor",
-          "tractor"
-        ],
-        [
-          "motorcycle",
-          "motorcycle"
-        ],
-        [
-          "subway",
-          "subway"
-        ],
-        [
-          "tram",
-          "tram"
-        ],
-        [
-          "sailboat",
-          "sailboat"
-        ],
-        [
-          "rowboat",
-          "rowboat"
-        ]
-      ],
-      [
-        [
-          "ferry",
-          "ferry"
-        ],
-        [
-          "hot air balloon",
-          "hot-air-balloon"
-        ],
-        [
-          "rocket",
-          "rocket"
-        ],
-        [
-          "excavator",
-          "excavator"
+          "transport/tractor"
         ],
         [
           "bulldozer",
-          "bulldozer"
-        ],
-        [
-          "dump truck",
-          "dump-truck"
-        ],
-        [
-          "school bus",
-          "school-bus"
-        ],
-        [
-          "car",
-          "car"
-        ],
-        [
-          "bus",
-          "bus"
-        ],
-        [
-          "train",
-          "train"
-        ]
-      ],
-      [
-        [
-          "bicycle",
-          "bicycle"
-        ],
-        [
-          "airplane",
-          "airplane"
-        ],
-        [
-          "helicopter",
-          "helicopter"
-        ],
-        [
-          "van",
-          "van"
-        ],
-        [
-          "ambulance",
-          "ambulance"
-        ],
-        [
-          "police car",
-          "police-car"
+          "transport/bulldozer"
         ],
         [
           "motorcycle",
-          "motorcycle"
+          "transport/motorcycle"
         ],
         [
-          "tram",
-          "tram"
+          "wheelchair",
+          "transport/wheelchair"
         ],
         [
-          "rowboat",
-          "rowboat"
+          "steering wheel",
+          "transport/steering-wheel"
         ],
         [
-          "hot air balloon",
-          "hot-air-balloon"
+          "parking meter",
+          "transport/parking-meter"
+        ],
+        [
+          "railroad switch",
+          "transport/railroad-switch"
+        ],
+        [
+          "helicopter",
+          "transport/helicopter"
         ]
       ],
       [
         [
-          "tractor",
-          "tractor"
+          "school bus",
+          "transport/school-bus"
         ],
         [
-          "sailboat",
-          "sailboat"
+          "tram",
+          "transport/tram"
+        ],
+        [
+          "tow truck",
+          "transport/tow-truck"
+        ],
+        [
+          "excavator",
+          "transport/excavator"
+        ],
+        [
+          "motor scooter",
+          "transport/motor-scooter"
+        ],
+        [
+          "stroller",
+          "transport/stroller"
+        ],
+        [
+          "speedometer",
+          "transport/speedometer"
+        ],
+        [
+          "gas pump",
+          "transport/gas-pump"
+        ],
+        [
+          "signal box",
+          "transport/signal-box"
+        ],
+        [
+          "hang glider",
+          "transport/hang-glider"
+        ]
+      ],
+      [
+        [
+          "double-decker bus",
+          "transport/double-decker-bus"
+        ],
+        [
+          "funicular",
+          "transport/funicular"
+        ],
+        [
+          "garbage truck",
+          "transport/garbage-truck"
+        ],
+        [
+          "backhoe",
+          "transport/backhoe"
+        ],
+        [
+          "moped",
+          "transport/moped"
+        ],
+        [
+          "carriage",
+          "transport/carriage"
+        ],
+        [
+          "seat belt",
+          "transport/seat-belt"
+        ],
+        [
+          "charging station",
+          "transport/charging-station"
+        ],
+        [
+          "railroad car",
+          "transport/railroad-car"
+        ],
+        [
+          "hot air balloon",
+          "transport/hot-air-balloon"
+        ]
+      ],
+      [
+        [
+          "articulated bus",
+          "transport/articulated-bus"
+        ],
+        [
+          "cable car",
+          "transport/cable-car"
+        ],
+        [
+          "snowplow",
+          "transport/snowplow"
+        ],
+        [
+          "forklift",
+          "transport/forklift"
+        ],
+        [
+          "bicycle",
+          "transport/bicycle"
+        ],
+        [
+          "cycle rickshaw",
+          "transport/cycle-rickshaw"
+        ],
+        [
+          "windshield",
+          "transport/windshield"
+        ],
+        [
+          "toll booth",
+          "transport/toll-booth"
+        ],
+        [
+          "boxcar",
+          "transport/boxcar"
+        ],
+        [
+          "airship",
+          "transport/airship"
+        ]
+      ],
+      [
+        [
+          "trolleybus",
+          "transport/trolleybus"
+        ],
+        [
+          "gondola lift",
+          "transport/gondola-lift"
+        ],
+        [
+          "ice cream truck",
+          "transport/ice-cream-truck"
+        ],
+        [
+          "grader",
+          "transport/grader"
+        ],
+        [
+          "tricycle",
+          "transport/tricycle"
+        ],
+        [
+          "tuk-tuk",
+          "transport/tuk-tuk"
+        ],
+        [
+          "windshield wiper",
+          "transport/windshield-wiper"
+        ],
+        [
+          "bridge",
+          "transport/bridge"
+        ],
+        [
+          "railway turntable",
+          "transport/railway-turntable"
         ],
         [
           "rocket",
-          "rocket"
-        ],
-        [
-          "school bus",
-          "school-bus"
-        ],
-        [
-          "bicycle",
-          "bicycle"
-        ],
-        [
-          "helicopter",
-          "helicopter"
-        ],
-        [
-          "ambulance",
-          "ambulance"
-        ],
-        [
-          "motorcycle",
-          "motorcycle"
-        ],
-        [
-          "rowboat",
-          "rowboat"
-        ],
-        [
-          "excavator",
-          "excavator"
+          "transport/rocket"
         ]
       ],
       [
         [
-          "dump truck",
-          "dump-truck"
+          "minibus",
+          "transport/minibus"
         ],
         [
-          "bicycle",
-          "bicycle"
+          "chairlift",
+          "transport/chairlift"
         ],
         [
-          "ship",
-          "ship"
+          "ambulance",
+          "transport/ambulance"
+        ],
+        [
+          "snowmobile",
+          "transport/snowmobile"
+        ],
+        [
+          "tandem bicycle",
+          "transport/tandem-bicycle"
+        ],
+        [
+          "wagon",
+          "transport/wagon"
+        ],
+        [
+          "headlight",
+          "transport/headlight"
+        ],
+        [
+          "suspension bridge",
+          "transport/suspension-bridge"
+        ],
+        [
+          "ticket machine",
+          "transport/ticket-machine"
+        ],
+        [
+          "space shuttle",
+          "transport/space-shuttle"
+        ]
+      ],
+      [
+        [
+          "coach",
+          "transport/coach"
+        ],
+        [
+          "taxi",
+          "transport/taxi"
         ],
         [
           "police car",
-          "police-car"
+          "transport/police-car"
         ],
         [
-          "sailboat",
-          "sailboat"
+          "golf cart",
+          "transport/golf-cart"
         ],
         [
-          "excavator",
-          "excavator"
+          "mountain bike",
+          "transport/mountain-bike"
         ],
         [
-          "bus",
-          "bus"
+          "wheelbarrow",
+          "transport/wheelbarrow"
         ],
         [
-          "boat",
-          "boat"
+          "traffic light",
+          "transport/traffic-light"
         ],
         [
-          "ambulance",
-          "ambulance"
+          "tunnel",
+          "transport/tunnel"
         ],
         [
-          "subway",
-          "subway"
+          "ticket gate",
+          "transport/ticket-gate"
+        ],
+        [
+          "parachute",
+          "transport/parachute"
         ]
       ],
       [
-        [
-          "van",
-          "van"
-        ],
-        [
-          "subway",
-          "subway"
-        ],
-        [
-          "excavator",
-          "excavator"
-        ],
-        [
-          "bicycle",
-          "bicycle"
-        ],
-        [
-          "taxi",
-          "taxi"
-        ],
-        [
-          "tram",
-          "tram"
-        ],
-        [
-          "bulldozer",
-          "bulldozer"
-        ],
-        [
-          "truck",
-          "truck"
-        ],
-        [
-          "ambulance",
-          "ambulance"
-        ],
-        [
-          "sailboat",
-          "sailboat"
-        ]
-      ],
-      [
-        [
-          "ferry",
-          "ferry"
-        ],
-        [
-          "truck",
-          "truck"
-        ],
-        [
-          "motorcycle",
-          "motorcycle"
-        ],
-        [
-          "school bus",
-          "school-bus"
-        ],
-        [
-          "taxi",
-          "taxi"
-        ],
-        [
-          "hot air balloon",
-          "hot-air-balloon"
-        ],
-        [
-          "airplane",
-          "airplane"
-        ],
-        [
-          "subway",
-          "subway"
-        ],
-        [
-          "car",
-          "car"
-        ],
-        [
-          "ambulance",
-          "ambulance"
-        ]
-      ],
-      [
-        [
-          "truck",
-          "truck"
-        ],
-        [
-          "airplane",
-          "airplane"
-        ],
-        [
-          "boat",
-          "boat"
-        ],
-        [
-          "helicopter",
-          "helicopter"
-        ],
-        [
-          "ship",
-          "ship"
-        ],
-        [
-          "van",
-          "van"
-        ],
-        [
-          "taxi",
-          "taxi"
-        ],
-        [
-          "ambulance",
-          "ambulance"
-        ],
-        [
-          "fire truck",
-          "fire-truck"
-        ],
-        [
-          "police car",
-          "police-car"
-        ]
-      ],
-      [
-        [
-          "motorcycle",
-          "motorcycle"
-        ],
-        [
-          "tram",
-          "tram"
-        ],
-        [
-          "rowboat",
-          "rowboat"
-        ],
-        [
-          "hot air balloon",
-          "hot-air-balloon"
-        ],
-        [
-          "excavator",
-          "excavator"
-        ],
-        [
-          "dump truck",
-          "dump-truck"
-        ],
-        [
-          "car",
-          "car"
-        ],
         [
           "train",
-          "train"
+          "transport/train"
         ],
         [
-          "truck",
-          "truck"
+          "van",
+          "transport/van"
+        ],
+        [
+          "motorhome",
+          "transport/motorhome"
+        ],
+        [
+          "sports car",
+          "transport/sports-car"
+        ],
+        [
+          "scooter",
+          "transport/scooter"
+        ],
+        [
+          "wheel",
+          "transport/wheel"
+        ],
+        [
+          "stop sign",
+          "transport/stop-sign"
+        ],
+        [
+          "railway crossing",
+          "transport/railway-crossing"
+        ],
+        [
+          "baggage carousel",
+          "transport/baggage-carousel"
         ],
         [
           "boat",
-          "boat"
+          "transport/boat"
+        ]
+      ],
+      [
+        [
+          "steam train",
+          "transport/steam-train"
+        ],
+        [
+          "pickup truck",
+          "transport/pickup-truck"
+        ],
+        [
+          "caravan",
+          "transport/caravan"
+        ],
+        [
+          "convertible",
+          "transport/convertible"
+        ],
+        [
+          "roller skates",
+          "transport/roller-skates"
+        ],
+        [
+          "tire",
+          "transport/tire"
+        ],
+        [
+          "road sign",
+          "transport/road-sign"
+        ],
+        [
+          "train track",
+          "transport/train-track"
+        ],
+        [
+          "luggage",
+          "transport/luggage"
+        ],
+        [
+          "sailboat",
+          "transport/sailboat"
         ]
       ]
     ]
@@ -3856,427 +3886,427 @@ const topics = [
   {
     "id": "places",
     "name": "Places",
-    "icon": "school",
+    "icon": "places/school",
     "chip": "#faecd4",
     "rounds": [
       [
         [
           "school",
-          "school"
-        ],
-        [
-          "library",
-          "library"
-        ],
-        [
-          "hospital",
-          "hospital"
-        ],
-        [
-          "park",
-          "park"
-        ],
-        [
-          "playground",
-          "playground"
+          "places/school"
         ],
         [
           "farm",
-          "farm"
+          "places/farm"
         ],
         [
-          "supermarket",
-          "supermarket"
+          "pier",
+          "places/pier"
         ],
         [
-          "bakery",
-          "bakery"
+          "concert hall",
+          "places/concert-hall"
+        ],
+        [
+          "climbing wall",
+          "places/climbing-wall"
+        ],
+        [
+          "market",
+          "places/market"
+        ],
+        [
+          "shopping street",
+          "places/shopping-street"
+        ],
+        [
+          "community center",
+          "places/community-center"
+        ],
+        [
+          "bus stop",
+          "places/bus-stop"
+        ],
+        [
+          "apartment",
+          "places/apartment"
+        ]
+      ],
+      [
+        [
+          "classroom",
+          "places/classroom"
+        ],
+        [
+          "barn",
+          "places/barn"
+        ],
+        [
+          "swimming pool",
+          "places/swimming-pool"
+        ],
+        [
+          "opera house",
+          "places/opera-house"
+        ],
+        [
+          "velodrome",
+          "places/velodrome"
+        ],
+        [
+          "farmers market",
+          "places/farmers-market"
+        ],
+        [
+          "fair",
+          "places/fair"
+        ],
+        [
+          "visitor center",
+          "places/visitor-center"
+        ],
+        [
+          "subway station",
+          "places/subway-station"
+        ],
+        [
+          "garage",
+          "places/garage"
+        ]
+      ],
+      [
+        [
+          "playground",
+          "places/playground"
+        ],
+        [
+          "orchard",
+          "places/orchard"
+        ],
+        [
+          "water park",
+          "places/water-park"
+        ],
+        [
+          "music studio",
+          "places/music-studio"
         ],
         [
           "restaurant",
-          "restaurant"
+          "places/restaurant"
+        ],
+        [
+          "supermarket",
+          "places/supermarket"
+        ],
+        [
+          "post office",
+          "places/post-office"
         ],
         [
           "bank",
-          "bank"
+          "places/bank"
+        ],
+        [
+          "toll plaza",
+          "places/toll-plaza"
+        ],
+        [
+          "balcony",
+          "places/balcony"
         ]
       ],
       [
         [
-          "post office",
-          "post-office"
+          "library",
+          "places/library"
         ],
         [
-          "train station",
-          "train-station"
+          "garden center",
+          "places/garden-center"
         ],
         [
-          "airport",
-          "airport"
+          "amusement park",
+          "places/amusement-park"
         ],
         [
-          "bus stop",
-          "bus-stop"
+          "dance studio",
+          "places/dance-studio"
         ],
         [
-          "police station",
-          "police-station"
+          "cafe",
+          "places/cafe"
+        ],
+        [
+          "corner shop",
+          "places/corner-shop"
         ],
         [
           "fire station",
-          "fire-station"
+          "places/fire-station"
         ],
         [
-          "museum",
-          "museum"
+          "car wash",
+          "places/car-wash"
         ],
         [
-          "swimming pool",
-          "swimming-pool"
+          "railway depot",
+          "places/railway-depot"
         ],
         [
-          "cinema",
-          "cinema"
-        ],
-        [
-          "stadium",
-          "stadium"
+          "attic",
+          "places/attic"
         ]
       ],
       [
         [
-          "hotel",
-          "hotel"
-        ],
-        [
-          "church",
-          "church"
-        ],
-        [
-          "market",
-          "market"
-        ],
-        [
-          "lighthouse",
-          "lighthouse"
-        ],
-        [
-          "aquarium",
-          "aquarium"
-        ],
-        [
-          "school",
-          "school"
-        ],
-        [
-          "library",
-          "library"
-        ],
-        [
-          "hospital",
-          "hospital"
+          "museum",
+          "places/museum"
         ],
         [
           "park",
-          "park"
+          "places/park"
         ],
         [
-          "playground",
-          "playground"
-        ]
-      ],
-      [
+          "carousel",
+          "places/carousel"
+        ],
         [
-          "farm",
-          "farm"
+          "stadium",
+          "places/stadium"
         ],
         [
           "bakery",
-          "bakery"
+          "places/bakery"
         ],
         [
-          "bank",
-          "bank"
+          "toy shop",
+          "places/toy-shop"
         ],
-        [
-          "train station",
-          "train-station"
-        ],
-        [
-          "bus stop",
-          "bus-stop"
-        ],
-        [
-          "fire station",
-          "fire-station"
-        ],
-        [
-          "swimming pool",
-          "swimming-pool"
-        ],
-        [
-          "stadium",
-          "stadium"
-        ],
-        [
-          "church",
-          "church"
-        ],
-        [
-          "lighthouse",
-          "lighthouse"
-        ]
-      ],
-      [
-        [
-          "museum",
-          "museum"
-        ],
-        [
-          "stadium",
-          "stadium"
-        ],
-        [
-          "market",
-          "market"
-        ],
-        [
-          "school",
-          "school"
-        ],
-        [
-          "park",
-          "park"
-        ],
-        [
-          "supermarket",
-          "supermarket"
-        ],
-        [
-          "bank",
-          "bank"
-        ],
-        [
-          "airport",
-          "airport"
-        ],
-        [
-          "fire station",
-          "fire-station"
-        ],
-        [
-          "cinema",
-          "cinema"
-        ]
-      ],
-      [
         [
           "hospital",
-          "hospital"
+          "places/hospital"
         ],
         [
-          "supermarket",
-          "supermarket"
+          "gas station",
+          "places/gas-station"
         ],
         [
-          "post office",
-          "post-office"
+          "hotel",
+          "places/hotel"
         ],
         [
-          "police station",
-          "police-station"
-        ],
-        [
-          "cinema",
-          "cinema"
-        ],
-        [
-          "market",
-          "market"
-        ],
-        [
-          "library",
-          "library"
-        ],
-        [
-          "farm",
-          "farm"
-        ],
-        [
-          "bank",
-          "bank"
-        ],
-        [
-          "bus stop",
-          "bus-stop"
+          "kitchen",
+          "places/kitchen"
         ]
       ],
       [
         [
-          "bus stop",
-          "bus-stop"
+          "science museum",
+          "places/science-museum"
         ],
         [
-          "stadium",
-          "stadium"
+          "skate park",
+          "places/skate-park"
         ],
         [
-          "school",
-          "school"
+          "fairground",
+          "places/fairground"
         ],
         [
-          "supermarket",
-          "supermarket"
+          "baseball field",
+          "places/baseball-field"
         ],
         [
-          "airport",
-          "airport"
+          "pizza shop",
+          "places/pizza-shop"
         ],
         [
-          "cinema",
-          "cinema"
+          "bicycle shop",
+          "places/bicycle-shop"
         ],
         [
-          "aquarium",
-          "aquarium"
+          "clinic",
+          "places/clinic"
         ],
         [
-          "farm",
-          "farm"
+          "parking garage",
+          "places/parking-garage"
         ],
         [
-          "train station",
-          "train-station"
+          "motel",
+          "places/motel"
         ],
         [
-          "swimming pool",
-          "swimming-pool"
+          "bathroom",
+          "places/bathroom"
         ]
       ],
       [
         [
           "aquarium",
-          "aquarium"
+          "places/aquarium"
         ],
         [
-          "supermarket",
-          "supermarket"
+          "dog park",
+          "places/dog-park"
         ],
         [
-          "bus stop",
-          "bus-stop"
+          "roller coaster",
+          "places/roller-coaster"
         ],
         [
-          "hotel",
-          "hotel"
+          "tennis court",
+          "places/tennis-court"
         ],
         [
-          "hospital",
-          "hospital"
+          "ice cream shop",
+          "places/ice-cream-shop"
         ],
         [
-          "bank",
-          "bank"
+          "gift shop",
+          "places/gift-shop"
         ],
         [
-          "museum",
-          "museum"
+          "dentist office",
+          "places/dentist-office"
         ],
         [
-          "lighthouse",
-          "lighthouse"
+          "parking lot",
+          "places/parking-lot"
         ],
         [
-          "farm",
-          "farm"
+          "cabin",
+          "places/cabin"
         ],
         [
-          "airport",
-          "airport"
+          "bedroom",
+          "places/bedroom"
         ]
       ],
       [
         [
-          "post office",
-          "post-office"
+          "zoo",
+          "places/zoo"
         ],
         [
-          "stadium",
-          "stadium"
+          "campground",
+          "places/campground"
         ],
         [
-          "park",
-          "park"
+          "ferris wheel",
+          "places/ferris-wheel"
+        ],
+        [
+          "ice rink",
+          "places/ice-rink"
+        ],
+        [
+          "food court",
+          "places/food-court"
+        ],
+        [
+          "hardware store",
+          "places/hardware-store"
+        ],
+        [
+          "animal shelter",
+          "places/animal-shelter"
         ],
         [
           "airport",
-          "airport"
+          "places/airport"
         ],
         [
-          "church",
-          "church"
+          "beach hut",
+          "places/beach-hut"
         ],
         [
-          "farm",
-          "farm"
-        ],
-        [
-          "police station",
-          "police-station"
-        ],
-        [
-          "lighthouse",
-          "lighthouse"
-        ],
-        [
-          "bakery",
-          "bakery"
-        ],
-        [
-          "museum",
-          "museum"
+          "living room",
+          "places/living-room"
         ]
       ],
       [
         [
-          "church",
-          "church"
+          "bird park",
+          "places/bird-park"
         ],
         [
-          "bakery",
-          "bakery"
+          "beach",
+          "places/beach"
         ],
         [
           "cinema",
-          "cinema"
+          "places/cinema"
         ],
         [
-          "playground",
-          "playground"
+          "golf course",
+          "places/golf-course"
         ],
         [
-          "fire station",
-          "fire-station"
+          "diner",
+          "places/diner"
         ],
         [
-          "library",
-          "library"
+          "shopping mall",
+          "places/shopping-mall"
         ],
         [
-          "airport",
-          "airport"
+          "city hall",
+          "places/city-hall"
         ],
         [
-          "lighthouse",
-          "lighthouse"
+          "train station",
+          "places/train-station"
         ],
         [
-          "bank",
-          "bank"
+          "cottage",
+          "places/cottage"
         ],
         [
-          "hotel",
-          "hotel"
+          "dining room",
+          "places/dining-room"
+        ]
+      ],
+      [
+        [
+          "botanical garden",
+          "places/botanical-garden"
+        ],
+        [
+          "marina",
+          "places/marina"
+        ],
+        [
+          "theater",
+          "places/theater"
+        ],
+        [
+          "minigolf",
+          "places/minigolf"
+        ],
+        [
+          "tea shop",
+          "places/tea-shop"
+        ],
+        [
+          "street market",
+          "places/street-market"
+        ],
+        [
+          "courthouse",
+          "places/courthouse"
+        ],
+        [
+          "bus station",
+          "places/bus-station"
+        ],
+        [
+          "house",
+          "places/house"
+        ],
+        [
+          "staircase",
+          "places/staircase"
         ]
       ]
     ]

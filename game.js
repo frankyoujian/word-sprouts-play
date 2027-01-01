@@ -1,15 +1,25 @@
 'use strict';
 
 const similarWords = [
-  ['bus', 'school bus'], ['car', 'police car', 'taxi', 'van'],
+  ['bus', 'school bus', 'double-decker bus', 'articulated bus', 'trolleybus', 'minibus', 'coach'],
+  ['cable car', 'gondola lift', 'chairlift', 'aerial tramway'],
+  ['car', 'police car', 'taxi', 'van'],
   ['truck', 'fire truck', 'dump truck', 'ambulance'], ['train', 'subway', 'tram'],
   ['boat', 'ship', 'sailboat', 'canoe', 'rowboat', 'ferry'],
   ['hat', 'cap'], ['shoes', 'sneakers', 'sandals', 'slippers', 'boots'],
   ['coat', 'jacket', 'raincoat'], ['pants', 'jeans', 'shorts', 'overalls'],
   ['shirt', 'sweater', 'hoodie', 'vest'], ['gloves', 'mittens'],
-  ['blue', 'teal', 'purple'], ['white', 'gray', 'silver', 'beige'],
-  ['brown', 'gold', 'beige'], ['fish', 'shark', 'dolphin'],
-  ['rock', 'pebble'], ['lake', 'pond', 'ocean'], ['park', 'playground']
+  ['blue', 'navy blue', 'teal', 'turquoise', 'purple', 'lavender'],
+  ['green', 'lime green', 'olive green', 'teal'], ['red', 'pink', 'burgundy'],
+  ['white', 'gray', 'silver', 'beige', 'cream'], ['square', 'rectangle', 'diamond'],
+  ['circle', 'oval', 'ring', 'sphere'], ['spots', 'polka dots'], ['stripes', 'plaid'],
+  ['brown', 'gold', 'beige', 'rust'], ['fish', 'shark', 'dolphin'],
+  ['bird', 'duck', 'owl', 'eagle', 'parrot', 'sparrow', 'penguin', 'chicken'],
+  ['dog', 'puppy', 'poodle', 'beagle', 'dachshund', 'husky'],
+  ['cat', 'kitten', 'tabby'], ['horse', 'pony', 'foal'],
+  ['bread', 'baguette', 'toast', 'bread roll', 'bun'],
+  ['wool', 'yarn', 'thread', 'twine', 'rope'], ['gold', 'brass', 'bronze', 'copper'],
+  ['rock', 'pebble'], ['sand', 'snow', 'salt'], ['lake', 'pond', 'ocean'], ['park', 'playground']
 ];
 
 const elements = Object.fromEntries([
@@ -20,31 +30,24 @@ const elements = Object.fromEntries([
   'retry-dialog', 'retry-action', 'retry-prompt', 'status'
 ].map(id => [id, document.getElementById(id)]));
 
-const progressKey = 'word-sprouts-progress-v2';
-const pluralWords = new Set(['grapes', 'blocks', 'pants', 'shoes', 'socks', 'gloves', 'boots', 'shorts', 'marbles', 'crayons', 'stickers', 'bubbles', 'noodles', 'crackers', 'jeans', 'pajamas', 'sandals', 'mittens', 'sneakers', 'slippers', 'overalls']);
+const progressKey = 'word-sprouts-progress-v3';
+const photoVisitKey = 'word-sprouts-photo-visit-v1';
 const completionMessage = 'You found all ten pictures! Great job!';
 const topicButtons = new Map();
 const quiz = restoreProgress();
 let topic = topics.find(option => option.id === quiz.topic);
 let lastChoice = null;
 let advanceTicket = 0;
+let photoVersion = nextPhotoVersion();
 
 function isIndex(value, length) {
   return Number.isInteger(value) && value >= 0 && value < length;
 }
 
 function restoreProgress() {
-  let saved;
-  let previous;
-  let legacyStars = 0;
-  try {
-    legacyStars = Number(localStorage.getItem('word-sprouts-stars'));
-    saved = JSON.parse(localStorage.getItem(progressKey));
-    previous = JSON.parse(localStorage.getItem('word-sprouts-progress-v1'));
-  } catch {
-    // The game can open with a fresh session if stored data is unavailable.
-  }
-
+  const saved = readProgress(progressKey);
+  const previous = readProgress('word-sprouts-progress-v2') ?? readProgress('word-sprouts-progress-v1');
+  const legacyStars = readProgress('word-sprouts-stars') ?? 0;
   const stars = saved?.stars ?? previous?.stars ?? legacyStars;
   const savedTopic = saved?.topic ?? previous?.topic;
   return {
@@ -73,6 +76,38 @@ function restoreProgress() {
   };
 }
 
+function readProgress(key) {
+  try {
+    return JSON.parse(localStorage.getItem(key));
+  } catch {
+    return null;
+  }
+}
+
+function nextPhotoVersion() {
+  for (const storageName of ['localStorage', 'sessionStorage']) {
+    try {
+      const storage = window[storageName];
+      const version = storage.getItem(photoVisitKey) === '1' ? '2' : '1';
+      storage.setItem(photoVisitKey, version);
+      return version;
+    } catch {
+      // Other storage can still remember the last photo version.
+    }
+  }
+  try {
+    const version = history.state?.wordSproutsPhotoVersion === '1' ? '2' : '1';
+    history.replaceState({ ...history.state, wordSproutsPhotoVersion: version }, '');
+    return version;
+  } catch {
+    return Math.random() < .5 ? '1' : '2';
+  }
+}
+
+function photoSource(photoId) {
+  return './photos-v4/' + photoId + '--' + photoVersion + '.webp';
+}
+
 function saveProgress() {
   try {
     localStorage.setItem(progressKey, JSON.stringify(quiz));
@@ -91,7 +126,7 @@ function icon(name, className = 'icon') {
   return svg;
 }
 
-function picture(word, slug) {
+function picture(word, photoId) {
   const image = document.createElement('img');
   image.className = 'item-art';
   image.alt = '';
@@ -103,7 +138,8 @@ function picture(word, slug) {
     fallback.setAttribute('aria-hidden', 'true');
     image.replaceWith(fallback);
   }, { once: true });
-  image.src = './photos/' + slug + '.webp';
+  image.dataset.photoId = photoId;
+  image.src = photoSource(photoId);
   return image;
 }
 
@@ -125,7 +161,8 @@ function target() {
 }
 
 function targetPhrase() {
-  return topic.id === 'colors' ? 'the color ' + target() : 'the ' + target();
+  const [word, , spokenLabel] = wordsInRound()[state().question];
+  return 'the ' + (spokenLabel ?? word);
 }
 
 function questionText() {
@@ -217,7 +254,8 @@ function renderHero() {
 
   if (phase === 'correct') {
     firstLine = 'You found it!';
-    secondLine = (pluralWords.has(target()) ? 'Those are ' : 'That’s ') + targetPhrase() + '!';
+    const word = target();
+    secondLine = word.charAt(0).toUpperCase() + word.slice(1) + '!';
     kicker = '+1 star';
     kickerIcon = 'star';
   }
@@ -262,6 +300,13 @@ function renderProgress() {
   elements['progress-pips'].replaceChildren(...pips);
 }
 
+function similarChoice(word, choice) {
+  const [first, second] = [word, choice].map(label => label.toLowerCase().replaceAll('-', ' '));
+  const [short, long] = first.length <= second.length ? [first, second] : [second, first];
+  return long.startsWith(short + ' ') || long.endsWith(' ' + short) ||
+    similarWords.some(group => group.includes(word) && group.includes(choice));
+}
+
 function renderPictures() {
   const { question, phase, order } = state();
   const complete = phase === 'complete';
@@ -282,7 +327,7 @@ function renderPictures() {
   const nearby = Array.from({ length: words.length - 1 }, (_, index) =>
     (question + index + 1) % words.length);
   const distinct = nearby.filter(index =>
-    !similarWords.some(group => group.includes(word) && group.includes(words[index][0])));
+    !similarChoice(word, words[index][0]));
   const candidates = distinct.length >= 2 ? distinct : nearby;
   const distractorStart = (question + order) % candidates.length;
   const choices = [candidates[distractorStart], candidates[(distractorStart + 1) % candidates.length]];
@@ -500,6 +545,14 @@ elements['retry-action'].addEventListener('click', () => {
 
 elements['retry-dialog'].addEventListener('cancel', () => {
   window.WordAudio?.stop();
+});
+
+window.addEventListener('pageshow', event => {
+  if (!event.persisted) return;
+  photoVersion = nextPhotoVersion();
+  for (const image of document.querySelectorAll('img[data-photo-id]')) {
+    image.src = photoSource(image.dataset.photoId);
+  }
 });
 
 createTopics();
