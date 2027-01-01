@@ -10,6 +10,10 @@
     ['try again', 'try-again'],
     ['sound on', 'sound-on'],
     ["let's play again", 'play-again'],
+    ["let's practice your words", 'notebook-start'],
+    ['you practiced all your words great job', 'notebook-complete'],
+    ['word removed', 'notebook-removed'],
+    ['your notebook is empty', 'notebook-empty'],
   ]);
 
   let muted = false;
@@ -40,7 +44,7 @@
 
   function clipSource(clip) {
     const source = new URL(`${clip}.mp3`, audioDirectory);
-    source.searchParams.set('v', '4');
+    source.searchParams.set('v', clip.startsWith('notebook-') ? '5' : '4');
     return source.href;
   }
 

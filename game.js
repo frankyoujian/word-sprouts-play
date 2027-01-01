@@ -27,14 +27,30 @@ const elements = Object.fromEntries([
   'sound-switch', 'sound-label', 'sound-icon', 'star-bank', 'star-count',
   'round-topic', 'round-grid', 'replay-round', 'pictures-label', 'round-progress',
   'round-label', 'progress-pips', 'picture-grid', 'round-rewards', 'topic-grid',
-  'retry-dialog', 'retry-action', 'retry-prompt', 'status'
+  'retry-dialog', 'retry-action', 'retry-prompt', 'retry-note', 'status',
+  'quiz-view', 'round-toolbar', 'topic-section', 'notebook-toggle', 'notebook-count',
+  'notebook-view', 'notebook-title', 'notebook-total', 'notebook-list', 'notebook-empty',
+  'notebook-start', 'notebook-back', 'notebook-practice-toolbar', 'notebook-practice-back',
+  'notebook-reward', 'notebook-earned'
 ].map(id => [id, document.getElementById(id)]));
 
 const progressKey = 'word-sprouts-progress-v3';
 const photoVisitKey = 'word-sprouts-photo-visit-v1';
+const notebookKey = 'word-sprouts-notebook-v1';
 const completionMessage = 'You found all ten pictures! Great job!';
+const notebookCompletionMessage = 'You practiced all your words! Great job!';
 const topicButtons = new Map();
+const vocabulary = new Map();
+for (const option of topics) {
+  for (const round of option.rounds) {
+    for (const entry of round) vocabulary.set(entry[1], { entry, round });
+  }
+}
 const quiz = restoreProgress();
+let missedWords = readNotebook();
+let notebookCanPersist = true;
+let view = 'learning';
+let notebookPractice = null;
 let topic = topics.find(option => option.id === quiz.topic);
 let lastChoice = null;
 let advanceTicket = 0;
@@ -148,12 +164,13 @@ function topicProgress() {
 }
 
 function state() {
+  if (notebookPractice) return notebookPractice;
   const progress = topicProgress();
   return progress.rounds[progress.selected];
 }
 
 function wordsInRound() {
-  return topic.rounds[topicProgress().selected];
+  return notebookPractice?.words ?? topic.rounds[topicProgress().selected];
 }
 
 function target() {
@@ -170,7 +187,7 @@ function questionText() {
 }
 
 function canAdvanceRound() {
-  return topicProgress().selected + 1 < topic.rounds.length;
+  return !notebookPractice && topicProgress().selected + 1 < topic.rounds.length;
 }
 
 function speak(prompt, cue) {
@@ -180,7 +197,9 @@ function speak(prompt, cue) {
 function speakCurrentPicture() {
   const { phase } = state();
   if (phase === 'question') speak(questionText());
-  if (phase === 'complete') speak(completionMessage, 'complete');
+  if (phase === 'complete') {
+    speak(notebookPractice ? notebookCompletionMessage : completionMessage, 'complete');
+  }
 }
 
 function renderStarBank() {
@@ -247,8 +266,8 @@ function renderHero() {
   const { phase } = state();
   let firstLine = 'Can you find';
   let secondLine = targetPhrase() + '?';
-  let kicker = 'Listen and play';
-  let kickerIcon = 'sound';
+  let kicker = notebookPractice ? 'Notebook practice' : 'Listen and play';
+  let kickerIcon = notebookPractice ? 'notebook' : 'sound';
   let action = 'Hear the question';
   let actionIcon = 'sound';
 
@@ -261,10 +280,10 @@ function renderHero() {
   }
   if (phase === 'complete') {
     firstLine = 'You did it!';
-    secondLine = 'Ten stars!';
-    kicker = 'Round ' + (topicProgress().selected + 1) + ' complete';
+    secondLine = notebookPractice ? 'Great job!' : 'Ten stars!';
+    kicker = notebookPractice ? 'Notebook complete' : 'Round ' + (topicProgress().selected + 1) + ' complete';
     kickerIcon = 'star';
-    action = canAdvanceRound() ? 'Next round' : 'Play again';
+    action = notebookPractice ? 'Practise again' : canAdvanceRound() ? 'Next round' : 'Play again';
     actionIcon = canAdvanceRound() ? 'arrow' : 'repeat';
   }
 
@@ -286,7 +305,11 @@ function renderProgress() {
   const label = (question + 1) + ' of ' + words.length;
 
   elements['round-label'].textContent = label;
-  elements['round-progress'].setAttribute('aria-label', completed ? 'All pictures found' : 'Picture ' + label);
+  const progressName = notebookPractice ? 'Word ' : 'Picture ';
+  elements['round-progress'].setAttribute('aria-label', completed ? 'All pictures found' : progressName + label);
+  elements['progress-pips'].hidden = Boolean(notebookPractice);
+  if (notebookPractice) return;
+
   const pips = words.map((_, index) => {
     const pip = document.createElement('span');
     pip.className = 'pip';
@@ -313,41 +336,48 @@ function renderPictures() {
   const grid = elements['picture-grid'];
 
   grid.hidden = complete;
-  elements['round-rewards'].hidden = !complete;
+  elements['round-rewards'].hidden = !complete || Boolean(notebookPractice);
+  elements['notebook-reward'].hidden = !complete || !notebookPractice;
   elements['replay-round'].hidden = !complete || !canAdvanceRound();
   elements['pictures-label'].textContent =
     complete ? 'Your stars' : phase === 'correct' ? 'Picture found' : 'Tap the right picture';
   if (complete) {
+    if (notebookPractice) {
+      const count = notebookPractice.words.length;
+      elements['notebook-earned'].textContent = count + (count === 1 ? ' star earned!' : ' stars earned!');
+    }
     grid.replaceChildren();
     return;
   }
 
-  const words = wordsInRound();
-  const word = words[question][0];
-  const nearby = Array.from({ length: words.length - 1 }, (_, index) =>
-    (question + index + 1) % words.length);
-  const distinct = nearby.filter(index =>
-    !similarChoice(word, words[index][0]));
+  const answers = wordsInRound();
+  const answer = answers[question];
+  const bank = notebookPractice ? vocabulary.get(answer[1]).round : answers;
+  const answerIndex = bank.indexOf(answer);
+  const nearby = Array.from({ length: bank.length - 1 }, (_, index) =>
+    bank[(answerIndex + index + 1) % bank.length]);
+  const distinct = nearby.filter(choice => !similarChoice(answer[0], choice[0]));
   const candidates = distinct.length >= 2 ? distinct : nearby;
   const distractorStart = (question + order) % candidates.length;
   const choices = [candidates[distractorStart], candidates[(distractorStart + 1) % candidates.length]];
-  choices.splice((1 + question + order) % 3, 0, question);
-  const buttons = choices.map(index => {
-    const [label, slug] = words[index];
+  choices.splice((1 + question + order) % 3, 0, answer);
+  const buttons = choices.map(choice => {
+    const [label, slug] = choice;
+    const correct = choice === answer;
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'picture-choice';
     button.setAttribute('aria-label', label);
     button.append(picture(label, slug));
     button.disabled = phase !== 'question';
-    if (phase === 'correct' && index === question) {
+    if (phase === 'correct' && correct) {
       button.classList.add('is-correct');
       const stamp = document.createElement('span');
       stamp.className = 'answer-stamp';
       stamp.append(icon('check'));
       button.append(stamp);
     }
-    button.addEventListener('click', () => pick(index, button));
+    button.addEventListener('click', () => pick(correct, button));
     return button;
   });
   grid.replaceChildren(...buttons);
@@ -365,7 +395,7 @@ function renderRound() {
   renderHero();
   renderPictures();
   renderProgress();
-  renderRoundPicker();
+  if (!notebookPractice) renderRoundPicker();
 }
 
 function movePastCorrectPicture() {
@@ -381,12 +411,13 @@ function leaveRound() {
   movePastCorrectPicture();
 }
 
-function pick(index, button) {
+function pick(correct, button) {
   const current = state();
-  if (current.phase !== 'question') return;
+  if (view === 'notebook' || current.phase !== 'question') return;
 
-  if (index !== current.question) {
+  if (!correct) {
     lastChoice = button;
+    elements['retry-note'].hidden = !saveMistake(wordsInRound()[current.question]);
     elements['retry-prompt'].textContent = questionText();
     elements['retry-dialog'].showModal();
     speak('Try again! ' + questionText(), 'retry');
@@ -402,9 +433,10 @@ function pick(index, button) {
   renderRound();
 
   if (complete) {
-    elements.status.textContent = completionMessage;
+    const message = notebookPractice ? notebookCompletionMessage : completionMessage;
+    elements.status.textContent = message;
     elements['hero-action'].focus({ preventScroll: true });
-    speak(completionMessage, 'complete');
+    speak(message, 'complete');
     celebrateStar();
     return;
   }
@@ -507,6 +539,177 @@ function replayRound() {
   speak(questionText());
 }
 
+function notebookLabel(entry) {
+  return entry[2] ?? entry[0];
+}
+
+function notebookWordKey(entry) {
+  return notebookLabel(entry).normalize('NFKC').trim().toLowerCase().replace(/[\s-]+/g, ' ');
+}
+
+function readNotebook() {
+  const stored = readProgress(notebookKey);
+  const words = new Map();
+  if (Array.isArray(stored)) {
+    for (const photoId of stored) {
+      const entry = vocabulary.get(photoId)?.entry;
+      if (!entry) continue;
+      const key = notebookWordKey(entry);
+      if (!words.has(key)) words.set(key, entry);
+    }
+  }
+  return words;
+}
+
+function renderNotebookCount() {
+  const count = missedWords.size;
+  elements['notebook-count'].textContent = String(count);
+  elements['notebook-count'].hidden = count === 0;
+}
+
+function refreshNotebook() {
+  if (notebookCanPersist) missedWords = readNotebook();
+  renderNotebookCount();
+}
+
+function persistNotebook() {
+  if (notebookCanPersist) {
+    try {
+      localStorage.setItem(notebookKey, JSON.stringify([...missedWords.values()].map(entry => entry[1])));
+    } catch {
+      // The notebook still works for the current visit.
+      notebookCanPersist = false;
+    }
+  }
+  renderNotebookCount();
+}
+
+function saveMistake(entry) {
+  refreshNotebook();
+  const key = notebookWordKey(entry);
+  if (missedWords.has(key)) return false;
+  missedWords.set(key, entry);
+  persistNotebook();
+  return true;
+}
+
+function renderNotebook() {
+  const count = missedWords.size;
+  const list = elements['notebook-list'];
+  elements['notebook-total'].textContent = count ? count + (count === 1 ? ' word to practise' : ' words to practise') : '';
+  elements['notebook-empty'].hidden = count !== 0;
+  elements['notebook-start'].hidden = count === 0;
+  list.hidden = count === 0;
+  const rows = [...missedWords].map(([key, entry], index) => {
+    const label = notebookLabel(entry);
+    const row = document.createElement('li');
+    row.className = 'notebook-word';
+
+    const art = document.createElement('span');
+    art.className = 'notebook-word-art';
+    const thumbnail = picture(...entry);
+    thumbnail.loading = 'lazy';
+    art.append(thumbnail);
+
+    const name = document.createElement('span');
+    name.className = 'notebook-word-name';
+    name.textContent = label;
+
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.className = 'notebook-remove';
+    remove.setAttribute('aria-label', 'Remove ' + label);
+    remove.append(icon('remove'), 'Remove');
+    remove.addEventListener('click', () => {
+      refreshNotebook();
+      if (missedWords.delete(key)) {
+        persistNotebook();
+        elements.status.textContent = label + ' removed from your notebook.';
+        speak('Word removed.');
+      }
+      renderNotebook();
+      const buttons = list.querySelectorAll('.notebook-remove');
+      const next = buttons[Math.min(index, buttons.length - 1)] ?? elements['notebook-back'];
+      next.focus();
+    });
+
+    row.append(art, name, remove);
+    return row;
+  });
+  list.replaceChildren(...rows);
+}
+
+function renderView(nextView) {
+  view = nextView;
+  const reviewing = view === 'practice';
+  const notebookOpen = view === 'notebook';
+  elements['quiz-view'].hidden = notebookOpen;
+  elements['notebook-view'].hidden = !notebookOpen;
+  elements['round-toolbar'].hidden = reviewing;
+  elements['topic-section'].hidden = reviewing;
+  elements['notebook-practice-toolbar'].hidden = !reviewing;
+  elements['notebook-toggle'].setAttribute('aria-expanded', String(notebookOpen));
+}
+
+function openNotebook() {
+  if (view === 'learning') {
+    leaveRound();
+    saveProgress();
+  } else {
+    advanceTicket += 1;
+  }
+
+  notebookPractice = null;
+  window.WordAudio?.stop();
+  refreshNotebook();
+  renderView('notebook');
+  renderNotebook();
+  window.scrollTo(0, 0);
+  elements['notebook-title'].focus({ preventScroll: true });
+  speak(missedWords.size ? "Let's practice your words." : 'Your notebook is empty.');
+}
+
+function backToLearning() {
+  advanceTicket += 1;
+  notebookPractice = null;
+  window.WordAudio?.stop();
+  renderView('learning');
+  renderTopic();
+  window.scrollTo(0, 0);
+  elements['hero-action'].focus({ preventScroll: true });
+  speakCurrentPicture();
+}
+
+function startNotebookPractice() {
+  refreshNotebook();
+  if (!missedWords.size) {
+    renderNotebook();
+    elements['notebook-back'].focus();
+    return;
+  }
+
+  notebookPractice = { words: [...missedWords.values()], question: 0, phase: 'question', order: 0 };
+  renderView('practice');
+  renderRound();
+  window.scrollTo(0, 0);
+  elements['hero-action'].focus({ preventScroll: true });
+  speakCurrentPicture();
+}
+
+elements['notebook-toggle'].addEventListener('click', () => {
+  if (view === 'notebook') backToLearning();
+  else openNotebook();
+});
+elements['notebook-back'].addEventListener('click', backToLearning);
+elements['notebook-practice-back'].addEventListener('click', openNotebook);
+elements['notebook-start'].addEventListener('click', startNotebookPractice);
+
+window.addEventListener('storage', event => {
+  if (event.key !== notebookKey && event.key !== null) return;
+  refreshNotebook();
+  if (view === 'notebook') renderNotebook();
+});
+
 elements['hero-action'].addEventListener('click', () => {
   const current = state();
   if (current.phase === 'complete') {
@@ -533,7 +736,7 @@ elements['sound-switch'].addEventListener('click', () => {
   window.WordAudio.mute(!window.WordAudio.muted);
   renderSound();
   if (!window.WordAudio.muted) {
-    speak(state().phase === 'question' ? questionText() : 'Sound on.');
+    speak(view !== 'notebook' && state().phase === 'question' ? questionText() : 'Sound on.');
   }
 });
 
@@ -560,3 +763,4 @@ createRoundControls();
 renderTopic();
 renderStarBank();
 renderSound();
+renderNotebookCount();
